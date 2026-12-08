@@ -12,9 +12,11 @@ rendered YAML is checked with check-jsonschema.
 from __future__ import annotations
 
 import os
+import shlex
 import subprocess
 import sys
 import tempfile
+from collections.abc import Iterator
 from pathlib import Path
 from typing import Any
 
@@ -24,6 +26,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SCRIPTS = ROOT / ".buildkite" / "common" / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 
+from runtime_shard import _VALUE_OPTIONS  # noqa: E402
 from upload_pipeline import _render_test_pipeline  # noqa: E402
 
 SKIP_FILES = {
@@ -49,12 +52,81 @@ def _strip_keys(obj: Any, keys: frozenset[str]) -> Any:
     return obj
 
 
+def _simple_command(command: str) -> list[str] | None:
+    command = command.strip()
+    if "\n" in command:
+        return None
+    shell = shlex.shlex(command, posix=True, punctuation_chars=True)
+    shell.whitespace_split = True
+    try:
+        args = list(shell)
+    except ValueError:
+        return None
+    if any(set(arg) <= set(shell.punctuation_chars) for arg in args if arg):
+        return None
+    return args
+
+
+def _pytest_paths(args: list[str]) -> Iterator[str]:
+    remaining = iter(args)
+    for arg in remaining:
+        if arg == "--":
+            yield from (target.split("::", 1)[0] for target in remaining)
+            return
+        if arg in _VALUE_OPTIONS:
+            next(remaining, None)
+        elif not arg.startswith("-"):
+            yield arg.split("::", 1)[0]
+        elif "=" not in arg and not (not arg.startswith("--") and set(arg[1:]) <= set("svqx")):
+            return
+
+
+def _command_paths(args: list[str]) -> Iterator[str]:
+    if args[:3] in (["python", "-m", "pytest"], ["python3", "-m", "pytest"]):
+        args = args[2:]
+    if not args:
+        return
+    if args[0] == "pytest":
+        yield from (path for path in _pytest_paths(args[1:]) if path.removeprefix("./").split("/")[0] == "tests")
+    elif len(args) > 1 and args[0] in {"bash", "sh", "python", "python3"}:
+        script = args[1].removeprefix("./")
+        if script.startswith((".buildkite/", "tools/", "tests/")) and script.endswith((".py", ".sh")):
+            yield script
+
+
+def _check_command_paths(steps: Any) -> None:
+    if not isinstance(steps, list):
+        return
+    for step in steps:
+        if not isinstance(step, dict):
+            continue
+        _check_command_paths(step.get("steps"))
+        if step.get("plugins"):
+            continue
+        commands = step.get("commands", step.get("command", []))
+        if isinstance(commands, str):
+            commands = [commands]
+        if not isinstance(commands, list) or not all(isinstance(command, str) for command in commands):
+            continue
+        for command in commands:
+            args = _simple_command(command)
+            if args == [] or (args and args[0] == "export"):
+                continue
+            if args is not None:
+                for path in _command_paths(args):
+                    if not any(char in path for char in "$*?[`{}~") and not (ROOT / path).exists():
+                        label = step.get("key") or step.get("label") or "<unnamed>"
+                        raise ValueError(f"{label}: command path not found: {path}")
+            break
+
+
 def _prepare_pipeline(path: Path) -> dict[str, Any]:
     rel = _normalize(str(path.relative_to(ROOT) if path.is_absolute() else path))
     doc = yaml.safe_load(path.read_text(encoding="utf-8"))
     if not isinstance(doc, dict):
         raise ValueError(f"{rel}: expected a mapping (pipeline YAML), got {type(doc).__name__}")
 
+    _check_command_paths(doc.get("steps"))
     if "/amd/" in f"/{rel}":
         return _strip_keys(doc, AMD_STRIP_KEYS)
 
