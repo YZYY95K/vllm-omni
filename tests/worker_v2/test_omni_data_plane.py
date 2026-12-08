@@ -16,6 +16,7 @@ from vllm import SamplingParams
 
 from vllm_omni.core.sched.output import OmniChunkRecvHandle
 from vllm_omni.distributed.omni_connectors.connectors.shm_connector import SharedMemoryConnector
+from vllm_omni.engine.serialization import serialize_additional_information
 from vllm_omni.outputs import OmniModelRunnerOutput
 from vllm_omni.worker_v2.delivery import DeliveryCancelledError, DeliveryState, OmniDeliveryManager
 from vllm_omni.worker_v2.native_output_worker import NativeOutputWorker
@@ -631,6 +632,51 @@ def test_native_codec_chunks_deliver_each_frame_once(plane, model, total_frames,
     actual = torch.cat(emitted_frames) if emitted_frames else torch.empty((0, num_codebooks), dtype=torch.long)
     torch.testing.assert_close(actual, expected)
     assert [bool(payload.meta.finished) for payload in payloads] == [False] * (len(payloads) - 1) + [True]
+    assert plane.record.cleaned == [request.req_id]
+
+
+@pytest.mark.parametrize("serialized", [False, True])
+@pytest.mark.parametrize(
+    ("tags", "forwards"),
+    [
+        pytest.param({"omni_final_stage_id": 0}, False, id="stage-final"),
+        pytest.param({"omni_final_stage_id": 1}, True, id="downstream"),
+        pytest.param({"omni_final_stage_id": 0, "omni_return_stage_payload": True}, True, id="return-payload"),
+        pytest.param({"omni_final_stage_id": False}, True, id="invalid-stage"),
+        pytest.param({}, True, id="no-stage"),
+    ],
+)
+def test_native_async_chunk_honors_final_stage(plane, serialized, tags, forwards):
+    plane._stage_id = 0
+    request = _new_request()
+    request.resumable = False
+    request.additional_information = serialize_additional_information(tags) if serialized else tags
+    plane.register_request(request)
+    plane.reserve_outputs([request.req_id])
+    assert plane.request_terminal({request.req_id}) == 0
+
+    expected_entries = 2 if forwards else 0
+    assert _complete(plane, [{"codes.audio": "chunk"}]) == expected_entries
+    assert len(plane.record.batches) == expected_entries
+    if forwards:
+        [(chunk, _)] = plane.record.batches[0]
+        [(terminal, _)] = plane.record.batches[1]
+        assert not chunk.is_finished() and terminal.is_finished()
+    assert plane.record.cleaned == [request.req_id]
+    assert not plane._native_requests
+    assert plane.request_terminal({request.req_id}) == 0
+
+
+def test_native_resumable_terminal_keeps_connector_publication(plane):
+    plane._native_resumable = True
+    plane._stage_id = 0
+    request = _new_request()
+    request.additional_information = serialize_additional_information({"omni_final_stage_id": 0})
+    plane.register_request(request)
+
+    assert plane.request_terminal({request.req_id}) == 1
+    [(terminal, payload)] = plane.record.batches[0]
+    assert terminal.is_finished() and payload is None
     assert plane.record.cleaned == [request.req_id]
 
 

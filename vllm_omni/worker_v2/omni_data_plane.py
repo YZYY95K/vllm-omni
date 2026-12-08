@@ -17,8 +17,9 @@ from vllm.logger import init_logger
 
 from vllm_omni.core.sched.omni_scheduling_coordinator import uses_native_qwen3_omni_resumable
 from vllm_omni.core.sched.output import OmniChunkCommit
-from vllm_omni.data_entry_keys import OmniPayload, flatten_payload, unflatten_payload
+from vllm_omni.data_entry_keys import OmniPayload, flatten_payload, returns_stage_payload, unflatten_payload
 from vllm_omni.distributed.omni_connectors.connectors.shm_connector import SharedMemoryConnector
+from vllm_omni.engine import AdditionalInformationPayload
 from vllm_omni.worker.omni_connector_model_runner_mixin import (
     OmniConnectorModelRunnerMixin,
     should_accumulate_full_payload_output,
@@ -51,6 +52,7 @@ class _NativeRequestState:
     # own output (cancel, error or a parked close), so the runner has no
     # finish reason. MiniCPM-o duplex Talkers only end this way.
     aborted: bool = False
+    skip_connector_output: bool = False
 
     def accept_tokens(self, token_ids: list[int]) -> None:
         """Fence publications past the sampled stop, before scheduler ACK.
@@ -364,6 +366,16 @@ class OmniRunnerDataPlane(OmniConnectorModelRunnerMixin):
     def _uses_resumable_commits(self, resumable: bool) -> bool:
         return resumable and self._native_resumable and self._can_send
 
+    def _should_skip_final_stage_output(self, tags: object) -> bool:
+        if isinstance(tags, dict):
+            final_stage = tags.get("omni_final_stage_id")
+        elif isinstance(tags, AdditionalInformationPayload):
+            entry = tags.entries.get("omni_final_stage_id")
+            final_stage = entry.scalar_data if entry is not None else None
+        else:
+            return False
+        return type(final_stage) is int and 0 <= final_stage <= self._stage_id and not returns_stage_payload(tags)
+
     def register_request(self, request_data: Any) -> None:
         self._raise_output_error()
         req_id = str(request_data.req_id)
@@ -371,36 +383,39 @@ class OmniRunnerDataPlane(OmniConnectorModelRunnerMixin):
         with self._native_output_lock:
             segment_generation = getattr(request_data, "segment_generation", None)
             previous = self._native_requests.get(req_id)
+            resumable = bool(getattr(request_data, "resumable", False))
             # Computed tokens may be nonzero for both an append and preemption.
             # Only a new segment identity replaces the prompt/metadata ledger.
-            if previous is not None and (
-                not bool(getattr(request_data, "resumable", False)) or segment_generation == previous.segment_generation
-            ):
+            if previous is not None and (not resumable or segment_generation == previous.segment_generation):
                 if previous.resumable and int(getattr(request_data, "num_computed_tokens", 0) or 0) == 0:
                     # Same-generation preemption replays the prompt from zero.
                     # Rebuild only unpublished prefill rows; keep token history,
                     # output reservations and queued scheduler commits intact.
                     self._pending_streaming_prefills.pop(previous.external_req_id, None)
                 return
-            if (
-                self._uses_resumable_commits(bool(getattr(request_data, "resumable", False)))
-                and self.is_data_transfer_rank()
-            ):
+            if self._uses_resumable_commits(resumable) and self.is_data_transfer_rank():
                 # Only the connector sender can commit materialized outputs.
                 self._uncommitted_payloads.setdefault(req_id, deque())
             if req_id not in self._uncommitted_payloads:
                 self._native_outputs_in_flight.pop(req_id, None)
             self._native_terminal_pending.discard(req_id)
+            tags = getattr(request_data, "additional_information", None)
             self._native_requests[req_id] = _NativeRequestState(
                 request_id=req_id,
                 external_req_id=external_req_id,
                 prompt_token_ids=list(getattr(request_data, "prompt_token_ids", None) or []),
-                additional_information=getattr(request_data, "additional_information", None),
+                additional_information=tags,
                 model_intermediate_buffer=getattr(request_data, "model_intermediate_buffer", None),
                 sampling_params=getattr(request_data, "sampling_params", None),
                 num_computed_tokens=int(getattr(request_data, "num_computed_tokens", 0) or 0),
-                resumable=bool(getattr(request_data, "resumable", False)),
+                resumable=resumable,
                 segment_generation=segment_generation,
+                skip_connector_output=(
+                    self._async_chunk
+                    and self._can_send
+                    and not resumable
+                    and self._should_skip_final_stage_output(tags)
+                ),
             )
 
     def commit_resumable_outputs(self, commits: list[OmniChunkCommit]) -> None:
@@ -736,6 +751,10 @@ class OmniRunnerDataPlane(OmniConnectorModelRunnerMixin):
             if state is None:
                 continue
             state.finished = req_id in terminal_req_ids
+            if state.skip_connector_output:
+                if state.finished:
+                    finished_req_ids.append(req_id)
+                continue
             # Native transport runs ahead of scheduler consumption. Its
             # terminal notification fences resource cleanup, not the sampled
             # token boundary: a later in-flight frame must not reach the codec.
