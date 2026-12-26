@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import asyncio
 import json
 import time
 from dataclasses import dataclass, field
@@ -39,6 +40,7 @@ class ActiveResponse:
     request_id: str
     item_id: str | None = None
     terminal_event_sent: bool = False
+    submitted: asyncio.Future[None] | None = None
 
 
 def _default_config() -> types.RealtimeSessionCreateRequest:

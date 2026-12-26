@@ -148,6 +148,18 @@ def _is_prompt_limit_error(exc: VLLMValidationError) -> bool:
     return exc.parameter in {"input_text", "input_tokens"}
 
 
+def _new_mm_hashes(engine_input: EngineInput) -> list[str]:
+    """Only payloads sent with data can leave new entries in the sender cache."""
+    if "type" not in engine_input or engine_input["type"] != "multimodal" or engine_input.get("skip_mm_cache"):
+        return []
+    return [
+        key
+        for modality, items in engine_input["mm_kwargs"].items()
+        for key, item in zip(engine_input["mm_hashes"][modality], items)
+        if item is not None
+    ]
+
+
 class _RealtimeRequestError(ValueError):
     """Realtime error carrying the OpenAI error-envelope fields."""
 
@@ -1285,18 +1297,32 @@ class OpenAIFullDuplexConnection:
             s.commit_model_context_items(preflight_items)
 
         response_id = _gen_id("resp")
-        await self._send_event(
-            types.ResponseCreatedEvent(
-                event_id=_gen_id("evt"),
-                type="response.created",
-                response=self._response_object(response_id, response, "in_progress"),
+        hashes = _new_mm_hashes(engine_input)
+        submitted: asyncio.Future[None] | None = asyncio.get_running_loop().create_future() if hashes else None
+
+        def invalidate_unsent(_task: asyncio.Task[None] | None = None) -> None:
+            if submitted is not None and (not submitted.done() or submitted.cancelled()):
+                self.chat_handler.renderer.queue_mm_cache_invalidations(hashes)
+
+        try:
+            await self._send_event(
+                types.ResponseCreatedEvent(
+                    event_id=_gen_id("evt"),
+                    type="response.created",
+                    response=self._response_object(response_id, response, "in_progress"),
+                )
             )
-        )
+        except asyncio.CancelledError:
+            invalidate_unsent()
+            raise
 
         s.active_response = ActiveResponse(response_id=response_id, request_id=f"rt-{response_id}")
 
         self._response_cancel_event.clear()
+        s.active_response.submitted = submitted
         self._response_task = asyncio.create_task(self._run_response(response_id, response, engine_input))
+        if submitted is not None:
+            self._response_task.add_done_callback(invalidate_unsent)
 
     def _response_object(
         self,
@@ -1662,6 +1688,8 @@ class OpenAIFullDuplexConnection:
 
         sampling_params_list = self.chat_handler._fix_audio_stream_output_kinds(sampling_params_list, modalities)
         opt_kwargs = self._build_generate_opt_kwargs(response)
+        if active.submitted is not None:
+            opt_kwargs["submitted"] = active.submitted
         gen = self.engine.generate(
             prompt=engine_input,
             request_id=active.request_id,
@@ -2028,6 +2056,8 @@ class OpenAIFullDuplexConnection:
         if active is None:
             return
         self._response_cancel_event.set()
+        if active.submitted is not None:
+            active.submitted.cancel()
         # engine.abort() tears down orchestrator/stage-pool bookkeeping for
         # the request, but never pushes a completion sentinel through the
         # per-request output queue -- so it does NOT by itself unblock

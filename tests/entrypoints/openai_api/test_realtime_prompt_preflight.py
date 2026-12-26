@@ -1816,6 +1816,80 @@ def test_truncate_transcript_falls_back_without_tokens_or_duration() -> None:
 
 
 @pytest.mark.asyncio
+@pytest.mark.parametrize(
+    "scenario",
+    ["during_created", "before_start", "before_submit", "revoked", "after_submit", "skip_cache", "submit_error"],
+)
+async def test_invalidate_only_unsent_multimodal_items(scenario: str, monkeypatch: pytest.MonkeyPatch) -> None:
+    websocket = _FakeWebSocket()
+    connection, renderer = _make_connection(websocket=websocket, hf_config=SimpleNamespace())
+    invalidated: list[str] = []
+    reached = asyncio.Event()
+    signal: asyncio.Future[None] | None = None
+
+    async def build_prompt(*, skip_mm_cache: bool = False, **_kwargs: Any) -> dict[str, Any]:
+        if skip_mm_cache:
+            return {"prompt_token_ids": [1]}
+        return {
+            "type": "multimodal",
+            "skip_mm_cache": scenario == "skip_cache",
+            "prompt_token_ids": [1],
+            "mm_hashes": {"audio": ["old", "new_audio"], "image": ["new_image"]},
+            "mm_kwargs": {"audio": [None, object()], "image": [object()]},
+        }
+
+    async def cancel_send(event: Any) -> None:
+        assert event.type == "response.created"
+        raise asyncio.CancelledError
+
+    async def abort(_request_id: str) -> None:
+        if scenario == "revoked" and signal is not None and not signal.done():
+            signal.set_result(None)
+
+    async def generate(*, submitted: asyncio.Future[None] | None = None, **_kwargs: Any):
+        nonlocal signal
+        signal = submitted
+        if scenario == "after_submit" and submitted is not None:
+            submitted.set_result(None)
+        reached.set()
+        if scenario == "submit_error":
+            raise RuntimeError("submission failed")
+        await asyncio.Event().wait()
+        yield
+
+    monkeypatch.setattr(renderer, "queue_mm_cache_invalidations", invalidated.extend, raising=False)
+    connection._build_full_prompt = build_prompt
+    connection.engine.abort = abort
+    connection.engine.generate = generate
+    connection.engine.default_sampling_params_list = []
+
+    create = types.ResponseCreateEvent(type="response.create", event_id="evt_create")
+    if scenario == "during_created":
+        monkeypatch.setattr(connection, "_send_event", cancel_send)
+        with pytest.raises(asyncio.CancelledError):
+            await connection._handle_response_create(create)
+        assert connection.session.active_response is None
+    elif scenario == "submit_error":
+        await connection._handle_response_create(create)
+        assert connection._response_task is not None
+        await asyncio.wait_for(connection._response_task, timeout=5)
+        done = [e["response"]["status"] for e in _websocket_events(websocket) if e["type"] == "response.done"]
+        assert done == ["failed"]
+    else:
+        await connection._handle_response_create(create)
+        if scenario != "before_start":
+            await asyncio.wait_for(reached.wait(), timeout=5)
+        cancel = types.ResponseCancelEvent(type="response.cancel", event_id="evt_cancel")
+        await connection._handle_response_cancel(cancel)
+
+    assert reached.is_set() == (scenario not in {"during_created", "before_start"})
+    if scenario == "skip_cache":
+        assert signal is None
+    expected = [] if scenario in {"after_submit", "skip_cache"} else ["new_audio", "new_image"]
+    assert sorted(invalidated) == expected
+
+
+@pytest.mark.asyncio
 async def test_rejected_response_create_does_not_cancel_active_response() -> None:
     websocket = _FakeWebSocket()
     connection, _ = _make_connection(max_model_len=5, websocket=websocket)
