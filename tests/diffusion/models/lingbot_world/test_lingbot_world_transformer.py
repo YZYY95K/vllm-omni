@@ -662,19 +662,39 @@ def test_load_weights_uses_parameter_loaders_and_rejects_unknown_model_keys() ->
     for name, param in model.named_parameters():
         torch.testing.assert_close(param, expected_parameters[name])
 
-    first_name = next(iter(checkpoint_weights))
-    partial = _tiny_model(module, num_layers=1)
-    partial_loaded = partial.load_weights([(first_name, checkpoint_weights[first_name])])
-    expected_partial = {first_name}
-    for projection in ("q", "k", "v"):
-        marker = f".self_attn.{projection}."
-        if marker in first_name:
-            expected_partial.add(first_name.replace(marker, ".self_attn.qkv."))
-            break
-    assert partial_loaded == expected_partial
-
     with pytest.raises(KeyError, match="unexpected_model.weight"):
         model.load_weights([("unexpected_model.weight", torch.ones(1))])
+
+
+@pytest.mark.cpu
+@pytest.mark.parametrize("projection", ["q", "k", "v"])
+@pytest.mark.parametrize("suffix", ["weight", "bias"])
+def test_load_weights_does_not_count_incomplete_qkv_as_loaded(projection: str, suffix: str) -> None:
+    model = _tiny_model(attention_tests._load_module(), num_layers=2)
+    weights, _ = _checkpoint_weights_for_model(model)
+    del weights[f"blocks.0.self_attn.{projection}.{suffix}"]
+    # A duplicate cannot replace the missing projection, nor can a different block or suffix.
+    sibling = "k" if projection == "q" else "q"
+    duplicate = f"blocks.0.self_attn.{sibling}.{suffix}"
+    loaded = model.load_weights([*weights.items(), (duplicate, weights[duplicate])])
+
+    assert set(weights) <= loaded
+    assert set(dict(model.named_parameters())) - loaded == {f"blocks.0.self_attn.qkv.{suffix}"}
+
+
+@pytest.mark.cpu
+def test_load_weights_keeps_partial_qkv_updates_independent() -> None:
+    model = _tiny_model(attention_tests._load_module(), num_layers=1)
+    weights, _ = _checkpoint_weights_for_model(model)
+    qkv = model.blocks[0].self_attn.qkv.weight
+    expected = torch.zeros_like(qkv)
+    qkv.zero_()
+    for index, projection in enumerate(("q", "k", "v")):
+        name = f"blocks.0.self_attn.{projection}.weight"
+        loaded = model.load_weights([(name, weights[name])])
+        expected.chunk(3)[index].copy_(weights[name])
+        torch.testing.assert_close(qkv, expected)
+        assert loaded == {name}
 
 
 @pytest.mark.cpu

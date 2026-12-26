@@ -1812,15 +1812,16 @@ class CausalLingBotWorldTransformer3DModel(nn.Module):
 
         params = dict(self.named_parameters())
         loaded: set[str] = set()
-        qkv_mapping = (("q", "q"), ("k", "k"), ("v", "v"))
+        projections = ("q", "k", "v")
+        loaded_qkv_shards: dict[str, set[str]] = {}
         for checkpoint_name, loaded_weight in weights:
             name = checkpoint_name
             shard_id = None
-            for projection_name, projection_shard in qkv_mapping:
-                marker = f".self_attn.{projection_name}."
+            for projection in projections:
+                marker = f".self_attn.{projection}."
                 if marker in name:
                     name = name.replace(marker, ".self_attn.qkv.")
-                    shard_id = projection_shard
+                    shard_id = projection
                     break
             if name not in params:
                 raise KeyError(f"Unexpected LingBot model weight name: {checkpoint_name}")
@@ -1836,11 +1837,14 @@ class CausalLingBotWorldTransformer3DModel(nn.Module):
                 if weight_loader is default_weight_loader:
                     raise RuntimeError(f"Fused LingBot QKV parameter {name} has no stacked weight loader.")
                 weight_loader(param, loaded_weight, shard_id)
-            # DiffusersPipelineLoader compares this return value with the
-            # model parameter namespace.  Packed Q/K/V checkpoint tensors
-            # therefore need to report both their source names and the fused
-            # model parameter they populated, matching Wan's loader contract.
-            loaded.add(checkpoint_name)
+                loaded.add(checkpoint_name)
+                # Partial updates are valid, but DiffusersPipelineLoader treats
+                # the fused name as proof that every slice was initialized.
+                if name.endswith((".weight", ".bias")):
+                    shards = loaded_qkv_shards.setdefault(name, set())
+                    shards.add(shard_id)
+                    if len(shards) < len(projections):
+                        continue
             loaded.add(name)
         # Match the native FP32 autocast islands without repeatedly materializing
         # the large time-projection weight on every probe. Loading first retains
