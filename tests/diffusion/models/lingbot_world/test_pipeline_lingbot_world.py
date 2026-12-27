@@ -2596,6 +2596,7 @@ def test_stepwise_progress_metadata_and_commit_trace(reuse_last_step_kv: bool) -
     assert [call["update_cache"] for call in transformer.calls] == ([False] * (calls_per_chunk - 1) + [True]) * 2
     assert [call["start_frame"] for call in transformer.calls] == [0] * calls_per_chunk + [3] * calls_per_chunk
     assert fake.commits == ["main", "main"]
+    assert "camera" not in state.extra
     for chunk_index, output in enumerate(outputs):
         metadata = output.output["metadata"]["ar_diffusion"]
         assert metadata == {
@@ -2723,6 +2724,17 @@ def test_recorded_replay_far_from_origin_matches_the_whole_path_embedding_exactl
         state = _stepwise_state(num_frames=33)
         state.sampling.extra_args["_lingbot_camera_trajectory"] = recording
         state.sampling.extra_args.pop("_lingbot_camera_action_script")
+        post_decode = pipeline.post_decode
+
+        def check_camera_lifetime(chunk: StepRequestState):
+            # Check each block before the next prepare can replace its camera.
+            assert chunk.extra["camera"].shape == (1, 384, 3, 2, 2)
+            camera = weakref.ref(chunk.extra["camera"])
+            output = post_decode(chunk)
+            assert camera() is None
+            return output
+
+        monkeypatch.setattr(pipeline, "post_decode", check_camera_lifetime)
         with pipeline.bind_ar_diffusion_state(state.request_id, _FakeARState(state.request_id)):
             _run_stepwise(pipeline, state)
         retained = state.extra["camera_trajectory_cache"]
@@ -2730,7 +2742,6 @@ def test_recorded_replay_far_from_origin_matches_the_whole_path_embedding_exactl
         torch.testing.assert_close(retained.intrinsics, latent_trajectory.intrinsics, rtol=0.0, atol=0.0)
         prepared = state.extra["camera_embedding_cache"]
         assert prepared.poses.shape == (9, 4, 4) and prepared.intrinsics.shape == (9, 4)
-        assert state.extra["camera"].shape == (1, 384, 3, 2, 2)
     else:
         sampling = _SamplingParams(num_frames=33)
         sampling.extra_args["_lingbot_camera_trajectory"] = recording
