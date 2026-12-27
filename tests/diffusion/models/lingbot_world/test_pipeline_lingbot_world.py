@@ -2612,7 +2612,41 @@ def test_stepwise_progress_metadata_and_commit_trace(reuse_last_step_kv: bool) -
         assert output.output["payload"]["latents"].shape == (1, 16, 3, 2, 2)
 
 
-def test_stepwise_trajectory_camera_matches_request_mode_under_non_uniform_speed(monkeypatch) -> None:
+def test_stepwise_recorded_trajectory_only_materializes_one_camera_block(monkeypatch, mocker) -> None:
+    from vllm_omni.diffusion.models.lingbot_world import camera as camera_module
+
+    module = _load_pipeline_module()
+    pipeline = _pipeline(module, transformer=_RecordingTransformer())
+    pipeline._ar_height = pipeline._ar_width = 16
+    state = _stepwise_state(num_frames=33)
+    poses = torch.eye(4).repeat(33, 1, 1)
+    poses[:, 0, 3] = torch.arange(33)
+    state.sampling.extra_args["_lingbot_camera_trajectory"] = _CameraTrajectory(
+        poses=poses, intrinsics=torch.tensor([[100.0, 100.0, 8.0, 8.0]]).repeat(33, 1)
+    )
+    state.sampling.extra_args.pop("_lingbot_camera_action_script")
+
+    monkeypatch.setattr(module, "interpolate_camera_trajectory", camera_module.interpolate_camera_trajectory)
+    monkeypatch.setattr(module, "build_plucker_embedding", camera_module.build_plucker_embedding)
+    interpolate = mocker.spy(module, "interpolate_camera_trajectory")
+    fold = mocker.spy(module, "_fold_camera_embedding")
+    commit = mocker.spy(pipeline._dmd_blocks, "commit_block_kv")
+    with pipeline.bind_ar_diffusion_state(state.request_id, _FakeARState(state.request_id)):
+        _run_stepwise(pipeline, state)
+
+    # A view into a full recording has the right shape but pins every block.
+    assert [call.args[0].shape[0] for call in fold.call_args_list] == [3, 3, 3]
+    for call in commit.call_args_list:
+        camera = call.kwargs["camera"]
+        assert camera.untyped_storage().nbytes() == camera.nbytes
+    assert "camera" not in state.extra
+    interpolate.assert_called_once()
+    # WorldKV still needs the absolute pose at the center of the last block.
+    torch.testing.assert_close(state.extra["retrieval_pose"], poses[28])
+
+
+@pytest.mark.parametrize("dtype", [torch.float32, torch.bfloat16])
+def test_stepwise_trajectory_camera_matches_request_mode_under_non_uniform_speed(monkeypatch, dtype) -> None:
     """A trajectory that slows down between blocks must condition every stepwise
     chunk exactly as request mode does. Request mode embeds the whole trajectory
     once; embedding per chunk would re-normalize each block's framewise
@@ -2624,7 +2658,8 @@ def test_stepwise_trajectory_camera_matches_request_mode_under_non_uniform_speed
     # The fixture stubs the ray embedding with a pose-blind ramp; parity needs
     # the real geometry so a scale mismatch actually shows up.
     monkeypatch.setattr(module, "build_plucker_embedding", camera_module.build_plucker_embedding)
-    transformer = _RecordingTransformer()
+    monkeypatch.setattr(module, "interpolate_camera_trajectory", camera_module.interpolate_camera_trajectory)
+    transformer = _RecordingTransformer(dtype=dtype)
     pipeline = _pipeline(module, transformer=transformer)
     pipeline._ar_height = 16
     pipeline._ar_width = 16
@@ -2632,13 +2667,13 @@ def test_stepwise_trajectory_camera_matches_request_mode_under_non_uniform_speed
     # Six latent frames -> two 3-frame blocks. The first block moves at full
     # speed and everything after it at a tenth of that, so a per-chunk
     # normalization would rescale the second block by 10x.
-    steps = torch.tensor([1.0] * 3 + [0.1] * 18)
+    steps = torch.tensor([1.0] * 9 + [0.1] * 12)
     poses = torch.eye(4).repeat(21, 1, 1)
     poses[:, 2, 3] = torch.cumsum(steps, dim=0) - steps[0]
-    trajectory = _CameraTrajectory(
-        poses=poses,
-        intrinsics=torch.tensor([[100.0, 100.0, 8.0, 8.0]]).repeat(21, 1),
-    )
+    poses[12:, :2, :2] = torch.tensor([[0.0, -1.0], [1.0, 0.0]])
+    intrinsics = torch.tensor([[100.0, 100.0, 8.0, 8.0]]).repeat(21, 1)
+    intrinsics[:, 0] += torch.arange(21)
+    trajectory = _CameraTrajectory(poses=poses, intrinsics=intrinsics)
 
     sampling = _SamplingParams(num_frames=21)
     sampling.extra_args["_lingbot_camera_trajectory"] = trajectory
@@ -2755,7 +2790,7 @@ def test_prepare_next_chunk_rejects_live_camera_with_scripted_paths() -> None:
         with pytest.raises(ValueError, match="camera_action_script"):
             pipeline.prepare_next_chunk(state)
 
-    # Scenario 2, input pre-scripted camera trajectory via embedding cache
+    # Scenario 2, replay a recorded camera trajectory.
     poses = torch.eye(4).repeat(21, 1, 1)
     trajectory = _CameraTrajectory(
         poses=poses,
@@ -2766,9 +2801,11 @@ def test_prepare_next_chunk_rejects_live_camera_with_scripted_paths() -> None:
     state.sampling.extra_args.pop("_lingbot_camera_action_script")
     with pipeline.bind_ar_diffusion_state(state.request_id, _FakeARState(state.request_id)):  # pyright: ignore[reportArgumentType]
         pipeline.prepare_encode(state)
+        # The prepared session must still own the camera without the original sampling arguments.
+        state.sampling.extra_args = {}
         assert state.extra.get("camera_embedding_cache") is not None
         state.interaction_sessions["camera"] = CameraSession(has_received_input=True)
-        with pytest.raises(ValueError, match="camera_embedding_cache"):
+        with pytest.raises(ValueError, match="action_path"):
             pipeline.prepare_next_chunk(state)
 
 

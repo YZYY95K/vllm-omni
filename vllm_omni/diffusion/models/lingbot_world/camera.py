@@ -422,7 +422,18 @@ def _prepare_framewise_poses(
     return relative_poses
 
 
-def build_plucker_embedding(
+@dataclass(frozen=True)
+class PluckerGeometry:
+    """Normalized framewise motion and intrinsics, before expanding pixels."""
+
+    framewise_poses: torch.Tensor
+    intrinsics: torch.Tensor
+    grid_x: torch.Tensor
+    grid_y: torch.Tensor
+    dtype: torch.dtype
+
+
+def prepare_plucker_geometry(
     trajectory: CameraTrajectory,
     *,
     height: int,
@@ -432,8 +443,8 @@ def build_plucker_embedding(
     device: torch.device,
     dtype: torch.dtype,
     translation_scale: float | None = None,
-) -> torch.Tensor:
-    """Build checkpoint-ordered ``(ray origin, ray direction)`` channels."""
+) -> PluckerGeometry:
+    """Use the entire path for pose deltas and scale, including across block boundaries."""
 
     _validate_trajectory(trajectory)
     dimensions = {
@@ -464,14 +475,20 @@ def build_plucker_embedding(
     x_coordinates = (torch.arange(target_width, device=device, dtype=compute_dtype) + 0.5) * (width / target_width)
     y_coordinates = (torch.arange(target_height, device=device, dtype=compute_dtype) + 0.5) * (height / target_height)
     grid_y, grid_x = torch.meshgrid(y_coordinates, x_coordinates, indexing="ij")
-    grid_x = grid_x.unsqueeze(0)
-    grid_y = grid_y.unsqueeze(0)
+    return PluckerGeometry(poses, intrinsics, grid_x, grid_y, dtype)
+
+
+def project_plucker_rays(geometry: PluckerGeometry, frames: slice) -> torch.Tensor:
+    """Expand only the requested frames to checkpoint-ordered origin and direction channels."""
+
+    poses = geometry.framewise_poses[frames]
+    intrinsics = geometry.intrinsics[frames]
 
     # Pinhole back-projection: pixel (x, y) becomes the camera-space direction
     # ((x-cx)/fx, (y-cy)/fy, 1), which is normalized before rotation.
     fx, fy, cx, cy = intrinsics.unbind(dim=1)
-    camera_x = (grid_x - cx[:, None, None]) / fx[:, None, None]
-    camera_y = (grid_y - cy[:, None, None]) / fy[:, None, None]
+    camera_x = (geometry.grid_x - cx[:, None, None]) / fx[:, None, None]
+    camera_y = (geometry.grid_y - cy[:, None, None]) / fy[:, None, None]
     camera_directions = torch.stack(
         (camera_x, camera_y, torch.ones_like(camera_x)),
         dim=-1,
@@ -490,4 +507,30 @@ def build_plucker_embedding(
     ray_origins = poses[:, None, None, :3, 3].expand_as(world_directions)
 
     embedding = torch.cat((ray_origins, world_directions), dim=-1)
-    return embedding.permute(0, 3, 1, 2).contiguous().to(dtype=dtype)
+    return embedding.permute(0, 3, 1, 2).contiguous().to(dtype=geometry.dtype)
+
+
+def build_plucker_embedding(
+    trajectory: CameraTrajectory,
+    *,
+    height: int,
+    width: int,
+    target_height: int,
+    target_width: int,
+    device: torch.device,
+    dtype: torch.dtype,
+    translation_scale: float | None = None,
+) -> torch.Tensor:
+    """Build checkpoint-ordered ``(ray origin, ray direction)`` channels."""
+
+    geometry = prepare_plucker_geometry(
+        trajectory,
+        height=height,
+        width=width,
+        target_height=target_height,
+        target_width=target_width,
+        device=device,
+        dtype=dtype,
+        translation_scale=translation_scale,
+    )
+    return project_plucker_rays(geometry, slice(None))

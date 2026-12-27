@@ -53,6 +53,8 @@ from vllm_omni.diffusion.models.lingbot_world.camera import (
     build_plucker_embedding,
     interpolate_camera_trajectory,
     load_camera_trajectory,
+    prepare_plucker_geometry,
+    project_plucker_rays,
     resolve_trusted_action_directory,
 )
 from vllm_omni.diffusion.models.lingbot_world.dmd_block import ARBlockContext, LingBotDMDBlockRunner, LingBotDMDStep
@@ -2139,7 +2141,7 @@ class LingBotWorldCausalDMDPipeline(
             dtype=dtype,
         )
         camera_trajectory_cache = None
-        camera_embedding_cache = None
+        camera_geometry = None
         if inputs.camera_trajectory is not None:
             available_frames = int(inputs.camera_trajectory.poses.shape[0])
             if available_frames < inputs.num_frames:
@@ -2152,12 +2154,18 @@ class LingBotWorldCausalDMDPipeline(
                 intrinsics=inputs.camera_trajectory.intrinsics[: inputs.num_frames],
             )
             camera_trajectory_cache = interpolate_camera_trajectory(truncated, inputs.num_latent_frames)
-            # Embed the whole trajectory once, exactly as request mode does, and
-            # slice it per block in ``_prepare_next_chunk``. Embedding each chunk
-            # on its own would normalize that block's framewise translations by
-            # its own largest step, so a slow block would be conditioned as
-            # full-speed motion and drift from offline replay of the same path.
-            camera_embedding_cache, _ = self._prepare_camera(inputs, dtype=dtype)
+            # Normalize motion once, as in offline replay. The first delta of
+            # each block includes the preceding pose, even when speed changes.
+            # Defer the much larger per-pixel rays until the block is needed.
+            camera_geometry = prepare_plucker_geometry(
+                camera_trajectory_cache,
+                height=inputs.height,
+                width=inputs.width,
+                target_height=inputs.height,
+                target_width=inputs.width,
+                device=self.device,
+                dtype=dtype,
+            )
         state.prompt_embeds = prompt_embeds
         state.chunk_index = 0
         state.step_index = 0
@@ -2179,7 +2187,8 @@ class LingBotWorldCausalDMDPipeline(
             "camera_tail": None,
             "camera_action_script": inputs.camera_action_script,
             "camera_trajectory_cache": camera_trajectory_cache,
-            "camera_embedding_cache": camera_embedding_cache,
+            # This key also signals recorded replay when only step state is available.
+            "camera_embedding_cache": camera_geometry,
         }
         self._ar_text_caches(
             prompt_embeds,
@@ -2235,16 +2244,16 @@ class LingBotWorldCausalDMDPipeline(
                 dtype=extra["dtype"],
                 previous=previous,
             )
-        elif extra.get("camera_embedding_cache") is not None:
+        elif (geometry := extra.get("camera_embedding_cache")) is not None:
             if (
                 (camera_session := state.interaction_sessions.get("camera"))
                 and isinstance(camera_session, CameraSession)
                 and camera_session.has_received_input
             ):
-                raise ValueError("Cannot use mid-generation camera interaction together with camera_embedding_cache; ")
+                raise ValueError("Cannot use mid-generation camera interaction together with action_path.")
             trajectory = extra["camera_trajectory_cache"]
             retrieval_pose = trajectory.poses[start_frame + block_frames // 2]
-            camera = extra["camera_embedding_cache"][:, :, start_frame:stop_frame]
+            camera = _fold_camera_embedding(project_plucker_rays(geometry, slice(start_frame, stop_frame)))
             camera_tail = CameraTrajectory(
                 poses=trajectory.poses[stop_frame - 1 : stop_frame].clone(),
                 intrinsics=trajectory.intrinsics[stop_frame - 1 : stop_frame].clone(),
@@ -2403,7 +2412,7 @@ class LingBotWorldCausalDMDPipeline(
         self._dmd_blocks.commit_block_kv(
             latents=latents,
             condition=extra["condition"],
-            camera=extra["camera"],
+            camera=extra.pop("camera"),
             prompt_embeds=cast(torch.Tensor, state.prompt_embeds),
             cache=None,
             ar=self._ar_block_context(extra["ar_cross_attention"]),
