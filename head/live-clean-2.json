@@ -1,0 +1,384 @@
+{
+  "blocks": [
+    {
+      "after_post_decode": {
+        "key": false,
+        "storage": false,
+        "tensor": false
+      },
+      "before_writeback": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "camera_bytes": 294912,
+      "camera_sha256": "58a3d4d55d9e96b62112f53e571e5a818596484b72704fb551b5f6595af934f5",
+      "cpu_block_ns": 360938800,
+      "event": {
+        "applied_in_block": 0,
+        "boundary_at": 100.0,
+        "event_id": "move-0",
+        "injected_at": 99.75,
+        "payload": {
+          "data": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "translation": [
+              0.0125,
+              0.0,
+              0.05
+            ]
+          },
+          "mode": "velocity"
+        },
+        "started": [
+          "move-0"
+        ]
+      },
+      "frames": 9,
+      "index": 0,
+      "kv_commits": 1,
+      "kv_end": [
+        48,
+        48
+      ],
+      "latent_sha256": "12a9f071f88687fc712edb0d011defe3ad0c72828ac4dd41c745fb0f7b7784c7",
+      "observed_camera_storage_bytes_after": 0,
+      "retrieval_sha256": "71163e3ad95c219d2c6b47fd742bea324695e69700ec101b2411bd1d6c26f0c2",
+      "rgb_sha256": "35d1f1e94446c7cd805191605f6dd8aa5c5a914aea952f747980befc06098f75",
+      "terminal": false,
+      "video_decode_entry": {
+        "key": false,
+        "storage": false,
+        "tensor": false
+      }
+    },
+    {
+      "after_post_decode": {
+        "key": false,
+        "storage": false,
+        "tensor": false
+      },
+      "before_writeback": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "camera_bytes": 294912,
+      "camera_sha256": "ffbe04f6b8af6d963451abe8563770d72ef08efd56c1b043612aae6a4a1af811",
+      "cpu_block_ns": 564866400,
+      "event": {
+        "applied_in_block": 1,
+        "boundary_at": 100.75,
+        "event_id": "move-1",
+        "injected_at": 100.5,
+        "payload": {
+          "data": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "translation": [
+              0.025,
+              0.0,
+              0.05
+            ]
+          },
+          "mode": "velocity"
+        },
+        "started": [
+          "move-1"
+        ]
+      },
+      "frames": 12,
+      "index": 1,
+      "kv_commits": 2,
+      "kv_end": [
+        96,
+        96
+      ],
+      "latent_sha256": "5753db407e4a030a73f41265a77d868bfe86ae8510cf4f5f6230da793eb316f2",
+      "observed_camera_storage_bytes_after": 0,
+      "retrieval_sha256": "235a8b6ba57beebd7199ef78e3b92aad1e1c5269c6bc183138fe363e8f77dea8",
+      "rgb_sha256": "035391d39a0cce7d2a321f03aba371c5a6f7f8e603d855d7d648df1e0c2ff80b",
+      "terminal": false,
+      "video_decode_entry": {
+        "key": false,
+        "storage": false,
+        "tensor": false
+      }
+    },
+    {
+      "after_post_decode": {
+        "key": false,
+        "storage": false,
+        "tensor": false
+      },
+      "before_writeback": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "camera_bytes": 294912,
+      "camera_sha256": "dac252590082be7faf8a5b9288d59cf18ba31189d09023c542a304557197389e",
+      "cpu_block_ns": 473932400,
+      "event": {
+        "applied_in_block": 2,
+        "boundary_at": 101.5,
+        "event_id": "move-2",
+        "injected_at": 101.25,
+        "payload": {
+          "data": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "translation": [
+              0.037500000000000006,
+              0.0,
+              0.05
+            ]
+          },
+          "mode": "velocity"
+        },
+        "started": [
+          "move-2"
+        ]
+      },
+      "frames": 12,
+      "index": 2,
+      "kv_commits": 3,
+      "kv_end": [
+        144,
+        144
+      ],
+      "latent_sha256": "1b55216b8968740708ab6b4f096c8ef62f4d18c6a94aa6fd021649ebcd3d065a",
+      "observed_camera_storage_bytes_after": 0,
+      "retrieval_sha256": "a6d51cf84f3a472808524f9b5923ea46fccdc1b586762693ca1030a08dc7194d",
+      "rgb_sha256": "f279f86275db4433814be5db89965a91f29ff0c3c5cfccc56e6493aff6151743",
+      "terminal": false,
+      "video_decode_entry": {
+        "key": false,
+        "storage": false,
+        "tensor": false
+      }
+    },
+    {
+      "after_post_decode": {
+        "key": false,
+        "storage": false,
+        "tensor": false
+      },
+      "before_writeback": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "camera_bytes": 294912,
+      "camera_sha256": "7239074b005686448e1d85aae1a269c3736028389381376881b66965a7435b44",
+      "cpu_block_ns": 446746100,
+      "event": {
+        "applied_in_block": 3,
+        "boundary_at": 102.25,
+        "event_id": "move-3",
+        "injected_at": 102.0,
+        "payload": {
+          "data": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "translation": [
+              0.0125,
+              0.0,
+              0.05
+            ]
+          },
+          "mode": "velocity"
+        },
+        "started": [
+          "move-3"
+        ]
+      },
+      "frames": 12,
+      "index": 3,
+      "kv_commits": 4,
+      "kv_end": [
+        192,
+        192
+      ],
+      "latent_sha256": "01407a4c73310ac44ca6e4fa9ef7f4c6a1ccd547e4835361e19aed7811be81de",
+      "observed_camera_storage_bytes_after": 0,
+      "retrieval_sha256": "80026671d04ee62e72487db1270d0f6e2a578060f7d3190fb90b124cb1778749",
+      "rgb_sha256": "47bab2f3823723ea743c6dfebbc22d6ab0fe524bfd2c6f72016a6473325a7f51",
+      "terminal": false,
+      "video_decode_entry": {
+        "key": false,
+        "storage": false,
+        "tensor": false
+      }
+    },
+    {
+      "after_post_decode": {
+        "key": false,
+        "storage": false,
+        "tensor": false
+      },
+      "before_writeback": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "camera_bytes": 294912,
+      "camera_sha256": "d86452874ddbc26970abae71051d3a61327e10c8bf69f4d3df156f864ddc1d05",
+      "cpu_block_ns": 456242300,
+      "event": {
+        "applied_in_block": 4,
+        "boundary_at": 103.0,
+        "event_id": "move-4",
+        "injected_at": 102.75,
+        "payload": {
+          "data": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "translation": [
+              0.025,
+              0.0,
+              0.05
+            ]
+          },
+          "mode": "velocity"
+        },
+        "started": [
+          "move-4"
+        ]
+      },
+      "frames": 12,
+      "index": 4,
+      "kv_commits": 5,
+      "kv_end": [
+        240,
+        240
+      ],
+      "latent_sha256": "41411a181c221dc6e9d25af32c87570918f417ca1bc725aba4d0e19766c151eb",
+      "observed_camera_storage_bytes_after": 0,
+      "retrieval_sha256": "697a16a4d6dcbd8a320bad6b8fc208471f5f9a9f477e1d01da4ea8953afc8bfd",
+      "rgb_sha256": "80cd05467d1c0ed6082b7ce054f0a696f934315e78b940a7d65e1bf16042daab",
+      "terminal": false,
+      "video_decode_entry": {
+        "key": false,
+        "storage": false,
+        "tensor": false
+      }
+    },
+    {
+      "after_post_decode": {
+        "key": false,
+        "storage": false,
+        "tensor": false
+      },
+      "before_writeback": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "camera_bytes": 294912,
+      "camera_sha256": "84d9626fa2e48e96a3a8aac31a755fa4cb3d237b0b1ea6ec3a2a2d15ff52e009",
+      "cpu_block_ns": 461128900,
+      "event": {
+        "applied_in_block": 5,
+        "boundary_at": 103.75,
+        "event_id": "move-5",
+        "injected_at": 103.5,
+        "payload": {
+          "data": {
+            "rotation": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "translation": [
+              0.037500000000000006,
+              0.0,
+              0.05
+            ]
+          },
+          "mode": "velocity"
+        },
+        "started": [
+          "move-5"
+        ]
+      },
+      "frames": 12,
+      "index": 5,
+      "kv_commits": 6,
+      "kv_end": [
+        288,
+        288
+      ],
+      "latent_sha256": "591d835ab8b36831bba1f2379938632ccd453927b43f15265229da072080b76e",
+      "observed_camera_storage_bytes_after": 0,
+      "retrieval_sha256": "29ab33150de94c1ff38976d3090483a6b0ef655dab922e7901e564d6061f01e7",
+      "rgb_sha256": "ef3600ce9785c3349778312c57f5489a2bfb2d77c7263a4bfa3fd6dfb4d786ae",
+      "terminal": true,
+      "video_decode_entry": {
+        "key": false,
+        "storage": false,
+        "tensor": false
+      }
+    }
+  ],
+  "camera_source": "live",
+  "closed": true,
+  "emitted_block_ms": [
+    360.939,
+    564.866,
+    473.932,
+    446.746,
+    456.242,
+    461.129
+  ],
+  "events": [
+    "encode",
+    "prepare",
+    "denoise x4",
+    "commit",
+    "decode",
+    "finished",
+    "close"
+  ],
+  "finished": true,
+  "repeat": 2,
+  "reuse_last_step_kv": false,
+  "session": "live-clean-2",
+  "terminal": {
+    "decoder_states": 0,
+    "finished": true,
+    "remaining_pipeline_sessions": 0,
+    "request_done": true
+  },
+  "timing_scope": "CPU instrumented block, includes camera digest and observation; no encoding, no network",
+  "video": {
+    "duration_s": 4.3125,
+    "file_sha256": "d86464a6b3f2ab47448cc833385027a003aa4cab6e06e24ef2a60639636760c2",
+    "fps": 16,
+    "frames": 69,
+    "pre_encode_rgb_sha256": "f28c6043db94d934a2d019c8f6c9ab283c22ec24cec4f2c7a1a1bf9e8b10c56f",
+    "readback_rgb_sha256": "db1e646d12699b9971ea4e86e1458ea8578d67e54e90c292a80611b163627281"
+  }
+}

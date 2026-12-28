@@ -1,0 +1,252 @@
+{
+  "blocks": [
+    {
+      "after_post_decode": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "before_writeback": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "camera_bytes": 1769472,
+      "camera_sha256": "0dd74dfc7ac90fe2e2576c4eca844f4037e6644c07bfcdc2e2581f222d72193b",
+      "cpu_block_ns": 356393800,
+      "event": {
+        "recorded_frame": 0
+      },
+      "frames": 9,
+      "index": 0,
+      "kv_commits": 1,
+      "kv_end": [
+        48,
+        48
+      ],
+      "latent_sha256": "96bc94736da9344af663ecbcaa41314ae8b9742a3632048d6f40526fd02bd77c",
+      "observed_camera_storage_bytes_after": 1769472,
+      "retrieval_sha256": "882fe5b2c9408720d1d070632f41e2d7bb9630888131bc2e0d9f28b7e3f1b3f8",
+      "rgb_sha256": "da58e767907c9740b01e087732f87ade1267425a89c7bd5670a0f7d9e8bc2c9d",
+      "terminal": false,
+      "video_decode_entry": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      }
+    },
+    {
+      "after_post_decode": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "before_writeback": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "camera_bytes": 1769472,
+      "camera_sha256": "ef80584b0d7b64dcc3101ba2df9c4a5a4f7642e87aee270965c0e675b11a13ba",
+      "cpu_block_ns": 438624800,
+      "event": {
+        "recorded_frame": 3
+      },
+      "frames": 12,
+      "index": 1,
+      "kv_commits": 2,
+      "kv_end": [
+        96,
+        96
+      ],
+      "latent_sha256": "ad08d4ead3903e1fc8b00f53fa7c51cb9d1831b9c3dc07ccf6da393b5c2f040f",
+      "observed_camera_storage_bytes_after": 1769472,
+      "retrieval_sha256": "f3d6232f66f802d1d694638d2b5bbc5b82b835303c2839a41e2a09bd5b343b27",
+      "rgb_sha256": "50d2ad4faea53a7f902222bb3c46bc6ff6899dba437d04ef66928f2912256099",
+      "terminal": false,
+      "video_decode_entry": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      }
+    },
+    {
+      "after_post_decode": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "before_writeback": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "camera_bytes": 1769472,
+      "camera_sha256": "ccd5dda0df42b7b1629441ea9b5854ead872c3012c3f693897de82c3e1c00351",
+      "cpu_block_ns": 478177200,
+      "event": {
+        "recorded_frame": 6
+      },
+      "frames": 12,
+      "index": 2,
+      "kv_commits": 3,
+      "kv_end": [
+        144,
+        144
+      ],
+      "latent_sha256": "f41c7e9f731c158e723ed1c5181212fc68853c0a2158139c340896c65678c3a8",
+      "observed_camera_storage_bytes_after": 1769472,
+      "retrieval_sha256": "1c8ef50305669ce4d283ca70284e38fc91d3e27ab7350b1b631bf8e5e704fe96",
+      "rgb_sha256": "b6392841aa4e9bdb81cb37447827d1af16ba8a3ec24736111cbdccd6f8333600",
+      "terminal": false,
+      "video_decode_entry": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      }
+    },
+    {
+      "after_post_decode": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "before_writeback": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "camera_bytes": 1769472,
+      "camera_sha256": "cf508c3e5e390c6a7bcdf9115c650437e933c07a2bbb96ce80de3cb34a574020",
+      "cpu_block_ns": 512899500,
+      "event": {
+        "recorded_frame": 9
+      },
+      "frames": 12,
+      "index": 3,
+      "kv_commits": 4,
+      "kv_end": [
+        192,
+        192
+      ],
+      "latent_sha256": "bec176c43044a53039cc79aa797c73776628797b30add98c5067c91de447c957",
+      "observed_camera_storage_bytes_after": 1769472,
+      "retrieval_sha256": "de22724b2dfa996168eccd55e8e12a5bdeb41789eb5cee0d8717a3606d8221a7",
+      "rgb_sha256": "d87c7c9347ebddf4e18345ea8f70e475741aca1dd040376b02f1657f245b4b97",
+      "terminal": false,
+      "video_decode_entry": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      }
+    },
+    {
+      "after_post_decode": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "before_writeback": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "camera_bytes": 1769472,
+      "camera_sha256": "f2d06a887e2997053c3f85a203d4e5733b3b16383d3da5a7570985bac275b76b",
+      "cpu_block_ns": 477042300,
+      "event": {
+        "recorded_frame": 12
+      },
+      "frames": 12,
+      "index": 4,
+      "kv_commits": 5,
+      "kv_end": [
+        240,
+        240
+      ],
+      "latent_sha256": "6fbb51131fdc767fb1625fb1a2e3316b024eec7fd1f1d56c55527b72e5b3d3be",
+      "observed_camera_storage_bytes_after": 1769472,
+      "retrieval_sha256": "b8cf325b844980433e610f08088fbebc6e0fd16888860e1a8732543100a869e1",
+      "rgb_sha256": "c3f45c161266d5ca2cc24a0a05748914b37c998de38a7c4ca45cb749993529ce",
+      "terminal": false,
+      "video_decode_entry": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      }
+    },
+    {
+      "after_post_decode": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "before_writeback": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      },
+      "camera_bytes": 1769472,
+      "camera_sha256": "fce56320b3f821bf542eb683dee134ea0dd21ecea9b3614821a3ea355b9c7e0f",
+      "cpu_block_ns": 528626000,
+      "event": {
+        "recorded_frame": 15
+      },
+      "frames": 12,
+      "index": 5,
+      "kv_commits": 6,
+      "kv_end": [
+        288,
+        288
+      ],
+      "latent_sha256": "756e3043775d6fcc7c67a19ec4fcc86c06a859d2d6a468a2d78633c6d30ed4c6",
+      "observed_camera_storage_bytes_after": 1769472,
+      "retrieval_sha256": "b0f4c35eaa47bd84e7102923c775999c62a82e07d24cef93f6ef9c5eae5984e7",
+      "rgb_sha256": "c7d82d2f9bbb7f5e1604c81990c10fecddba827a90457d997fd8168747cb15d4",
+      "terminal": true,
+      "video_decode_entry": {
+        "key": true,
+        "storage": true,
+        "tensor": true
+      }
+    }
+  ],
+  "camera_source": "recorded",
+  "closed": true,
+  "emitted_block_ms": [
+    356.394,
+    438.625,
+    478.177,
+    512.899,
+    477.042,
+    528.626
+  ],
+  "events": [
+    "encode",
+    "prepare",
+    "denoise x4",
+    "commit",
+    "decode",
+    "finished",
+    "close"
+  ],
+  "finished": true,
+  "repeat": 2,
+  "reuse_last_step_kv": false,
+  "session": "recorded-clean-2",
+  "terminal": {
+    "decoder_states": 0,
+    "finished": true,
+    "remaining_pipeline_sessions": 0,
+    "request_done": true
+  },
+  "timing_scope": "CPU instrumented block, includes camera digest and observation; no encoding, no network",
+  "video": {
+    "duration_s": 4.3125,
+    "file_sha256": "40a3175adf68868c82344ed0bcaafd6f14d758d7181447c579a79c0c1ef2a18f",
+    "fps": 16,
+    "frames": 69,
+    "pre_encode_rgb_sha256": "1d77e4123c58339903e476ba25ce5273f31359534d0d204ae1efc34d30cfd1d0",
+    "readback_rgb_sha256": "f3e791f4569da190a965d298360324ea87b2695f475fa08822add97884652b16"
+  }
+}

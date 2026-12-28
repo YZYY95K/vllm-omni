@@ -1,0 +1,186 @@
+{
+  "cases": [
+    {
+      "diagnostic_timings": [
+        {
+          "instrumented_cpu_ms_median": 444.333,
+          "max_block": 2,
+          "max_ms": 531.27,
+          "max_run": 1
+        },
+        {
+          "instrumented_cpu_ms_median": 461.828,
+          "max_block": 4,
+          "max_ms": 487.363,
+          "max_run": 1
+        }
+      ],
+      "kv": "clean",
+      "representative": {
+        "duration_s": 4.3125,
+        "file_sha256": "4827a3c2cf74ef1f2bab0b0d379f1e84cb208cbb6fd5df39c30bd13ff1fdfc8b",
+        "fps": 16,
+        "frames": 69,
+        "pre_encode_rgb_sha256": "fe3ff4c9c223d67833b72cca92e21fae336d1bb861e3312502e0cd6179b1d025",
+        "readback_rgb_sha256": "6a8ae4029a0a87b0965bee502613379e2310e925c2cb1b3d864dcf4e39678845"
+      },
+      "source": "script",
+      "storage_survives_on_head": false
+    },
+    {
+      "diagnostic_timings": [
+        {
+          "instrumented_cpu_ms_median": 461.393,
+          "max_block": 4,
+          "max_ms": 547.328,
+          "max_run": 2
+        },
+        {
+          "instrumented_cpu_ms_median": 502.106,
+          "max_block": 3,
+          "max_ms": 546.55,
+          "max_run": 1
+        }
+      ],
+      "kv": "reuse",
+      "representative": {
+        "duration_s": 4.3125,
+        "file_sha256": "cc7408fe16fca248e88232a61bedc46c381521d89f0bd12cf13cada2a1ac0969",
+        "fps": 16,
+        "frames": 69,
+        "pre_encode_rgb_sha256": "9aadca4892b0e5628dca2cf10dbe5394787d671d55ec40d7cba7faf033ff99e6",
+        "readback_rgb_sha256": "b7ede871638a8ef3b5d4b802914ed5b6e946d6c634fa0c3ef87c0b7405ad3f03"
+      },
+      "source": "script",
+      "storage_survives_on_head": false
+    },
+    {
+      "diagnostic_timings": [
+        {
+          "instrumented_cpu_ms_median": 490.26,
+          "max_block": 2,
+          "max_ms": 722.821,
+          "max_run": 2
+        },
+        {
+          "instrumented_cpu_ms_median": 468.919,
+          "max_block": 2,
+          "max_ms": 624.665,
+          "max_run": 1
+        }
+      ],
+      "kv": "clean",
+      "representative": {
+        "duration_s": 4.3125,
+        "file_sha256": "d86464a6b3f2ab47448cc833385027a003aa4cab6e06e24ef2a60639636760c2",
+        "fps": 16,
+        "frames": 69,
+        "pre_encode_rgb_sha256": "f28c6043db94d934a2d019c8f6c9ab283c22ec24cec4f2c7a1a1bf9e8b10c56f",
+        "readback_rgb_sha256": "db1e646d12699b9971ea4e86e1458ea8578d67e54e90c292a80611b163627281"
+      },
+      "source": "live",
+      "storage_survives_on_head": false
+    },
+    {
+      "diagnostic_timings": [
+        {
+          "instrumented_cpu_ms_median": 455.031,
+          "max_block": 4,
+          "max_ms": 498.405,
+          "max_run": 1
+        },
+        {
+          "instrumented_cpu_ms_median": 524.253,
+          "max_block": 5,
+          "max_ms": 633.435,
+          "max_run": 2
+        }
+      ],
+      "kv": "reuse",
+      "representative": {
+        "duration_s": 4.3125,
+        "file_sha256": "92799b081f367c74cc2d680f737a7e690983c6d5483d9edd87693d642da7fc5f",
+        "fps": 16,
+        "frames": 69,
+        "pre_encode_rgb_sha256": "22a73a52adf84032f7e031c8a0bd86912b2d22cbbd43b3849c616ae0b3bdd8cc",
+        "readback_rgb_sha256": "82c6abb16ae11b2819f7d3b707f1e15215623d9bccb77263cdeb7ccc0821e459"
+      },
+      "source": "live",
+      "storage_survives_on_head": false
+    },
+    {
+      "diagnostic_timings": [
+        {
+          "instrumented_cpu_ms_median": 476.706,
+          "max_block": 4,
+          "max_ms": 588.224,
+          "max_run": 1
+        },
+        {
+          "instrumented_cpu_ms_median": 464.82,
+          "max_block": 1,
+          "max_ms": 547.312,
+          "max_run": 2
+        }
+      ],
+      "kv": "clean",
+      "representative": {
+        "duration_s": 4.3125,
+        "file_sha256": "40a3175adf68868c82344ed0bcaafd6f14d758d7181447c579a79c0c1ef2a18f",
+        "fps": 16,
+        "frames": 69,
+        "pre_encode_rgb_sha256": "1d77e4123c58339903e476ba25ce5273f31359534d0d204ae1efc34d30cfd1d0",
+        "readback_rgb_sha256": "f3e791f4569da190a965d298360324ea87b2695f475fa08822add97884652b16"
+      },
+      "source": "recorded",
+      "storage_survives_on_head": true
+    },
+    {
+      "diagnostic_timings": [
+        {
+          "instrumented_cpu_ms_median": 487.069,
+          "max_block": 3,
+          "max_ms": 517.413,
+          "max_run": 2
+        },
+        {
+          "instrumented_cpu_ms_median": 475.409,
+          "max_block": 4,
+          "max_ms": 649.277,
+          "max_run": 2
+        }
+      ],
+      "kv": "reuse",
+      "representative": {
+        "duration_s": 4.3125,
+        "file_sha256": "5930db63c715285046d5f7cbbd8955df6215c9067e0151d4f4ebc10393db0576",
+        "fps": 16,
+        "frames": 69,
+        "pre_encode_rgb_sha256": "8f8bc3f810ef502e376b9eea4c681bb05b42cc257b892f35e0c99ba39358dc9d",
+        "readback_rgb_sha256": "19a7f23df5eae436f785b5d8740a18c18799f427d727f7b4a79b61df903b70a7"
+      },
+      "source": "recorded",
+      "storage_survives_on_head": true
+    }
+  ],
+  "changed_pixels": 0,
+  "mode": [
+    "full",
+    "full"
+  ],
+  "paired_blocks": 108,
+  "paired_frames": 1242,
+  "revision": [
+    "201fa68f4e9ece43b9e5bdd78031704c07f19527",
+    "a5597aa6883b774b810012283fca842baa1f7410"
+  ],
+  "scope": "Tiny random CPU fixture. First repetition warm-up. CPU intervals include instrumentation and exclude transport. No application benchmark or model quality claim.",
+  "tree": [
+    "b53c6aa85e9aaef4a3df3b79c9520b65f4a792c1",
+    "72114d94fe067be6485e608424ae0dd97ff0c144"
+  ],
+  "working_diff_sha256": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  ]
+}
