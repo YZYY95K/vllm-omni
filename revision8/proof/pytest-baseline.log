@@ -1,0 +1,19 @@
+baseline testing body /mnt/workspace/00-magi8-be787c7f/head/tests/diffusion/models/magi2/test_magi2_npu.py 46 through 96 NPU Ascend910_9362
+.F
+=================================== FAILURES ===================================
+________________________ test_base_a3_mhc_post_chunking ________________________
+head/tests/diffusion/models/magi2/test_magi2_npu.py:79: in test_base_a3_mhc_post_chunking
+    check(9, [8, 1])
+head/tests/diffusion/models/magi2/test_magi2_npu.py:73: in check
+    assert mix_rows == spread_rows == chunks
+E   AssertionError
+=============================== warnings summary ===============================
+../../../opt/buildtools/Python-3.11.4/lib/python3.11/site-packages/torch_npu/utils/_path_manager.py:66
+  /opt/buildtools/Python-3.11.4/lib/python3.11/site-packages/torch_npu/utils/_path_manager.py:66: UserWarning: Permission mismatch: The owner of /opt/buildtools/Python-3.11.4/lib/python3.11/site-packages/torch_npu/lib/libop_plugin_atb.so does not match.
+    warnings.warn(f"Permission mismatch: The owner of {path} does not match.")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /mnt/workspace/00-magi8-be787c7f/proof/pytest-baseline.xml -
+=========================== short test summary info ============================
+FAILED test7.py::test_base_a3_mhc_post_chunking - AssertionError
+1 failed, 1 passed, 1 warning in 6.09s

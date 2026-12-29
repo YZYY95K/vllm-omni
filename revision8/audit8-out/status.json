@@ -1,0 +1,26 @@
+[
+  {
+    "name": "tails",
+    "rc": 0
+  },
+  {
+    "name": "sp-moe",
+    "rc": 0
+  },
+  {
+    "name": "step-and-decoder",
+    "rc": 0
+  },
+  {
+    "name": "archive",
+    "rc": 0
+  },
+  {
+    "name": "bf16",
+    "rc": 0
+  },
+  {
+    "name": "verify-bf16",
+    "rc": 0
+  }
+]

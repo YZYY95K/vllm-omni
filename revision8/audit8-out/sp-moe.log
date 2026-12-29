@@ -1,0 +1,3 @@
+PASS. Maximize each metric across ranks before taking per-arm medians.
+moesp-74543-32768 T=74543 expert limit=32768 | 12/12 | event ms 1561.514 -> 1542.578 (-1.213%) | wall ms 1561.682 -> 1542.737 (-1.213%) | peak MiB 13603.440 -> 13603.440 (+0.000%)
+Raw velocity arrays for pair 0. Pairs 1-11 use recorded byte digests. No checkpoint or service.

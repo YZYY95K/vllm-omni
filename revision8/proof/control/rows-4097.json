@@ -1,0 +1,3339 @@
+{
+  "rows": 4097,
+  "seed": 160097,
+  "status": "flagged",
+  "warmups": [
+    {
+      "index": 1,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.466819763183594,
+          "wall_ms": 5.541187,
+          "wall_ns": 5541187,
+          "wall_minus_event_ms": 0.07436723681640611,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 3761,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.48036003112793,
+          "wall_ms": 5.566357,
+          "wall_ns": 5566357,
+          "wall_minus_event_ms": 0.08599696887207031,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 40207412,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.477399826049805,
+          "wall_ms": 5.558007,
+          "wall_ns": 5558007,
+          "wall_minus_event_ms": 0.08060717395019523,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 80335152,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.476439952850342,
+          "wall_ms": 5.553587,
+          "wall_ns": 5553587,
+          "wall_minus_event_ms": 0.07714704714965848,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 120399961,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 2,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.562640190124512,
+          "wall_ms": 5.644319,
+          "wall_ns": 5644319,
+          "wall_minus_event_ms": 0.08167880987548859,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 160509171,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.483160018920898,
+          "wall_ms": 5.565417,
+          "wall_ns": 5565417,
+          "wall_minus_event_ms": 0.08225698107910162,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 200616561,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.480000019073486,
+          "wall_ms": 5.558968,
+          "wall_ns": 5558968,
+          "wall_minus_event_ms": 0.0789679809265138,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 240858642,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.476260185241699,
+          "wall_ms": 5.555428,
+          "wall_ns": 5555428,
+          "wall_minus_event_ms": 0.07916781475830081,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 280976592,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 3,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.475299835205078,
+          "wall_ms": 5.553638,
+          "wall_ns": 5553638,
+          "wall_minus_event_ms": 0.07833816479492217,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 321027171,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.486199855804443,
+          "wall_ms": 5.566697,
+          "wall_ns": 5566697,
+          "wall_minus_event_ms": 0.0804971441955562,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 361190882,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.483580112457275,
+          "wall_ms": 5.557518,
+          "wall_ns": 5557518,
+          "wall_minus_event_ms": 0.07393788754272457,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 401520705,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.478799819946289,
+          "wall_ms": 5.552237,
+          "wall_ns": 5552237,
+          "wall_minus_event_ms": 0.0734371800537108,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 441588494,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 4,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.4741997718811035,
+          "wall_ms": 5.552618,
+          "wall_ns": 5552618,
+          "wall_minus_event_ms": 0.07841822811889632,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 481614103,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.478079795837402,
+          "wall_ms": 5.555368,
+          "wall_ns": 5555368,
+          "wall_minus_event_ms": 0.0772882041625973,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 521583151,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.484600067138672,
+          "wall_ms": 5.569478,
+          "wall_ns": 5569478,
+          "wall_minus_event_ms": 0.08487793286132828,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 561731371,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.483960151672363,
+          "wall_ms": 5.564077,
+          "wall_ns": 5564077,
+          "wall_minus_event_ms": 0.08011684832763688,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 601901792,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    }
+  ],
+  "groups": [
+    {
+      "index": 1,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.486380100250244,
+          "wall_ms": 5.568438,
+          "wall_ns": 5568438,
+          "wall_minus_event_ms": 0.0820578997497563,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 643517253,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.483520030975342,
+          "wall_ms": 5.562387,
+          "wall_ns": 5562387,
+          "wall_minus_event_ms": 0.0788669690246584,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 683384839,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.483180046081543,
+          "wall_ms": 5.562018,
+          "wall_ns": 5562018,
+          "wall_minus_event_ms": 0.07883795391845716,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 723251545,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.477920055389404,
+          "wall_ms": 5.555087,
+          "wall_ns": 5555087,
+          "wall_minus_event_ms": 0.07716694461059603,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 763188733,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 2,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.466080188751221,
+          "wall_ms": 5.540097,
+          "wall_ns": 5540097,
+          "wall_minus_event_ms": 0.07401681124877957,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 803338383,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.461659908294678,
+          "wall_ms": 5.540477,
+          "wall_ns": 5540477,
+          "wall_minus_event_ms": 0.07881709170532236,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 843225370,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.4663801193237305,
+          "wall_ms": 5.541477,
+          "wall_ns": 5541477,
+          "wall_minus_event_ms": 0.07509688067626996,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 883108017,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.469120025634766,
+          "wall_ms": 5.545057,
+          "wall_ns": 5545057,
+          "wall_minus_event_ms": 0.07593697436523428,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 923491390,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 3,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.470059871673584,
+          "wall_ms": 5.552038,
+          "wall_ns": 5552038,
+          "wall_minus_event_ms": 0.0819781283264156,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 963340647,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.470880031585693,
+          "wall_ms": 5.551158,
+          "wall_ns": 5551158,
+          "wall_minus_event_ms": 0.08027796841430668,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 1003339235,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.467720031738281,
+          "wall_ms": 5.541058,
+          "wall_ns": 5541058,
+          "wall_minus_event_ms": 0.07333796826171834,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 1043365354,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.474780082702637,
+          "wall_ms": 5.569397,
+          "wall_ns": 5569397,
+          "wall_minus_event_ms": 0.09461691729736366,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 1083295791,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 4,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.475780010223389,
+          "wall_ms": 5.549428,
+          "wall_ns": 5549428,
+          "wall_minus_event_ms": 0.07364798977661113,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 1123261969,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.473859786987305,
+          "wall_ms": 5.561438,
+          "wall_ns": 5561438,
+          "wall_minus_event_ms": 0.0875782130126952,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 1163313338,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.477839946746826,
+          "wall_ms": 5.559918,
+          "wall_ns": 5559918,
+          "wall_minus_event_ms": 0.08207805325317352,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 1203292276,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.480040073394775,
+          "wall_ms": 5.553437,
+          "wall_ns": 5553437,
+          "wall_minus_event_ms": 0.07339692660522434,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 1243632879,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 5,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.479040145874023,
+          "wall_ms": 5.554478,
+          "wall_ns": 5554478,
+          "wall_minus_event_ms": 0.07543785412597614,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 1283726618,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.475759983062744,
+          "wall_ms": 5.554068,
+          "wall_ns": 5554068,
+          "wall_minus_event_ms": 0.07830801693725586,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 1323696056,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.475399971008301,
+          "wall_ms": 5.554028,
+          "wall_ns": 5554028,
+          "wall_minus_event_ms": 0.07862802899169896,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 1363836337,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.473780155181885,
+          "wall_ms": 5.551017,
+          "wall_ns": 5551017,
+          "wall_minus_event_ms": 0.0772368448181151,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 1403779754,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 6,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.4973602294921875,
+          "wall_ms": 5.583338,
+          "wall_ns": 5583338,
+          "wall_minus_event_ms": 0.08597777050781286,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 1443956315,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.4964399337768555,
+          "wall_ms": 5.587128,
+          "wall_ns": 5587128,
+          "wall_minus_event_ms": 0.0906880662231444,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 1484127726,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.487840175628662,
+          "wall_ms": 5.566918,
+          "wall_ns": 5566918,
+          "wall_minus_event_ms": 0.07907782437133815,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 1524588110,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.488540172576904,
+          "wall_ms": 5.568098,
+          "wall_ns": 5568098,
+          "wall_minus_event_ms": 0.0795578274230957,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 1564578949,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 7,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.488140106201172,
+          "wall_ms": 5.570798,
+          "wall_ns": 5570798,
+          "wall_minus_event_ms": 0.08265789379882804,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 1604579917,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.4877800941467285,
+          "wall_ms": 5.566408,
+          "wall_ns": 5566408,
+          "wall_minus_event_ms": 0.07862790585327151,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 1644530184,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.490200042724609,
+          "wall_ms": 5.574878,
+          "wall_ns": 5574878,
+          "wall_minus_event_ms": 0.08467795727539063,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 1684545473,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.478020191192627,
+          "wall_ms": 5.556728,
+          "wall_ns": 5556728,
+          "wall_minus_event_ms": 0.07870780880737271,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 1724680633,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 8,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.504119873046875,
+          "wall_ms": 5.594928,
+          "wall_ns": 5594928,
+          "wall_minus_event_ms": 0.09080812695312535,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 1764790313,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.483839988708496,
+          "wall_ms": 5.559927,
+          "wall_ns": 5559927,
+          "wall_minus_event_ms": 0.07608701129150397,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 1805388550,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.4908599853515625,
+          "wall_ms": 5.573538,
+          "wall_ns": 5573538,
+          "wall_minus_event_ms": 0.0826780146484376,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 1845423088,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.4927802085876465,
+          "wall_ms": 5.571388,
+          "wall_ns": 5571388,
+          "wall_minus_event_ms": 0.0786077914123533,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 1885423817,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 9,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.498340129852295,
+          "wall_ms": 5.583208,
+          "wall_ns": 5583208,
+          "wall_minus_event_ms": 0.08486787014770503,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 1927768908,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.488739967346191,
+          "wall_ms": 5.568798,
+          "wall_ns": 5568798,
+          "wall_minus_event_ms": 0.08005803265380873,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 1967973389,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.490139961242676,
+          "wall_ms": 5.570047,
+          "wall_ns": 5570047,
+          "wall_minus_event_ms": 0.07990703875732397,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 2007998098,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.482840061187744,
+          "wall_ms": 5.560367,
+          "wall_ns": 5560367,
+          "wall_minus_event_ms": 0.07752693881225614,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 2048070117,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 10,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.489719867706299,
+          "wall_ms": 5.567538,
+          "wall_ns": 5567538,
+          "wall_minus_event_ms": 0.07781813229370105,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 2088400430,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.481500148773193,
+          "wall_ms": 5.560367,
+          "wall_ns": 5560367,
+          "wall_minus_event_ms": 0.07886685122680692,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 2128511680,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.481800079345703,
+          "wall_ms": 5.558127,
+          "wall_ns": 5558127,
+          "wall_minus_event_ms": 0.07632692065429669,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 2168554419,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.479800224304199,
+          "wall_ms": 5.563987,
+          "wall_ns": 5563987,
+          "wall_minus_event_ms": 0.0841867756958008,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 2208601608,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 11,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.50432014465332,
+          "wall_ms": 5.583868,
+          "wall_ns": 5583868,
+          "wall_minus_event_ms": 0.07954785534667952,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 2248766488,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.477519989013672,
+          "wall_ms": 5.563737,
+          "wall_ns": 5563737,
+          "wall_minus_event_ms": 0.08621701098632784,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 2288912979,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.48360013961792,
+          "wall_ms": 5.572678,
+          "wall_ns": 5572678,
+          "wall_minus_event_ms": 0.08907786038207988,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 2330607991,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.4822797775268555,
+          "wall_ms": 5.562878,
+          "wall_ns": 5562878,
+          "wall_minus_event_ms": 0.08059822247314496,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 2371068595,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 12,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.480500221252441,
+          "wall_ms": 5.565807,
+          "wall_ns": 5565807,
+          "wall_minus_event_ms": 0.08530677874755899,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 2411214146,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.480939865112305,
+          "wall_ms": 5.572568,
+          "wall_ns": 5572568,
+          "wall_minus_event_ms": 0.09162813488769572,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 2451276105,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.482500076293945,
+          "wall_ms": 5.565758,
+          "wall_ns": 5565758,
+          "wall_minus_event_ms": 0.08325792370605445,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 2491460916,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.487800121307373,
+          "wall_ms": 5.566108,
+          "wall_ns": 5566108,
+          "wall_minus_event_ms": 0.07830787869262679,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 2531667187,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 13,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.488580226898193,
+          "wall_ms": 5.574918,
+          "wall_ns": 5574918,
+          "wall_minus_event_ms": 0.0863377731018069,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 2571639825,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.485219955444336,
+          "wall_ms": 5.562918,
+          "wall_ns": 5562918,
+          "wall_minus_event_ms": 0.07769804455566387,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 2611775355,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.499340057373047,
+          "wall_ms": 5.580988,
+          "wall_ns": 5580988,
+          "wall_minus_event_ms": 0.08164794262695274,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 2651721263,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.4828200340271,
+          "wall_ms": 5.559578,
+          "wall_ns": 5559578,
+          "wall_minus_event_ms": 0.07675796597290052,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 2692160207,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 14,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.480679988861084,
+          "wall_ms": 5.558128,
+          "wall_ns": 5558128,
+          "wall_minus_event_ms": 0.07744801113891597,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 2732289917,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.479060173034668,
+          "wall_ms": 5.554267,
+          "wall_ns": 5554267,
+          "wall_minus_event_ms": 0.07520682696533232,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 2772369257,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.486999988555908,
+          "wall_ms": 5.564128,
+          "wall_ns": 5564128,
+          "wall_minus_event_ms": 0.07712801144409198,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 2812528097,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.482920169830322,
+          "wall_ms": 5.558127,
+          "wall_ns": 5558127,
+          "wall_minus_event_ms": 0.07520683016967755,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 2852632167,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 15,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.479040145874023,
+          "wall_ms": 5.557328,
+          "wall_ns": 5557328,
+          "wall_minus_event_ms": 0.07828785412597661,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 2892652535,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.494740009307861,
+          "wall_ms": 5.597748,
+          "wall_ns": 5597748,
+          "wall_minus_event_ms": 0.10300799069213884,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 2932703934,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.480579853057861,
+          "wall_ms": 5.561837,
+          "wall_ns": 5561837,
+          "wall_minus_event_ms": 0.08125714694213837,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 2973405883,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.48337984085083,
+          "wall_ms": 5.565007,
+          "wall_ns": 5565007,
+          "wall_minus_event_ms": 0.08162715914916951,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 3013609454,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 16,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.487860202789307,
+          "wall_ms": 5.569347,
+          "wall_ns": 5569347,
+          "wall_minus_event_ms": 0.08148679721069296,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 3053726674,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.4832000732421875,
+          "wall_ms": 5.559808,
+          "wall_ns": 5559808,
+          "wall_minus_event_ms": 0.0766079267578128,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 3093818383,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.485720157623291,
+          "wall_ms": 5.561188,
+          "wall_ns": 5561188,
+          "wall_minus_event_ms": 0.07546784237670856,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 3133918383,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.48307991027832,
+          "wall_ms": 5.563058,
+          "wall_ns": 5563058,
+          "wall_minus_event_ms": 0.07997808972167952,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 3173867591,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 17,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.510019779205322,
+          "wall_ms": 5.601498,
+          "wall_ns": 5601498,
+          "wall_minus_event_ms": 0.09147822079467804,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 3215924458,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.489699840545654,
+          "wall_ms": 5.568757,
+          "wall_ns": 5568757,
+          "wall_minus_event_ms": 0.07905715945434544,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 3256414433,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.489480018615723,
+          "wall_ms": 5.569047,
+          "wall_ns": 5569047,
+          "wall_minus_event_ms": 0.07956698138427765,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 3296524963,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.469639778137207,
+          "wall_ms": 5.550498,
+          "wall_ns": 5550498,
+          "wall_minus_event_ms": 0.08085822186279312,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 3336704113,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 18,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.478139877319336,
+          "wall_ms": 5.576777,
+          "wall_ns": 5576777,
+          "wall_minus_event_ms": 0.09863712268066394,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 3376844724,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.476480007171631,
+          "wall_ms": 5.560207,
+          "wall_ns": 5560207,
+          "wall_minus_event_ms": 0.08372699282836926,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 3417014494,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.470580101013184,
+          "wall_ms": 5.556158,
+          "wall_ns": 5556158,
+          "wall_minus_event_ms": 0.08557789898681634,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 3457194165,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.4781599044799805,
+          "wall_ms": 5.559958,
+          "wall_ns": 5559958,
+          "wall_minus_event_ms": 0.08179809552001949,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 3497338426,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 19,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.482880115509033,
+          "wall_ms": 5.564327,
+          "wall_ns": 5564327,
+          "wall_minus_event_ms": 0.08144688449096638,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 3537827531,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.483960151672363,
+          "wall_ms": 5.563118,
+          "wall_ns": 5563118,
+          "wall_minus_event_ms": 0.07915784832763695,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 3577912110,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.4933600425720215,
+          "wall_ms": 5.572138,
+          "wall_ns": 5572138,
+          "wall_minus_event_ms": 0.07877795742797833,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 3617906168,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.485660076141357,
+          "wall_ms": 5.568128,
+          "wall_ns": 5568128,
+          "wall_minus_event_ms": 0.08246792385864232,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 3658151860,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 20,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.478059768676758,
+          "wall_ms": 5.559758,
+          "wall_ns": 5559758,
+          "wall_minus_event_ms": 0.08169823132324261,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 3698302141,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.470759868621826,
+          "wall_ms": 5.548298,
+          "wall_ns": 5548298,
+          "wall_minus_event_ms": 0.07753813137817378,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 3738343799,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.478960037231445,
+          "wall_ms": 5.560058,
+          "wall_ns": 5560058,
+          "wall_minus_event_ms": 0.08109796276855441,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 3778367518,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.5064802169799805,
+          "wall_ms": 5.594108,
+          "wall_ns": 5594108,
+          "wall_minus_event_ms": 0.08762778302001983,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 3818476708,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 21,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.498819828033447,
+          "wall_ms": 5.584068,
+          "wall_ns": 5584068,
+          "wall_minus_event_ms": 0.08524817196655299,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 3858871332,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.482699871063232,
+          "wall_ms": 5.561557,
+          "wall_ns": 5561557,
+          "wall_minus_event_ms": 0.07885712893676722,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 3898907871,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.494219779968262,
+          "wall_ms": 5.577057,
+          "wall_ns": 5577057,
+          "wall_minus_event_ms": 0.08283722003173821,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 3939033551,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.484280109405518,
+          "wall_ms": 5.575678,
+          "wall_ns": 5575678,
+          "wall_minus_event_ms": 0.09139789059448233,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 3979318283,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 22,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.4912800788879395,
+          "wall_ms": 5.574388,
+          "wall_ns": 5574388,
+          "wall_minus_event_ms": 0.08310792111206045,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 4019498154,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.479380130767822,
+          "wall_ms": 5.562817,
+          "wall_ns": 5562817,
+          "wall_minus_event_ms": 0.08343686923217764,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 4059595763,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.49452018737793,
+          "wall_ms": 5.587728,
+          "wall_ns": 5587728,
+          "wall_minus_event_ms": 0.09320781262207056,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 4099613092,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.489160060882568,
+          "wall_ms": 5.579298,
+          "wall_ns": 5579298,
+          "wall_minus_event_ms": 0.09013793911743129,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 4140288450,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 23,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.4771199226379395,
+          "wall_ms": 5.560018,
+          "wall_ns": 5560018,
+          "wall_minus_event_ms": 0.0828980773620609,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 4180371929,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.482019901275635,
+          "wall_ms": 5.560448,
+          "wall_ns": 5560448,
+          "wall_minus_event_ms": 0.07842809872436529,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 4220503389,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.499000072479248,
+          "wall_ms": 5.597588,
+          "wall_ns": 5597588,
+          "wall_minus_event_ms": 0.09858792752075196,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 4260705610,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.502719879150391,
+          "wall_ms": 5.595358,
+          "wall_ns": 5595358,
+          "wall_minus_event_ms": 0.09263812084960943,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 4301016513,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 24,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.497640132904053,
+          "wall_ms": 5.597438,
+          "wall_ns": 5597438,
+          "wall_minus_event_ms": 0.09979786709594762,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 4341201814,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.506939888000488,
+          "wall_ms": 5.612938,
+          "wall_ns": 5612938,
+          "wall_minus_event_ms": 0.10599811199951148,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 4381456466,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.50383996963501,
+          "wall_ms": 5.599798,
+          "wall_ns": 5599798,
+          "wall_minus_event_ms": 0.09595803036499007,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 4422033122,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.5035600662231445,
+          "wall_ms": 5.596638,
+          "wall_ns": 5596638,
+          "wall_minus_event_ms": 0.09307793377685503,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 4462261914,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 25,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.510439872741699,
+          "wall_ms": 5.611218,
+          "wall_ns": 5611218,
+          "wall_minus_event_ms": 0.10077812725830082,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 4505072371,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.5005202293396,
+          "wall_ms": 5.598548,
+          "wall_ns": 5598548,
+          "wall_minus_event_ms": 0.09802777066040047,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 4545310513,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.503399848937988,
+          "wall_ms": 5.596509,
+          "wall_ns": 5596509,
+          "wall_minus_event_ms": 0.0931091510620119,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 4585404192,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.499420166015625,
+          "wall_ms": 5.592438,
+          "wall_ns": 5592438,
+          "wall_minus_event_ms": 0.09301783398437458,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 4625648404,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 26,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.494659900665283,
+          "wall_ms": 5.588498,
+          "wall_ns": 5588498,
+          "wall_minus_event_ms": 0.0938380993347172,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 4665793665,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.4964599609375,
+          "wall_ms": 5.588778,
+          "wall_ns": 5588778,
+          "wall_minus_event_ms": 0.09231803906249958,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 4706207489,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.495619773864746,
+          "wall_ms": 5.589238,
+          "wall_ns": 5589238,
+          "wall_minus_event_ms": 0.09361822613525383,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 4746316438,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.510439872741699,
+          "wall_ms": 5.604408,
+          "wall_ns": 5604408,
+          "wall_minus_event_ms": 0.09396812725830106,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 4786534140,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 27,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.495339870452881,
+          "wall_ms": 5.586818,
+          "wall_ns": 5586818,
+          "wall_minus_event_ms": 0.0914781295471192,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 4826607079,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.507559776306152,
+          "wall_ms": 5.603138,
+          "wall_ns": 5603138,
+          "wall_minus_event_ms": 0.09557822369384805,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 4866719119,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.499899864196777,
+          "wall_ms": 5.594788,
+          "wall_ns": 5594788,
+          "wall_minus_event_ms": 0.09488813580322297,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 4906958381,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.496119976043701,
+          "wall_ms": 5.596488,
+          "wall_ns": 5596488,
+          "wall_minus_event_ms": 0.10036802395629874,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 4947320034,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 28,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.506219863891602,
+          "wall_ms": 5.597678,
+          "wall_ns": 5597678,
+          "wall_minus_event_ms": 0.09145813610839859,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 4987874490,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.501180171966553,
+          "wall_ms": 5.592518,
+          "wall_ns": 5592518,
+          "wall_minus_event_ms": 0.09133782803344737,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 5028069951,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.473720073699951,
+          "wall_ms": 5.559628,
+          "wall_ns": 5559628,
+          "wall_minus_event_ms": 0.08590792630004884,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 5068188881,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.481760025024414,
+          "wall_ms": 5.560177,
+          "wall_ns": 5560177,
+          "wall_minus_event_ms": 0.0784169749755863,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 5108336271,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 29,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.4806599617004395,
+          "wall_ms": 5.557317,
+          "wall_ns": 5557317,
+          "wall_minus_event_ms": 0.07665703829956083,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 5148417301,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.477439880371094,
+          "wall_ms": 5.553848,
+          "wall_ns": 5553848,
+          "wall_minus_event_ms": 0.07640811962890659,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 5188424809,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.4842400550842285,
+          "wall_ms": 5.559238,
+          "wall_ns": 5559238,
+          "wall_minus_event_ms": 0.07499794491577116,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 5228539879,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.477799892425537,
+          "wall_ms": 5.567478,
+          "wall_ns": 5567478,
+          "wall_minus_event_ms": 0.08967810757446326,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 5268632419,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 30,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.485499858856201,
+          "wall_ms": 5.560358,
+          "wall_ns": 5560358,
+          "wall_minus_event_ms": 0.07485814114379874,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 5309202105,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.481299877166748,
+          "wall_ms": 5.557988,
+          "wall_ns": 5557988,
+          "wall_minus_event_ms": 0.07668812283325188,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 5349399826,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.480679988861084,
+          "wall_ms": 5.559587,
+          "wall_ns": 5559587,
+          "wall_minus_event_ms": 0.07890701113891563,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 5389503116,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.486680030822754,
+          "wall_ms": 5.566608,
+          "wall_ns": 5566608,
+          "wall_minus_event_ms": 0.07992796917724565,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 5429577545,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 31,
+      "order": "ABBA",
+      "calls": [
+        {
+          "device_ms": 5.474180221557617,
+          "wall_ms": 5.551527,
+          "wall_ns": 5551527,
+          "wall_minus_event_ms": 0.07734677844238291,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 5469814247,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.479159832000732,
+          "wall_ms": 5.555487,
+          "wall_ns": 5555487,
+          "wall_minus_event_ms": 0.07632716799926786,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 5509931357,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.504340171813965,
+          "wall_ms": 5.587368,
+          "wall_ns": 5587368,
+          "wall_minus_event_ms": 0.08302782818603482,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 5549999226,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.4792399406433105,
+          "wall_ms": 5.560207,
+          "wall_ns": 5560207,
+          "wall_minus_event_ms": 0.08096705935668957,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 5590445381,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    },
+    {
+      "index": 32,
+      "order": "BAAB",
+      "calls": [
+        {
+          "device_ms": 5.482419967651367,
+          "wall_ms": 5.571928,
+          "wall_ns": 5571928,
+          "wall_minus_event_ms": 0.08950803234863258,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 1,
+          "arm": "B",
+          "occurrence": 1,
+          "elapsed_ns_before": 5630547690,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.4790802001953125,
+          "wall_ms": 5.555278,
+          "wall_ns": 5555278,
+          "wall_minus_event_ms": 0.07619779980468788,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 2,
+          "arm": "A",
+          "occurrence": 1,
+          "elapsed_ns_before": 5670601169,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.476339817047119,
+          "wall_ms": 5.555228,
+          "wall_ns": 5555228,
+          "wall_minus_event_ms": 0.07888818295288047,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 3,
+          "arm": "A",
+          "occurrence": 2,
+          "elapsed_ns_before": 5710696559,
+          "inputs_unchanged": true
+        },
+        {
+          "device_ms": 5.47298002243042,
+          "wall_ms": 5.551837,
+          "wall_ns": 5551837,
+          "wall_minus_event_ms": 0.07885697756957999,
+          "live_before": 453261824,
+          "max_allocated": 1661780480,
+          "peak_bytes": 1208518656,
+          "position": 4,
+          "arm": "B",
+          "occurrence": 2,
+          "elapsed_ns_before": 5750658117,
+          "inputs_unchanged": true
+        }
+      ],
+      "check": {
+        "differing_elements": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "finite": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "passed": true
+      }
+    }
+  ],
+  "memory": {
+    "free": 65290657792,
+    "total": 65787658240,
+    "reserve_included": 4413124648
+  },
+  "before": {
+    "sha256": "aa8049695c0db651d369111734b9851414b268bc8d87a39312c337f900c67462",
+    "bytes": 251883560
+  },
+  "probe": {
+    "A": [
+      4097
+    ],
+    "B": [
+      4097
+    ],
+    "comparison": {
+      "differing_elements": [
+        0
+      ],
+      "finite": [
+        true
+      ],
+      "passed": true
+    },
+    "expected_dispatch": true,
+    "reference": {
+      "sha256": "6ca74b69d231265380fd9de685e655071a5fd6e06c1093786e8b329451da5b02",
+      "bytes": 201375744
+    }
+  },
+  "after": {
+    "sha256": "aa8049695c0db651d369111734b9851414b268bc8d87a39312c337f900c67462",
+    "bytes": 251883560
+  },
+  "reference_after": {
+    "sha256": "6ca74b69d231265380fd9de685e655071a5fd6e06c1093786e8b329451da5b02",
+    "bytes": 201375744
+  },
+  "metrics": {
+    "device_ms": {
+      "A": {
+        "count": 64,
+        "median": 5.4823899269104,
+        "minimum": 5.461659908294678,
+        "p10": 5.473720073699951,
+        "p90": 5.501180171966553,
+        "maximum": 5.510439872741699
+      },
+      "B": {
+        "count": 64,
+        "median": 5.4860899448394775,
+        "minimum": 5.466080188751221,
+        "p10": 5.475759983062744,
+        "p90": 5.5035600662231445,
+        "maximum": 5.510439872741699
+      },
+      "reduction_pct": -0.06748914211511803,
+      "B_minus_A": 0.0037000179290771484,
+      "combined_medians_nonregression": false,
+      "quartet_mean_reduction_pct": {
+        "count": 32,
+        "median": -0.04097786869478037,
+        "minimum": -0.3179997306127724,
+        "p10": -0.14556568672219328,
+        "p90": 0.056270874731856324,
+        "maximum": 0.23191700552547267
+      },
+      "B_wins_by_quartet": 10,
+      "ties_by_quartet": 0,
+      "repeats": {
+        "AA": {
+          "second_minus_first": {
+            "count": 32,
+            "median": -0.0007300376892089844,
+            "minimum": -0.040380001068115234,
+            "p10": -0.015500068664550781,
+            "p90": 0.007939815521240234,
+            "maximum": 0.025599956512451172
+          },
+          "absolute_symmetric_pct": {
+            "count": 32,
+            "median": 0.10052596892732585,
+            "minimum": 0.005471538063702708,
+            "p10": 0.015287135701786678,
+            "p90": 0.4012227128061502,
+            "maximum": 0.7355419511365732
+          }
+        },
+        "BB": {
+          "second_minus_first": {
+            "count": 32,
+            "median": 0.0018200874328613281,
+            "minimum": -0.0244598388671875,
+            "p10": -0.00991964340209961,
+            "p90": 0.015779972076416016,
+            "maximum": 0.028420448303222656
+          },
+          "absolute_symmetric_pct": {
+            "count": 32,
+            "median": 0.1175060384809061,
+            "minimum": 0.0003655825605977031,
+            "p10": 0.006574866150311803,
+            "p90": 0.3092640072451672,
+            "maximum": 0.5174626946660155
+          }
+        }
+      },
+      "positions": {
+        "A": [
+          5.487260103225708,
+          5.481119871139526,
+          5.482150077819824,
+          5.4825499057769775
+        ],
+        "B": [
+          5.486680030822754,
+          5.4837400913238525,
+          5.490170001983643,
+          5.484879970550537
+        ]
+      },
+      "balanced_8_call_reduction_pct": {
+        "count": 16,
+        "median": -0.0418099400711025,
+        "minimum": -0.19892127478871036,
+        "p10": -0.1550529315218485,
+        "p90": 0.03819577015943265,
+        "maximum": 0.09393783575412096
+      },
+      "balanced_B_wins": 4,
+      "balanced_ties": 0,
+      "balanced_reductions": [
+        -0.043668735753188415,
+        0.009679799632289487,
+        0.00018258712655150333,
+        -0.1550529315218485,
+        -0.017861445637179507,
+        0.09393783575412096,
+        -0.048773872576135524,
+        -0.06802939398591334,
+        -0.03995114438901659,
+        -0.19892127478871036,
+        -0.001637451441904858,
+        0.03819577015943265,
+        -0.032179335994309,
+        -0.1323816833278313,
+        -0.0612218785380092,
+        -0.1372040427832788
+      ],
+      "by_order": {
+        "ABBA": {
+          "A": 5.482860088348389,
+          "B": 5.486500024795532,
+          "reduction_pct": -0.06638754935364144,
+          "repeat_abs_symmetric_pct": {
+            "AA": {
+              "count": 16,
+              "median": 0.12966181006009508,
+              "minimum": 0.014194758507332643,
+              "p10": 0.05068971045828715,
+              "p90": 0.46630837925853175,
+              "maximum": 0.7355419511365732
+            },
+            "BB": {
+              "count": 16,
+              "median": 0.1175060384809061,
+              "minimum": 0.00400434154010537,
+              "p10": 0.0062003135202010435,
+              "p90": 0.3092640072451672,
+              "maximum": 0.45851212827399274
+            }
+          }
+        },
+        "BAAB": {
+          "A": 5.481400012969971,
+          "B": 5.4860899448394775,
+          "reduction_pct": -0.08556083953752402,
+          "repeat_abs_symmetric_pct": {
+            "AA": {
+              "count": 16,
+              "median": 0.07953642332207175,
+              "minimum": 0.005471538063702708,
+              "p10": 0.011309787342068608,
+              "p90": 0.27592845152917556,
+              "maximum": 0.50041636191535
+            },
+            "BB": {
+              "count": 16,
+              "median": 0.12036622802230494,
+              "minimum": 0.0003655825605977031,
+              "p10": 0.02151207833664612,
+              "p90": 0.44521084156444535,
+              "maximum": 0.5174626946660155
+            }
+          }
+        }
+      }
+    },
+    "wall_ms": {
+      "A": {
+        "count": 64,
+        "median": 5.5621275,
+        "minimum": 5.540477,
+        "p10": 5.552038,
+        "p90": 5.592518,
+        "maximum": 5.612938
+      },
+      "B": {
+        "count": 64,
+        "median": 5.567073,
+        "minimum": 5.540097,
+        "p10": 5.553437,
+        "p90": 5.597438,
+        "maximum": 5.604408
+      },
+      "reduction_pct": -0.08891381939735155,
+      "B_minus_A": 0.004945499999999825,
+      "combined_medians_nonregression": false,
+      "quartet_mean_reduction_pct": {
+        "count": 32,
+        "median": -0.026664847165625005,
+        "minimum": -0.4096915871259377,
+        "p10": -0.280073299090855,
+        "p90": 0.16626569637731015,
+        "maximum": 0.2627268873126476
+      },
+      "B_wins_by_quartet": 12,
+      "ties_by_quartet": 0,
+      "repeats": {
+        "AA": {
+          "second_minus_first": {
+            "count": 32,
+            "median": -0.0007850000000004798,
+            "minimum": -0.051000000000000156,
+            "p10": -0.020989999999999398,
+            "p90": 0.01361100000000004,
+            "maximum": 0.035339999999999705
+          },
+          "absolute_symmetric_pct": {
+            "count": 32,
+            "median": 0.18002737322312248,
+            "minimum": 0.0009000490166833382,
+            "p10": 0.024817920984761987,
+            "p90": 0.4468122410160283,
+            "maximum": 0.9146344744026119
+          }
+        },
+        "BB": {
+          "second_minus_first": {
+            "count": 32,
+            "median": 0.0002955000000000041,
+            "minimum": -0.037500999999999785,
+            "p10": -0.02009099999999986,
+            "p90": 0.01806999999999981,
+            "maximum": 0.03713999999999995
+          },
+          "absolute_symmetric_pct": {
+            "count": 32,
+            "median": 0.1505909195413585,
+            "minimum": 1.799167075853834e-05,
+            "p10": 0.005407874566046194,
+            "p90": 0.6159299385522451,
+            "maximum": 0.6721901297337128
+          }
+        }
+      },
+      "positions": {
+        "A": [
+          5.569618,
+          5.560287000000001,
+          5.560623,
+          5.5639425
+        ],
+        "B": [
+          5.5706375,
+          5.563018,
+          5.572407999999999,
+          5.5650475
+        ]
+      },
+      "balanced_8_call_reduction_pct": {
+        "count": 16,
+        "median": -0.027925608778478495,
+        "minimum": -0.21875770315156196,
+        "p10": -0.2172177983977175,
+        "p90": 0.08063991635069989,
+        "maximum": 0.21449646314617432
+      },
+      "balanced_B_wins": 6,
+      "balanced_ties": 0,
+      "balanced_reductions": [
+        -0.018373843680641322,
+        0.21449646314617432,
+        4.0432100545384486e-05,
+        -0.2093842093552789,
+        -0.03728763934744972,
+        0.07512652415931909,
+        -0.03266991241721584,
+        -0.21875770315156196,
+        -0.0277433979088082,
+        -0.2172177983977175,
+        0.08063991635069989,
+        0.07153040006238065,
+        -0.02810781964814879,
+        -0.0910167387702776,
+        0.010421551300521248,
+        -0.19970984023212068
+      ],
+      "by_order": {
+        "ABBA": {
+          "A": 5.5662424999999995,
+          "B": 5.5675825,
+          "reduction_pct": -0.024073690645010082,
+          "repeat_abs_symmetric_pct": {
+            "AA": {
+              "count": 16,
+              "median": 0.24646810258036245,
+              "minimum": 0.06232950444801811,
+              "p10": 0.0682868244246245,
+              "p90": 0.6335958554870711,
+              "maximum": 0.9146344744026119
+            },
+            "BB": {
+              "count": 16,
+              "median": 0.15630970014474901,
+              "minimum": 0.0007201954322372088,
+              "p10": 0.005207489734970513,
+              "p90": 0.6435902410349573,
+              "maximum": 0.6657085530105827
+            }
+          }
+        },
+        "BAAB": {
+          "A": 5.560287000000001,
+          "B": 5.567073,
+          "reduction_pct": -0.12204405995588363,
+          "repeat_abs_symmetric_pct": {
+            "AA": {
+              "count": 16,
+              "median": 0.09756402376507523,
+              "minimum": 0.0009000490166833382,
+              "p10": 0.008230440893989579,
+              "p90": 0.4468122410160283,
+              "maximum": 0.5898416322741844
+            },
+            "BB": {
+              "count": 16,
+              "median": 0.11266258349463829,
+              "minimum": 1.799167075853834e-05,
+              "p10": 0.005407874566046194,
+              "p90": 0.6159299385522451,
+              "maximum": 0.6721901297337128
+            }
+          }
+        }
+      }
+    },
+    "peak_bytes": {
+      "A": {
+        "count": 64,
+        "median": 1208518656.0,
+        "minimum": 1208518656,
+        "p10": 1208518656,
+        "p90": 1208518656,
+        "maximum": 1208518656
+      },
+      "B": {
+        "count": 64,
+        "median": 1208518656.0,
+        "minimum": 1208518656,
+        "p10": 1208518656,
+        "p90": 1208518656,
+        "maximum": 1208518656
+      },
+      "reduction_pct": 0.0,
+      "B_minus_A": 0.0,
+      "combined_medians_nonregression": true,
+      "quartet_mean_reduction_pct": {
+        "count": 32,
+        "median": 0.0,
+        "minimum": 0.0,
+        "p10": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      },
+      "B_wins_by_quartet": 0,
+      "ties_by_quartet": 32,
+      "repeats": {
+        "AA": {
+          "second_minus_first": {
+            "count": 32,
+            "median": 0.0,
+            "minimum": 0,
+            "p10": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "absolute_symmetric_pct": {
+            "count": 32,
+            "median": 0.0,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 0.0,
+            "maximum": 0.0
+          }
+        },
+        "BB": {
+          "second_minus_first": {
+            "count": 32,
+            "median": 0.0,
+            "minimum": 0,
+            "p10": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "absolute_symmetric_pct": {
+            "count": 32,
+            "median": 0.0,
+            "minimum": 0.0,
+            "p10": 0.0,
+            "p90": 0.0,
+            "maximum": 0.0
+          }
+        }
+      },
+      "positions": {
+        "A": [
+          1208518656.0,
+          1208518656.0,
+          1208518656.0,
+          1208518656.0
+        ],
+        "B": [
+          1208518656.0,
+          1208518656.0,
+          1208518656.0,
+          1208518656.0
+        ]
+      },
+      "balanced_8_call_reduction_pct": {
+        "count": 16,
+        "median": 0.0,
+        "minimum": 0.0,
+        "p10": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0
+      },
+      "balanced_B_wins": 0,
+      "balanced_ties": 16,
+      "balanced_reductions": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "by_order": {
+        "ABBA": {
+          "A": 1208518656.0,
+          "B": 1208518656.0,
+          "reduction_pct": 0.0,
+          "repeat_abs_symmetric_pct": {
+            "AA": {
+              "count": 16,
+              "median": 0.0,
+              "minimum": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "maximum": 0.0
+            },
+            "BB": {
+              "count": 16,
+              "median": 0.0,
+              "minimum": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "maximum": 0.0
+            }
+          }
+        },
+        "BAAB": {
+          "A": 1208518656.0,
+          "B": 1208518656.0,
+          "reduction_pct": 0.0,
+          "repeat_abs_symmetric_pct": {
+            "AA": {
+              "count": 16,
+              "median": 0.0,
+              "minimum": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "maximum": 0.0
+            },
+            "BB": {
+              "count": 16,
+              "median": 0.0,
+              "minimum": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "maximum": 0.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "live_before": {
+    "count": 128,
+    "median": 453261824.0,
+    "minimum": 453261824,
+    "p10": 453261824,
+    "p90": 453261824,
+    "maximum": 453261824
+  },
+  "wall_minus_event_ms": {
+    "A": {
+      "count": 64,
+      "median": 0.08201801403808595,
+      "minimum": 0.07509688067626996,
+      "p10": 0.07632692065429669,
+      "p90": 0.09320781262207056,
+      "maximum": 0.10599811199951148
+    },
+    "B": {
+      "count": 64,
+      "median": 0.08001806118774413,
+      "minimum": 0.07333796826171834,
+      "p10": 0.07520683016967755,
+      "p90": 0.09488813580322297,
+      "maximum": 0.10300799069213884
+    }
+  },
+  "checks": {
+    "exact": true,
+    "input_integrity": true,
+    "dispatch": true,
+    "live_before_constant": true,
+    "peak_covers_output": true,
+    "device_nonregression": false,
+    "wall_nonregression": false,
+    "peak_70pct_positive_control": null
+  },
+  "flags": [
+    "device_nonregression",
+    "wall_nonregression"
+  ]
+}

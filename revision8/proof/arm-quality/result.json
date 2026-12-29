@@ -1,0 +1,504 @@
+{
+  "status": "complete",
+  "omni": "03fc5b510e571e8d39646fd071e219aad431ffb5",
+  "vllm_commit": "770a0d5eab903ce8c34f7fd24334cb190dabae94",
+  "steps": [
+    {
+      "tag": "checkout",
+      "rc": 0,
+      "seconds": 1.07,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "baseline-fixture-0",
+      "rc": 0,
+      "seconds": 0.0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "baseline-fixture-1",
+      "rc": 0,
+      "seconds": 0.01,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "baseline-fixture-2",
+      "rc": 0,
+      "seconds": 0.01,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "venv",
+      "rc": 0,
+      "seconds": 3.47,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "linters",
+      "rc": 0,
+      "seconds": 3.92,
+      "log_sha256": "5f84023bede49b1a916a3af3ee150afe22f2bd70e4ada3e592399a7aa04195f0"
+    },
+    {
+      "tag": "packages",
+      "rc": 0,
+      "seconds": 0.36,
+      "log_sha256": "60562aa66013d0aa111190bd242d0b880624e0ec398bfbe56e91fbaf87b5a146"
+    },
+    {
+      "tag": "base-whitespace",
+      "rc": 0,
+      "seconds": 0.0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-check_yaml",
+      "rc": 0,
+      "seconds": 0.11,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-check_buildkite",
+      "rc": 0,
+      "seconds": 0.71,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-check_marks",
+      "rc": 0,
+      "seconds": 0.11,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-check_test",
+      "rc": 0,
+      "seconds": 0.06,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-check_forbidden_imports",
+      "rc": 0,
+      "seconds": 0.11,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-check_spdx_header",
+      "rc": 0,
+      "seconds": 0.06,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-check_code_style",
+      "rc": 0,
+      "seconds": 0.06,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-check_forbidden_api",
+      "rc": 0,
+      "seconds": 0.06,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-check_source_provenance",
+      "rc": 0,
+      "seconds": 0.06,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-check-merge-conflict",
+      "rc": 0,
+      "seconds": 0.06,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-check-added-large-files",
+      "rc": 0,
+      "seconds": 0.06,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-detect-private-key",
+      "rc": 0,
+      "seconds": 0.03,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-debug-statement-hook",
+      "rc": 0,
+      "seconds": 0.11,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-end-of-file-fixer",
+      "rc": 0,
+      "seconds": 0.03,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-mixed-line-ending",
+      "rc": 0,
+      "seconds": 0.03,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-trailing-whitespace-fixer",
+      "rc": 0,
+      "seconds": 0.03,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-typos",
+      "rc": 0,
+      "seconds": 0.06,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "base-ruff",
+      "rc": 0,
+      "seconds": 0.03,
+      "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "tag": "base-bugbear",
+      "rc": 0,
+      "seconds": 0.03,
+      "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "tag": "base-format",
+      "rc": 0,
+      "seconds": 0.03,
+      "log_sha256": "3bc53bf3e981a98a34a852e175bf9b77af841edea74fca595d9aedcbaf9a4938"
+    },
+    {
+      "tag": "base-mypy-3.10",
+      "rc": 0,
+      "seconds": 3.32,
+      "log_sha256": "5fb0e40838e8952ae82ba9af71f57bd1bcfff4f8d63b7326ba45d66a9d0e9172"
+    },
+    {
+      "tag": "base-mypy-3.11",
+      "rc": 0,
+      "seconds": 3.47,
+      "log_sha256": "a086a19a00923d5cdb49485fc2a4e266970ff8be84620cda5b5efaf4e3c0062d"
+    },
+    {
+      "tag": "base-mypy-3.12",
+      "rc": 0,
+      "seconds": 3.42,
+      "log_sha256": "9f5325d78a89ecd69a89addd7a93f0e13766f1d6546ce348f9c1206b6b707164"
+    },
+    {
+      "tag": "base-mypy-3.13",
+      "rc": 0,
+      "seconds": 3.47,
+      "log_sha256": "37920ae0ae211e3af0ccf9e4168e02ec19e9686d3778ec1fbde331e483c3609a"
+    },
+    {
+      "tag": "range",
+      "rc": 0,
+      "seconds": 0.01,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-whitespace",
+      "rc": 0,
+      "seconds": 0.01,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_yaml",
+      "rc": 0,
+      "seconds": 0.11,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_buildkite",
+      "rc": 0,
+      "seconds": 0.71,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_marks",
+      "rc": 0,
+      "seconds": 0.11,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_test",
+      "rc": 0,
+      "seconds": 0.06,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_forbidden_imports",
+      "rc": 0,
+      "seconds": 0.11,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_spdx_header",
+      "rc": 0,
+      "seconds": 0.06,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_code_style",
+      "rc": 0,
+      "seconds": 0.11,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_forbidden_api",
+      "rc": 0,
+      "seconds": 0.11,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_source_provenance",
+      "rc": 0,
+      "seconds": 0.06,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check-merge-conflict",
+      "rc": 0,
+      "seconds": 0.06,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check-added-large-files",
+      "rc": 0,
+      "seconds": 0.06,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-detect-private-key",
+      "rc": 0,
+      "seconds": 0.03,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-debug-statement-hook",
+      "rc": 0,
+      "seconds": 0.11,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-end-of-file-fixer",
+      "rc": 0,
+      "seconds": 0.03,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-mixed-line-ending",
+      "rc": 0,
+      "seconds": 0.03,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-trailing-whitespace-fixer",
+      "rc": 0,
+      "seconds": 0.03,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-typos",
+      "rc": 0,
+      "seconds": 0.06,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-ruff",
+      "rc": 0,
+      "seconds": 0.03,
+      "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "tag": "post-bugbear",
+      "rc": 0,
+      "seconds": 0.03,
+      "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "tag": "post-format",
+      "rc": 0,
+      "seconds": 0.03,
+      "log_sha256": "3bc53bf3e981a98a34a852e175bf9b77af841edea74fca595d9aedcbaf9a4938"
+    },
+    {
+      "tag": "post-mypy-3.10",
+      "rc": 0,
+      "seconds": 3.27,
+      "log_sha256": "5fb0e40838e8952ae82ba9af71f57bd1bcfff4f8d63b7326ba45d66a9d0e9172"
+    },
+    {
+      "tag": "post-mypy-3.11",
+      "rc": 0,
+      "seconds": 3.52,
+      "log_sha256": "a086a19a00923d5cdb49485fc2a4e266970ff8be84620cda5b5efaf4e3c0062d"
+    },
+    {
+      "tag": "post-mypy-3.12",
+      "rc": 0,
+      "seconds": 3.42,
+      "log_sha256": "9f5325d78a89ecd69a89addd7a93f0e13766f1d6546ce348f9c1206b6b707164"
+    },
+    {
+      "tag": "post-mypy-3.13",
+      "rc": 0,
+      "seconds": 3.52,
+      "log_sha256": "37920ae0ae211e3af0ccf9e4168e02ec19e9686d3778ec1fbde331e483c3609a"
+    }
+  ],
+  "archives": {},
+  "inputs": {},
+  "pytest": {},
+  "probes": {},
+  "outcomes": {
+    "base": {
+      "codes": {
+        "whitespace": 0,
+        "check_yaml": 0,
+        "check_buildkite": 0,
+        "check_marks": 0,
+        "check_test": 0,
+        "check_forbidden_imports": 0,
+        "check_spdx_header": 0,
+        "check_code_style": 0,
+        "check_forbidden_api": 0,
+        "check_source_provenance": 0,
+        "check-merge-conflict": 0,
+        "check-added-large-files": 0,
+        "detect-private-key": 0,
+        "debug-statement-hook": 0,
+        "end-of-file-fixer": 0,
+        "mixed-line-ending": 0,
+        "trailing-whitespace-fixer": 0,
+        "typos": 0,
+        "ruff": 0,
+        "bugbear": 0,
+        "format": 0,
+        "mypy-3.10": 0,
+        "mypy-3.11": 0,
+        "mypy-3.12": 0,
+        "mypy-3.13": 0
+      },
+      "passed": 25,
+      "total": 25,
+      "blobs": {
+        ".buildkite/npu/test-npu-ready.yml": "4e1e877f847a0bb33aef3404046f67d18550a191",
+        "tests/diffusion/models/magi2/test_magi2_npu.py": "ac223ae85382b3f9492dc811db317e644daa00b1",
+        "vllm_omni/diffusion/models/magi2/modeling.py": "78fdd7a217bc7317c4a33110460daa723f099733"
+      },
+      "unchanged": true
+    },
+    "post": {
+      "codes": {
+        "whitespace": 0,
+        "check_yaml": 0,
+        "check_buildkite": 0,
+        "check_marks": 0,
+        "check_test": 0,
+        "check_forbidden_imports": 0,
+        "check_spdx_header": 0,
+        "check_code_style": 0,
+        "check_forbidden_api": 0,
+        "check_source_provenance": 0,
+        "check-merge-conflict": 0,
+        "check-added-large-files": 0,
+        "detect-private-key": 0,
+        "debug-statement-hook": 0,
+        "end-of-file-fixer": 0,
+        "mixed-line-ending": 0,
+        "trailing-whitespace-fixer": 0,
+        "typos": 0,
+        "ruff": 0,
+        "bugbear": 0,
+        "format": 0,
+        "mypy-3.10": 0,
+        "mypy-3.11": 0,
+        "mypy-3.12": 0,
+        "mypy-3.13": 0
+      },
+      "passed": 25,
+      "total": 25,
+      "blobs": {
+        ".buildkite/npu/test-npu-ready.yml": "24232e05a3c973af284064c23fe1af0efb7c633f",
+        "tests/diffusion/models/magi2/test_magi2_npu.py": "5ddfa5f9b02e47b135ece0830192b3b564142483",
+        "vllm_omni/diffusion/models/magi2/modeling.py": "6538e26ecdfbfc6434efe6e2028ad273ab1aa48c"
+      },
+      "unchanged": true
+    }
+  },
+  "patched_blobs": {},
+  "limits": [
+    "Linux CPU only",
+    "No model weights or device timings",
+    "NPU suite reported separately"
+  ],
+  "machine": "aarch64",
+  "python": "3.11.4 (main, Sep  9 2026, 06:56:34) [GCC 9.4.0]",
+  "parent": "03fc5b510e571e8d39646fd071e219aad431ffb5",
+  "candidate": "be787c7feb76b5a502dd6f97bb8d8e5548d9ad37",
+  "seconds": 40.46,
+  "hooks": {
+    "check_buildkite.py": "f6c2a40a861b576ca5a4960ff74d3dc2525d34ec",
+    "check_code_style.py": "bd1416c056317614a6b23d79b2536c622ff87121",
+    "check_forbidden_api.py": "c0a581cbab80158ee683c748d9253dfc0adaca69",
+    "check_forbidden_imports.py": "dd81cc7dd0e79242c684972260ccdfd3dfe5628f",
+    "check_marks.py": "d195dbab9e8bb46d7b2e87c37a5338ac036bf55b",
+    "check_removed_config.py": "291f7f8c27cdb391c215857b2f841ada2e031cf7",
+    "check_source_provenance.py": "64a98677029068ac23dbfce1604f7eb4608e6925",
+    "check_spdx_header.py": "5bfb26034e2b0862fd9db2cfda44b1ac2fdaa042",
+    "check_test.py": "b9c57e4b7ed15348080acf9e080dd91d02966889",
+    "check_tts_adapter.py": "2ac5528cde0c2dd24693cabdd2f3b4dcc0fa2dcc",
+    "check_yaml.py": "e0688569013dec550f8289285cf90d7914f65f33",
+    "git_baseline.py": "3dea028f8c7b19d01fd6f87be1ace4c2630ca5b0",
+    "mypy.py": "e24f624442b9e455ad4069d7b2ea27532f1836c5",
+    "shared_model_checks.py": "a30722b43c5bff73f24eadebc8de596ff963881a"
+  },
+  "config": {
+    "pyproject.toml": "7f08301492b7bfe8dbe95a9805ac4e3d4f8ae090",
+    ".pre-commit-config.yaml": "c93961550e7b56766e0e8e588ed7d117a40db084"
+  },
+  "wheels": {
+    "annotated_types-0.9.0-py3-none-any.whl": "aaec44242fa1ca64010f6ee8b9f5c19108ad9d0ffed1bdf51a6676c639261ed0",
+    "attrs-26.1.0-py3-none-any.whl": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+    "certifi-2026.11.20-py3-none-any.whl": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+    "charset_normalizer-3.5.3-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl": "90b1ff6cb9c7a204a3b79b1b0ed6ac8a1d8fed3b6dc69e50ae5de0f358ee81d4",
+    "check_jsonschema-0.38.0-py3-none-any.whl": "a4fa877ae92b1df812c601b68fec75fe10d1f7d827a7e7f6b218f6712deead2d",
+    "click-8.5.1-py3-none-any.whl": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+    "exceptiongroup-1.3.2-py3-none-any.whl": "41c6a70dfec22050d3d8b43386b059a4dc0bca3f3d40a40971cb206fff1785af",
+    "idna-3.22-py3-none-any.whl": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+    "jsonschema_specifications-2025.9.1-py3-none-any.whl": "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe",
+    "jsonschema-4.26.0-py3-none-any.whl": "d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce",
+    "msgspec-0.23.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl": "6ce60801cf7c8368819ca755deec31a0da02137544dc5d3ab065aac5e59e7cdb",
+    "mypy_extensions-1.2.0-py3-none-any.whl": "993e7a20aa5671eb41a7132cf555af30062da99729601601b9a8382b11cae768",
+    "mypy-1.11.1-py3-none-any.whl": "0624bdb940255d2dd24e829d99a13cfeb72e4e9031f9492148f410ed30bcab54",
+    "pre_commit_hooks-6.0.0-py2.py3-none-any.whl": "76161b76d321d2f8ee2a8e0b84c30ee8443e01376121fd1c90851e33e3bd7ee2",
+    "pydantic_core-2.50.5-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl": "ba2b34529984a8e3cb1bc62a7687617722695a2cb4e57958de32a0eba128a07a",
+    "pydantic-2.14.4-py3-none-any.whl": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+    "pyyaml-6.0.5-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl": "0d383bcd79d1279fb7930ba3067be8c8456636d2e0c58da5f80e9207f35046a5",
+    "referencing-0.37.0-py3-none-any.whl": "381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231",
+    "regex-2026.12.31-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl": "9933c59d11b1fb64eead909b98c5e21c91c87dbbec69d62ff64efe6ddf0b0600",
+    "regress-2026.9.1-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": "563feb739013a6b5ffa0f2afdd83ed2967d5afdd2e0af84b3857b2e47c82a0a3",
+    "requests-2.34.2-py3-none-any.whl": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+    "rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": "e01b3c878c8641913e688edd1b3f08658c6783d29cf6b826bd3c0d1ae7a1ffaa",
+    "ruamel_yaml-0.19.1-py3-none-any.whl": "27592957fedf6e0b62f281e96effd28043345e0e66001f97683aa9a40c667c93",
+    "ruff-0.14.10-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": "6987ebe0501ae4f4308d7d24e2d0fe3d7a98430f5adfd0f1fead050a740a3a77",
+    "tomli-2.5.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl": "86665cee9c4835b7a7f1e8ec2c719b5258d4dc782887aded5a8ae7352a96843b",
+    "types_cachetools-7.0.0.20260713-py3-none-any.whl": "6db9bcc7a3840d39e91c04117d85a9d0937eacc9d14d12a873e2b01a2d24a71d",
+    "types_pyyaml-6.0.12.20261229-py3-none-any.whl": "2e12e227d5c8715aaa9347c150ea0605b04fbb86d136167cdd54341acc690a6f",
+    "types_requests-2.33.0.20261030-py3-none-any.whl": "06cfc2e92399bf46eda78a65cd0e2203d29ebbeede78b4ab0a5922f749ce1492",
+    "types_setuptools-84.2.0.20261229-py3-none-any.whl": "a663f85e4cd986a4f2c084f5dbfdd023ce7f8d0fc878e92a1ed32c118eca8c18",
+    "types_torch-0.1.1-py3-none-any.whl": "40326cb077c041279090257b1529d1705a3e0018a395fd52bb19d9d68a1af363",
+    "typing_extensions-4.16.0-py3-none-any.whl": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "typing_inspection-0.4.5-py3-none-any.whl": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+    "typos-1.49.0-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl": "e3995100a732838725b5291c1bb8d04de085d6c99372fcd35c74ca7e88c4d90a",
+    "tzdata-2026.6-py2.py3-none-any.whl": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+    "urllib3-2.8.1-py3-none-any.whl": "12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435",
+    "wrapt-2.5.2-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl": "594c6d10b9cfb951a09f7338531a41d31194e7eee9dee206c0a8992421682719"
+  }
+}

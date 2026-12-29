@@ -1,0 +1,68 @@
+{
+  "git": [
+    {
+      "dir": "rsi",
+      "commit": "e0cd489babc3dd2e8762049890d53c66e4b3c119",
+      "tree": "0552799be2b6777cd16cbc0546fbeb55d2426b60",
+      "dirty": false
+    },
+    {
+      "dir": "head",
+      "commit": "be787c7feb76b5a502dd6f97bb8d8e5548d9ad37",
+      "tree": "baad07b25239ad4b940f5c01d9dcde66256eaed2",
+      "dirty": false
+    },
+    {
+      "dir": "base",
+      "commit": "03fc5b510e571e8d39646fd071e219aad431ffb5",
+      "tree": "8e8be20a6e52aa30bb6f56291569835095d0937f",
+      "dirty": false
+    }
+  ],
+  "libs": {
+    "torch": "2.7.1+cpu",
+    "torch-npu": "2.7.1.post4",
+    "numpy": "1.26.4",
+    "triton": "3.5.0",
+    "triton-ascend": "3.2.1",
+    "vllm": null,
+    "vllm-ascend": null,
+    "pyyaml": "6.0.3",
+    "pytest": "8.3.2",
+    "scipy": "1.13.1"
+  },
+  "fixture": {
+    "PLAN8.md": "47245d3548e8d22fcc165944a48993527181bf97e83f42052f17de8d23a702ad",
+    "arm8.py": "60b8b921fb4fdf0670863689465ea870fe46c37bcde977e43d7f1c2ea5e0268e",
+    "bootstrap8.py": "a385c1175e079f7a5b2a44fcabfab477048383d09843a8c91384e281adbf5bb6",
+    "bundle7.sh": "710d8e7918694f6a1595f164bdca2015915211154f7c70c96e0529eb8ca36900",
+    "decode_pair.py": "befc97f25108540581946f4567e3bccdc5eb5f6655d50424e7b433050d6332c0",
+    "direct_magi7.py": "98a6e8afdd9c964e9f164cc7f4e98ad660c58838da28c1a44f6263fac2df964e",
+    "guard7.py": "6bec85defcb8c54b8e53282f2c58b8a2d4e9b474f7adcc8b487d601777dcf7d9",
+    "matrix7.py": "e95aad8dab0dca44ff6ccc336edf08a6f9c16ccb5a1b515e316d20e4dbce06fe",
+    "moe_single7.py": "8c105ee2357be167e5a457d78553e0de2da9d00da109f41d38dba33a1c48f79a",
+    "native_long7.py": "0a6d2479da86c76a8401e6544e85008e30512e3b42156d0a0b54bb273f0d71e0",
+    "outputs7.py": "db19fc7353b7477dbf77e2d211010452648b6dc93c37e545990c3aa585c9038a",
+    "pack_private8.py": "6afaddc61b288dfcbb805dda4efae5f8cb3a8290280f67958f1aedd6283a8dc4",
+    "prep7.py": "61ce0a14632ef16a5e865f8bd851bcabdb8a3e4ee95fb7dac1248f9ed957cda9",
+    "replay_post.py": "bfc8d6a87831b02f0967c4cfe8baf21d104dcc5a83fd7612ef8bf904477c251f",
+    "rsi7.sh": "3703d726cf0f585cac9c73e41dfad3adfa1eee8ca1b6f6aea3c1e960fac0efb4",
+    "run8.sh": "e4457e8ff5d699128104e540e1c85755c79e0a408abcbf1949ed935946bd5ce6",
+    "scan8.py": "5e9c2acf9120511cba42c69a97f97fd79d65bf946b76ed6ed8340a33884f2985",
+    "short_control.py": "8e626c621fa1e218511f6998f505e3cdc283c8d9b79c9bf0dc78c4e2b19dce2e",
+    "sp1_shapes7.py": "0ec39e8b84f315a94a20ee1c74c3701f701954e052217a7608d97a950f23d671",
+    "sp_moe7.py": "f0a57e9e4cfc504b483a5788e34782ff7758a07cd60823530f0110eb9c1a94ed",
+    "step8.py": "20f46c37a02b2e8484e7a50405accfb2159cb264619ca0922fc6f839b60055cf",
+    "tails8.py": "71ebc1faccc0381a6fb375fde163c56935e8287b3b49d08573d490f70e4a6f3f",
+    "test7.py": "abbc8f03c49a90b1ecc06f7915ff9cc9c2680fd885dcd6236a74ffa1f5b577a5",
+    "test_hoist8.py": "9e128436c575c089717b99a532e594b56768a071585132717854bc9b14b1d7ec",
+    "tp2_layer.py": "70f70032c3dd443f89ba757e560bbbd6bd82f390203142fb57f40c6357635990",
+    "trial_v7.py": "af303ec19bfd498e8ac7c6a0da196a54c476f8237757e1fb7d0fd5453c64b300",
+    "ulysses2_7.py": "e5f5d159f7d144650819ff8a0180065c453416b2f0fcaf065e6d2beba7762a72",
+    "verify_evidence.py": "9d312000ac7b1da8623ac2f20fcde102ebe3d966c37fa2e952e5d2cb850faad9",
+    "verify_extra7.py": "99c152ee3a15dbcc3249879c9005db68a1a98700253583edadfb165ebd2991fe"
+  },
+  "python": "3.11.4 (main, Sep  9 2026, 06:56:34) [GCC 9.4.0]",
+  "arch": "aarch64",
+  "manifest_sha": "a5c53e571f16c0916a8c57770deb812fb47e6350a66e4f5dbdfe6a41cb122e5a"
+}

@@ -1,0 +1,35 @@
+{
+  "builder_sha256": "1524bacfbf9f15443029074f605e5bae5609b32acf6bb7af8a2858493e6241dc",
+  "changed_from": {
+    "moe_single7.py": "a5f1999bb995846e4ebcdfe9896418c76450886c17eea165f86fdc9c9191fba2",
+    "sp1_shapes7.py": "01fee07baaf061ffabb238ff5be648a10adc13976f22ef3fc77f81d1121a1b46",
+    "sp_moe7.py": "8ab1cd82d7863ec5af46e706585f0154371d54393c6b620a7ecaeef4e181851e",
+    "tp2_layer.py": "fefc69e42e44b8a7edabed187f002e888fa6ce76791d5b48cae43431ca271d30",
+    "ulysses2_7.py": "7b80e7f457aa97cb8d2c1ae5881442760ffc910bb0383d71c9e92b86ff4e7e8d"
+  },
+  "derived_for": "be787c7feb76b5a502dd6f97bb8d8e5548d9ad37",
+  "intended_probe": {
+    "PYTORCH_NPU_ALLOC_CONF": "expandable_segments:True",
+    "moe_chunk_rows": 32768,
+    "padded": 74544,
+    "parts": [
+      24848,
+      24848,
+      24848
+    ],
+    "rows": 74543
+  },
+  "original_manifest_sha256": "0dd7eb9fdc65dd0b9ea833b802c9922f1edb3668ba6df35c57edea962f704958",
+  "scripts": {
+    "direct_magi7.py": "98a6e8afdd9c964e9f164cc7f4e98ad660c58838da28c1a44f6263fac2df964e",
+    "moe_single7.py": "8c105ee2357be167e5a457d78553e0de2da9d00da109f41d38dba33a1c48f79a",
+    "native_long7.py": "0a6d2479da86c76a8401e6544e85008e30512e3b42156d0a0b54bb273f0d71e0",
+    "prep7.py": "61ce0a14632ef16a5e865f8bd851bcabdb8a3e4ee95fb7dac1248f9ed957cda9",
+    "sp1_shapes7.py": "0ec39e8b84f315a94a20ee1c74c3701f701954e052217a7608d97a950f23d671",
+    "sp_moe7.py": "f0a57e9e4cfc504b483a5788e34782ff7758a07cd60823530f0110eb9c1a94ed",
+    "tp2_layer.py": "70f70032c3dd443f89ba757e560bbbd6bd82f390203142fb57f40c6357635990",
+    "trial_v7.py": "af303ec19bfd498e8ac7c6a0da196a54c476f8237757e1fb7d0fd5453c64b300",
+    "ulysses2_7.py": "e5f5d159f7d144650819ff8a0180065c453416b2f0fcaf065e6d2beba7762a72"
+  },
+  "verified_count": 31
+}

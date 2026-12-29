@@ -1,0 +1,274 @@
+{
+  "status": "exact",
+  "base": "03fc5b510e571e8d39646fd071e219aad431ffb5",
+  "head": "be787c7feb76b5a502dd6f97bb8d8e5548d9ad37",
+  "driver": "befc97f25108540581946f4567e3bccdc5eb5f6655d50424e7b433050d6332c0",
+  "sources": {
+    "vllm_omni/diffusion/distributed/autoencoders/distributed_vae_executor.py": {
+      "blob": "f75d6c27353653378676d0bdd4b580aafbd2d300",
+      "sha256": "0ca2f4004e235899d7f14597e31bac711dfffb4d1c258fda2ed4105495eddaec"
+    },
+    "vllm_omni/diffusion/models/magi2/turbo_vae.py": {
+      "blob": "fa6295b91abd7b3418ec33ed17afa0e63757eccf",
+      "sha256": "f6f566866e0379ac3f944d3fdb7e88ba620a433422df96024ba1405bd96d22bf"
+    },
+    "vllm_omni/diffusion/models/magi2/ear_vae.py": {
+      "blob": "f7ac393a7bd0f5b2f028d8219fbf3c37b35967e5",
+      "sha256": "2ffff76d1c69b5ff5f4ded747476d12c1456086e51b5cd0825b40cee7ca550ea"
+    },
+    "vllm_omni/diffusion/models/magi2/pipeline.py": {
+      "blob": "db75d8f6dc6b6fd5fe1132cfbdec4cc7c85c01fe",
+      "sha256": "787e5d25f308e23c1777c145dcf517608f26f3a41d9ab3b2de2dba76801ff980"
+    }
+  },
+  "scope": "Shared untrained CPU decoders on synthetic last-step latent pairs. No checkpoint, service or quality test.",
+  "adapters": [
+    "AST loads the pinned classes and pipeline packing functions, omitting unused service and loader imports.",
+    "Bypass checkpoint constructors. Narrow random widths, synthetic audio stats, CPU SDPA.",
+    "Single output rank, no staging, no pinning. FP32 video mode replaces BF16 video input and convolutions.",
+    "Stereo float32 is the raw pipeline output. PCM16 is an additional round-and-clamp diagnostic."
+  ],
+  "env": {
+    "torch": "2.7.1+cpu",
+    "numpy": "1.26.4",
+    "einops": "0.8.1",
+    "python": "3.11.4",
+    "arch": "aarch64",
+    "threads": 12
+  },
+  "seed": 771923,
+  "video_dtype": "torch.float32",
+  "video_config": {
+    "latent_channels": 48,
+    "out_channels": 3,
+    "block_out_channels": [
+      4,
+      8,
+      12
+    ],
+    "layers_per_block": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "spatio_temporal_scaling": [
+      true,
+      true,
+      true
+    ],
+    "spatio_only": [
+      true,
+      false,
+      false
+    ],
+    "patch_size": 2,
+    "decoder_causal": false,
+    "use_unpatchify": true
+  },
+  "audio_config": {
+    "channels": 8,
+    "latent_dim": 64,
+    "c_mults": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "strides": [
+      2,
+      4,
+      4,
+      4,
+      8
+    ]
+  },
+  "audio_stats": "Per-channel linear ramps. Mean -0.02 to 0.02, std 0.9 to 1.1.",
+  "pipeline_fields": {
+    "extracted": [
+      "_video_to_host",
+      "_decode_audio",
+      "_decode_video"
+    ],
+    "uses_pipeline_video_wrapper": false
+  },
+  "temporal": {
+    "first": 3,
+    "step": 2,
+    "tail": 0,
+    "fps": 12.5,
+    "frames": 25,
+    "hz": 44100,
+    "samples": 89088,
+    "excess_samples": 888,
+    "trimmed": false
+  },
+  "arms": {
+    "A": {
+      "video": {
+        "file": "A-video.npy",
+        "file_sha256": "d85449030cfd1eb4a950bd369daf5e7fe94a094145120b3f055ae6dc07ba0c29",
+        "dtype": "<f4",
+        "shape": [
+          48,
+          7,
+          32,
+          56
+        ],
+        "bytes": 2408448,
+        "sha256": "dc759e9cf5238ace997cf5b816873aaeb537e4676b4b25741e01bd54c7b21cfc",
+        "minimum": -5.098728179931641,
+        "maximum": 5.538552761077881
+      },
+      "audio": {
+        "file": "A-audio.npy",
+        "file_sha256": "53fd60af811e2bc5fa51f9d53d99c60834726a4ccd70b81cc21df02bb1d9b827",
+        "dtype": "<f4",
+        "shape": [
+          87,
+          64
+        ],
+        "bytes": 22272,
+        "sha256": "8f481aa3a904a2a476a56197ce3edc4539ef6869bee722082e6a0c250f987148",
+        "minimum": -4.412272930145264,
+        "maximum": 4.716968536376953
+      },
+      "rgb": {
+        "file": "A-rgb.npy",
+        "file_sha256": "77a9201f15b09029872d92c20599a97eab9253f26f1125a5d67594e741e03440",
+        "dtype": "|u1",
+        "shape": [
+          25,
+          512,
+          896,
+          3
+        ],
+        "bytes": 34406400,
+        "sha256": "8762c6725df22918f3420031f0b8dfd9d66f5593a4b705843252432c782522da",
+        "minimum": 0.0,
+        "maximum": 255.0
+      },
+      "pcm-f32": {
+        "file": "A-pcm-f32.npy",
+        "file_sha256": "bd238ab8cea7a9269c2233a15b4c0df4107d245791b7e90c6a7ae671e8359d77",
+        "dtype": "<f4",
+        "shape": [
+          89088,
+          2
+        ],
+        "bytes": 712704,
+        "sha256": "89c757c0b30576608803614ddaf1cd14f90283da20c5b782c005ccd1d5e1211e",
+        "minimum": -0.32128411531448364,
+        "maximum": 0.7721876502037048
+      },
+      "pcm-s16": {
+        "file": "A-pcm-s16.npy",
+        "file_sha256": "c8dc6bc97446a74f753f3024337929b54b826891198eaffe388a6077c88be22f",
+        "dtype": "<i2",
+        "shape": [
+          89088,
+          2
+        ],
+        "bytes": 356352,
+        "sha256": "833bbe57667addab1c5e1bb40e3a8a71f79fccef09cc44decabd8d3eef16042a",
+        "minimum": -10528.0,
+        "maximum": 25303.0
+      }
+    },
+    "B": {
+      "video": {
+        "file": "B-video.npy",
+        "file_sha256": "d85449030cfd1eb4a950bd369daf5e7fe94a094145120b3f055ae6dc07ba0c29",
+        "dtype": "<f4",
+        "shape": [
+          48,
+          7,
+          32,
+          56
+        ],
+        "bytes": 2408448,
+        "sha256": "dc759e9cf5238ace997cf5b816873aaeb537e4676b4b25741e01bd54c7b21cfc",
+        "minimum": -5.098728179931641,
+        "maximum": 5.538552761077881
+      },
+      "audio": {
+        "file": "B-audio.npy",
+        "file_sha256": "53fd60af811e2bc5fa51f9d53d99c60834726a4ccd70b81cc21df02bb1d9b827",
+        "dtype": "<f4",
+        "shape": [
+          87,
+          64
+        ],
+        "bytes": 22272,
+        "sha256": "8f481aa3a904a2a476a56197ce3edc4539ef6869bee722082e6a0c250f987148",
+        "minimum": -4.412272930145264,
+        "maximum": 4.716968536376953
+      },
+      "rgb": {
+        "file": "B-rgb.npy",
+        "file_sha256": "77a9201f15b09029872d92c20599a97eab9253f26f1125a5d67594e741e03440",
+        "dtype": "|u1",
+        "shape": [
+          25,
+          512,
+          896,
+          3
+        ],
+        "bytes": 34406400,
+        "sha256": "8762c6725df22918f3420031f0b8dfd9d66f5593a4b705843252432c782522da",
+        "minimum": 0.0,
+        "maximum": 255.0
+      },
+      "pcm-f32": {
+        "file": "B-pcm-f32.npy",
+        "file_sha256": "bd238ab8cea7a9269c2233a15b4c0df4107d245791b7e90c6a7ae671e8359d77",
+        "dtype": "<f4",
+        "shape": [
+          89088,
+          2
+        ],
+        "bytes": 712704,
+        "sha256": "89c757c0b30576608803614ddaf1cd14f90283da20c5b782c005ccd1d5e1211e",
+        "minimum": -0.32128411531448364,
+        "maximum": 0.7721876502037048
+      },
+      "pcm-s16": {
+        "file": "B-pcm-s16.npy",
+        "file_sha256": "c8dc6bc97446a74f753f3024337929b54b826891198eaffe388a6077c88be22f",
+        "dtype": "<i2",
+        "shape": [
+          89088,
+          2
+        ],
+        "bytes": 356352,
+        "sha256": "833bbe57667addab1c5e1bb40e3a8a71f79fccef09cc44decabd8d3eef16042a",
+        "minimum": -10528.0,
+        "maximum": 25303.0
+      }
+    }
+  },
+  "weights": {
+    "audio": {
+      "params": 816090,
+      "sha256": "8b800af295c285ba6bd634ad9951e684f47412c981057102b15f086c9e37d221"
+    },
+    "video": {
+      "params": 45924,
+      "sha256": "d75fa9cdb821d1d762f91244fbe1b4130c324d34046c35df5f36fcf795e2dbb9"
+    }
+  },
+  "different_bytes": {
+    "video": 0,
+    "audio": 0,
+    "rgb": 0,
+    "pcm-f32": 0,
+    "pcm-s16": 0
+  },
+  "negative_control_bytes_changed": {
+    "rgb": 33851401,
+    "pcm-f32": 568119,
+    "pcm-s16": 338412
+  },
+  "seconds": 4.070580680971034
+}

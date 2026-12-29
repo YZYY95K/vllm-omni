@@ -1,0 +1,29 @@
+{
+  "status": "completed",
+  "argv": [
+    "/usr/local/bin/python",
+    "-B",
+    "/mnt/workspace/00-magi8-be787c7f/trial_v7.py",
+    "--worker-sha",
+    "af303ec19bfd498e8ac7c6a0da196a54c476f8237757e1fb7d0fd5453c64b300",
+    "--rows",
+    "28420",
+    "--pairs",
+    "12",
+    "--result",
+    "/mnt/workspace/00-magi8-be787c7f/proof/ir/20261229T142400Z-95d4864323/candidate/trial-012/result.json",
+    "--arm",
+    "candidate"
+  ],
+  "cwd": "/mnt/workspace/00-magi8-be787c7f/head",
+  "returncode": 0,
+  "result_path": "/mnt/workspace/00-magi8-be787c7f/proof/ir/20261229T142400Z-95d4864323/candidate/trial-012/result.json",
+  "stdout_path": "/mnt/workspace/00-magi8-be787c7f/proof/ir/20261229T142400Z-95d4864323/candidate/trial-012/stdout.log",
+  "stderr_path": "/mnt/workspace/00-magi8-be787c7f/proof/ir/20261229T142400Z-95d4864323/candidate/trial-012/stderr.log",
+  "metric": 1453529600.0,
+  "metric_error": null,
+  "elapsed_seconds": 20.23910680494737,
+  "trial_checks": {
+    "qualified": true
+  }
+}

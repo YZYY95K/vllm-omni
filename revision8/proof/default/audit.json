@@ -1,0 +1,477 @@
+{
+  "status": "complete",
+  "chip": "Ascend910_9362",
+  "source": {
+    "vllm_omni/platforms/npu/__init__.py": "e8bf869c95f7ddada1b98cf678157ae77a431517058e451178968ecd5319ffc3",
+    "vllm_omni/diffusion/models/magi2/layers/npu/mhc_kernels.py": "f0eeb59b696d46e057821159a5b6ce526a4d36285ef97227e6bf752cc1885948"
+  },
+  "guard": {
+    "origin": "triton.language directly (vllm unavailable)",
+    "has_triton": true,
+    "extract_slice": true,
+    "is_a5": false,
+    "device_name": "Ascend910_9362",
+    "A": {
+      "kernel_enabled": true,
+      "fused": false,
+      "supported": false
+    },
+    "B": {
+      "kernel_enabled": true,
+      "fused": false,
+      "supported": false
+    }
+  },
+  "tests": [
+    {
+      "mode": "inference",
+      "t": 8193,
+      "seed": 33100,
+      "tiled": true,
+      "A": [
+        8193
+      ],
+      "B": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        1
+      ],
+      "shape": [
+        8193,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    },
+    {
+      "mode": "noncontig-out",
+      "t": 8193,
+      "seed": 33101,
+      "tiled": true,
+      "A": [
+        8193
+      ],
+      "B": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        1
+      ],
+      "shape": [
+        8193,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    },
+    {
+      "mode": "strided-gates",
+      "t": 8193,
+      "seed": 33102,
+      "tiled": true,
+      "A": [
+        8193
+      ],
+      "B": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        1
+      ],
+      "shape": [
+        8193,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    },
+    {
+      "mode": "broadcast",
+      "t": 8193,
+      "seed": 33103,
+      "tiled": false,
+      "A": [
+        8193
+      ],
+      "B": [
+        8193
+      ],
+      "shape": [
+        8193,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    },
+    {
+      "mode": "broadcast-gate",
+      "t": 8193,
+      "seed": 33104,
+      "tiled": false,
+      "A": [
+        8193
+      ],
+      "B": [
+        8193
+      ],
+      "shape": [
+        8193,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    },
+    {
+      "mode": "residual-stride",
+      "t": 8193,
+      "seed": 33105,
+      "tiled": false,
+      "A": [
+        8193
+      ],
+      "B": [
+        8193
+      ],
+      "shape": [
+        8193,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    },
+    {
+      "mode": "fp32-out",
+      "t": 8193,
+      "seed": 33106,
+      "tiled": false,
+      "A": [
+        8193
+      ],
+      "B": [
+        8193
+      ],
+      "shape": [
+        8193,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    },
+    {
+      "mode": "fp32-mix",
+      "t": 8193,
+      "seed": 33107,
+      "tiled": false,
+      "A": [
+        8193
+      ],
+      "B": [
+        8193
+      ],
+      "shape": [
+        8193,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    },
+    {
+      "mode": "deterministic-env",
+      "t": 8193,
+      "seed": 33108,
+      "tiled": false,
+      "A": [
+        8193
+      ],
+      "B": [
+        8193
+      ],
+      "shape": [
+        8193,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    },
+    {
+      "mode": "deterministic-torch",
+      "t": 8193,
+      "seed": 33109,
+      "tiled": false,
+      "A": [
+        8193
+      ],
+      "B": [
+        8193
+      ],
+      "shape": [
+        8193,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    },
+    {
+      "mode": "grad-mode",
+      "t": 8193,
+      "seed": 33110,
+      "tiled": false,
+      "A": [
+        8193
+      ],
+      "B": [
+        8193
+      ],
+      "shape": [
+        8193,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    },
+    {
+      "mode": "autocast",
+      "t": 8193,
+      "seed": 33111,
+      "tiled": false,
+      "A": [
+        8193
+      ],
+      "B": [
+        8193
+      ],
+      "shape": [
+        8193,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    },
+    {
+      "mode": "short",
+      "t": 8191,
+      "seed": 33112,
+      "tiled": false,
+      "A": [
+        8191
+      ],
+      "B": [
+        8191
+      ],
+      "shape": [
+        8191,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    },
+    {
+      "mode": "empty",
+      "t": 0,
+      "seed": 33113,
+      "tiled": false,
+      "A": [
+        0
+      ],
+      "B": [
+        0
+      ],
+      "shape": [
+        0,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    },
+    {
+      "mode": "one",
+      "t": 1,
+      "seed": 33114,
+      "tiled": false,
+      "A": [
+        1
+      ],
+      "B": [
+        1
+      ],
+      "shape": [
+        1,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    },
+    {
+      "mode": "signed-zero",
+      "t": 8193,
+      "seed": 33115,
+      "tiled": true,
+      "A": [
+        8193
+      ],
+      "B": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        1
+      ],
+      "shape": [
+        8193,
+        4,
+        6144
+      ],
+      "dtype": "torch.bfloat16",
+      "exact": true,
+      "ok": true
+    }
+  ],
+  "moderate": "passed",
+  "passed": true
+}

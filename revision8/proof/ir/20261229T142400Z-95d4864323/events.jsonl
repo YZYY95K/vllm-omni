@@ -1,0 +1,27 @@
+{"time": "2026-12-29T14:24:00.410028+00:00", "phase": "source_snapshot"}
+{"time": "2026-12-29T14:24:00.466877+00:00", "phase": "measurement", "side": "baseline", "trial": 1}
+{"time": "2026-12-29T14:24:21.161439+00:00", "phase": "measurement", "side": "candidate", "trial": 1}
+{"time": "2026-12-29T14:24:41.462537+00:00", "phase": "measurement", "side": "candidate", "trial": 2}
+{"time": "2026-12-29T14:25:01.760292+00:00", "phase": "measurement", "side": "baseline", "trial": 2}
+{"time": "2026-12-29T14:25:22.255301+00:00", "phase": "measurement", "side": "baseline", "trial": 3}
+{"time": "2026-12-29T14:25:43.901693+00:00", "phase": "measurement", "side": "candidate", "trial": 3}
+{"time": "2026-12-29T14:26:04.199450+00:00", "phase": "measurement", "side": "candidate", "trial": 4}
+{"time": "2026-12-29T14:26:24.547586+00:00", "phase": "measurement", "side": "baseline", "trial": 4}
+{"time": "2026-12-29T14:26:45.243469+00:00", "phase": "measurement", "side": "baseline", "trial": 5}
+{"time": "2026-12-29T14:27:05.989434+00:00", "phase": "measurement", "side": "candidate", "trial": 5}
+{"time": "2026-12-29T14:27:26.490245+00:00", "phase": "measurement", "side": "candidate", "trial": 6}
+{"time": "2026-12-29T14:27:46.788540+00:00", "phase": "measurement", "side": "baseline", "trial": 6}
+{"time": "2026-12-29T14:28:07.434095+00:00", "phase": "measurement", "side": "baseline", "trial": 7}
+{"time": "2026-12-29T14:28:28.130771+00:00", "phase": "measurement", "side": "candidate", "trial": 7}
+{"time": "2026-12-29T14:28:48.429561+00:00", "phase": "measurement", "side": "candidate", "trial": 8}
+{"time": "2026-12-29T14:29:07.726916+00:00", "phase": "measurement", "side": "baseline", "trial": 8}
+{"time": "2026-12-29T14:29:28.422043+00:00", "phase": "measurement", "side": "baseline", "trial": 9}
+{"time": "2026-12-29T14:29:49.218477+00:00", "phase": "measurement", "side": "candidate", "trial": 9}
+{"time": "2026-12-29T14:30:09.567236+00:00", "phase": "measurement", "side": "candidate", "trial": 10}
+{"time": "2026-12-29T14:30:29.915689+00:00", "phase": "measurement", "side": "baseline", "trial": 10}
+{"time": "2026-12-29T14:30:51.563042+00:00", "phase": "measurement", "side": "baseline", "trial": 11}
+{"time": "2026-12-29T14:31:12.207500+00:00", "phase": "measurement", "side": "candidate", "trial": 11}
+{"time": "2026-12-29T14:31:32.507838+00:00", "phase": "measurement", "side": "candidate", "trial": 12}
+{"time": "2026-12-29T14:31:52.806878+00:00", "phase": "measurement", "side": "baseline", "trial": 12}
+{"time": "2026-12-29T14:32:13.501466+00:00", "phase": "quality_validation"}
+{"time": "2026-12-29T14:32:42.568138+00:00", "phase": "complete", "state": "completed", "verdict": "PASS"}

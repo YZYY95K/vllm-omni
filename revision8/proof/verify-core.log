@@ -1,0 +1,25 @@
+03fc5b510e571e8d39646fd071e219aad431ffb5 -> be787c7feb76b5a502dd6f97bb8d8e5548d9ad37
+Ascend910_9362, torch 2.7.1+cpu, torch_npu 2.7.1.post4.
+Medians of incremental peak allocated bytes (return included), device and synchronized wall times.
+12 alternating seed pairs, two warmups per arm, six fresh comparisons, 25 source checks verified.
+OK   InferRSI   28420 12 per arm   8383300608 -> 1453529600 B (+82.66% saved)   device 37.32580 -> 29.92613 ms (-19.82%)   wall 37.85125 -> 30.49900 ms (-19.42%)
+WARN matrix      4096 12 per arm   1208223744 -> 1208223744 B (+0.00% saved)   device 5.47777 -> 5.48322 ms (+0.10%)   wall 5.56926 -> 5.58461 ms (+0.28%)   untiled control   device, wall
+WARN matrix      8191 12 per arm   2416443392 -> 2416443392 B (+0.00% saved)   device 10.84871 -> 10.85274 ms (+0.04%)   wall 10.92810 -> 10.94170 ms (+0.12%)   untiled control   device, wall
+OK   matrix      8192 12 per arm   2416445440 -> 459282944 B (+80.99% saved)   device 10.87379 -> 8.79289 ms (-19.14%)   wall 10.95438 -> 8.88363 ms (-18.90%)
+OK   matrix      8193 12 per arm   2416740352 -> 459332096 B (+80.99% saved)   device 10.87064 -> 9.34675 ms (-14.02%)   wall 10.95117 -> 9.44991 ms (-13.71%)
+OK   matrix     11738 12 per arm   3462430208 -> 633575936 B (+81.70% saved)   device 15.54165 -> 12.48811 ms (-19.65%)   wall 15.63808 -> 12.58009 ms (-19.55%)
+OK   matrix     28420 12 per arm   8383300608 -> 1453529600 B (+82.66% saved)   device 37.48258 -> 30.03406 ms (-19.87%)   wall 37.57868 -> 30.15469 ms (-19.76%)
+OK   matrix     76423 12 per arm   22542952448 -> 3812973056 B (+83.09% saved)   device 100.71702 -> 80.31094 ms (-20.26%)   wall 100.82143 -> 80.43291 ms (-20.22%)
+OK   matrix     84778 12 per arm   25007672320 -> 4223638016 B (+83.11% saved)   device 111.48666 -> 89.28006 ms (-19.92%)   wall 111.59773 -> 89.39061 ms (-19.90%)
+OK   matrix    132781 12 per arm   39167209984 -> 6583081472 B (+83.19% saved)   device 174.72220 -> 139.62807 ms (-20.09%)   wall 174.81943 -> 139.74394 ms (-20.06%)
+OK   default    32068 12 per arm   9459292160 -> 1632836096 B (+82.74% saved)   device 42.45848 -> 34.00263 ms (-19.92%)   wall 42.54952 -> 34.09379 ms (-19.87%)
+16 default dispatch and byte-equality probes verified.
+WARN quartets    8191 64 per arm   2416443392 -> 2416443392 B (+0.00% saved)   device 10.86386 -> 10.86629 ms (+0.02%)   wall 10.94487 -> 10.94890 ms (+0.04%)   untiled control   device, wall
+WARN quartets     257 64 per arm   75810816 -> 75810816 B (+0.00% saved)   device 0.40458 -> 0.40704 ms (+0.61%)   wall 0.47795 -> 0.48081 ms (+0.60%)   untiled control   device, wall
+WARN quartets    4095 64 per arm   1208221696 -> 1208221696 B (+0.00% saved)   device 5.47768 -> 5.47931 ms (+0.03%)   wall 5.55782 -> 5.55951 ms (+0.03%)   untiled control   device, wall
+WARN quartets    4096 64 per arm   1208223744 -> 1208223744 B (+0.00% saved)   device 5.50026 -> 5.50465 ms (+0.08%)   wall 5.58216 -> 5.58327 ms (+0.02%)   untiled control   device, wall
+WARN quartets    4097 64 per arm   1208518656 -> 1208518656 B (+0.00% saved)   device 5.48239 -> 5.48609 ms (+0.07%)   wall 5.56213 -> 5.56707 ms (+0.09%)   untiled control   device, wall
+OK   quartets    8192 64 per arm   2416445440 -> 459282944 B (+80.99% saved)   device 10.89360 -> 8.93756 ms (-17.96%)   wall 10.97834 -> 9.01861 ms (-17.85%)
+OK   quartets    8193 64 per arm   2416740352 -> 459332096 B (+80.99% saved)   device 10.88600 -> 8.82641 ms (-18.92%)   wall 10.97170 -> 8.94189 ms (-18.50%)
+Optimized mHC post cases met the three median gates and recorded bitwise checks.
+WARNING: untiled control timing regressed. A blanket no-regression claim is unsupported.

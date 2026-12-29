@@ -1,0 +1,29 @@
+{
+  "identity": "00ba3072d6faa3bab777c3d6a387211f9ffc46ec6cf2e74a061f4c3556c48163",
+  "checked_utc": "2026-12-29T14:51:15.972237+00:00",
+  "package": 6,
+  "physical": [
+    12,
+    13
+  ],
+  "assigned": "12,13",
+  "chip_map": [
+    [
+      6,
+      0,
+      0,
+      12
+    ],
+    [
+      6,
+      1,
+      1,
+      13
+    ]
+  ],
+  "health": "OK",
+  "idle": true,
+  "PYTORCH_NPU_ALLOC_CONF": "expandable_segments:True",
+  "smi_sha256": "d7b1bf374175db6c339f16485c986cac41c151b2dc4682f1bf0a66dd577d8314",
+  "mapping_sha256": "f9c28afd1db8fe6382142d2b16c0281a315cac12791a6baa80a2b84fd36ef563"
+}

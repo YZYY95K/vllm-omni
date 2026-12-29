@@ -1,0 +1,60 @@
+{
+  "base": "03fc5b510e571e8d39646fd071e219aad431ffb5",
+  "head": "be787c7feb76b5a502dd6f97bb8d8e5548d9ad37",
+  "source_report": "faf8f03aef263e03368280b6f68cff66a1be126c089da53d0250be7ca1e6dd2e",
+  "packaging_script": "3bf5d643ab5985311a9d6671dda904b11e30e931dca2fb9008c8218322642675",
+  "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+  "codec": [
+    "FFV1",
+    "pcm_f32le"
+  ],
+  "scope": "Synthetic features, three random transformer blocks, narrow random decoders, no original media.",
+  "caution": "Keep muted. These are diagnostic patterns and random stereo noise.",
+  "temporal": {
+    "first": 3,
+    "step": 2,
+    "tail": 0,
+    "fps": 12.5,
+    "frames": 25,
+    "hz": 44100,
+    "samples": 89088,
+    "excess_samples": 888,
+    "trimmed": false
+  },
+  "start_seconds": 0,
+  "video_seconds": 2.0,
+  "audio_seconds": 2.020136054421769,
+  "audio_tail_seconds": 0.020136054421768707,
+  "audio_tail_samples": 888,
+  "arms": {
+    "A": {
+      "file": "A-diagnostic.mkv",
+      "bytes": 30900749,
+      "sha256": "1de6cc50b4fd639cb0d9358d1957a3df260e56a5934354876bdda136f9fbd261",
+      "raw_rgb": "8762c6725df22918f3420031f0b8dfd9d66f5593a4b705843252432c782522da",
+      "raw_pcm": "89c757c0b30576608803614ddaf1cd14f90283da20c5b782c005ccd1d5e1211e",
+      "frames": 25,
+      "samples": 89088,
+      "first_video_pts": 0.0,
+      "last_video_pts": 1.92,
+      "first_pcm_pts": 0.0,
+      "max_audio_packet_error_seconds": 0.00048072562358275617,
+      "audio_packets": 22
+    },
+    "B": {
+      "file": "B-diagnostic.mkv",
+      "bytes": 30900749,
+      "sha256": "1de6cc50b4fd639cb0d9358d1957a3df260e56a5934354876bdda136f9fbd261",
+      "raw_rgb": "8762c6725df22918f3420031f0b8dfd9d66f5593a4b705843252432c782522da",
+      "raw_pcm": "89c757c0b30576608803614ddaf1cd14f90283da20c5b782c005ccd1d5e1211e",
+      "frames": 25,
+      "samples": 89088,
+      "first_video_pts": 0.0,
+      "last_video_pts": 1.92,
+      "first_pcm_pts": 0.0,
+      "max_audio_packet_error_seconds": 0.00048072562358275617,
+      "audio_packets": 22
+    }
+  },
+  "container_bytes_equal": true
+}

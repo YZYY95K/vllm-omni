@@ -1,0 +1,134 @@
+{
+  "status": "complete",
+  "selected": [
+    {
+      "node": "tests/diffusion/models/magi2/test_magi2_npu.py::test_base_a3_mhc_post_chunking",
+      "marks": [
+        "A2",
+        "A3",
+        "A5",
+        "cards_1",
+        "cards_1",
+        "cards_1",
+        "core_model",
+        "diffusion",
+        "npu",
+        "npu",
+        "npu"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "rows": 8193,
+      "seed": 97602,
+      "inputs": {
+        "sha256": "b957e72b39f6fe2c4ce671d85424e13efe103fd464e46f0fc0a9085da59489da",
+        "bytes": 503705640
+      },
+      "outputs": {
+        "baseline": {
+          "sha256": "2b9b7bcc7654e25c53a321c826cd22c5a62ef3d6b13c2154ffe58c1a3eaa3e42",
+          "bytes": 402702336
+        },
+        "candidate": {
+          "sha256": "2b9b7bcc7654e25c53a321c826cd22c5a62ef3d6b13c2154ffe58c1a3eaa3e42",
+          "bytes": 402702336
+        }
+      },
+      "guards": {
+        "baseline": {
+          "npu": true,
+          "fused": false
+        },
+        "candidate": {
+          "npu": true,
+          "fused": false
+        }
+      },
+      "different_bf16": 0,
+      "matches_isolated_fixture": true
+    },
+    {
+      "rows": 28420,
+      "seed": 97605,
+      "inputs": {
+        "sha256": "0331eb4212142725c4e1bc086d7f54c3c5b6d52a7418ea4233e81179b2ac8e98",
+        "bytes": 1747261600
+      },
+      "outputs": {
+        "baseline": {
+          "sha256": "1798ec9511b93b295e901da8bf94c07dd3af5890c44fab283080ef4bb777896f",
+          "bytes": 1396899840
+        },
+        "candidate": {
+          "sha256": "1798ec9511b93b295e901da8bf94c07dd3af5890c44fab283080ef4bb777896f",
+          "bytes": 1396899840
+        }
+      },
+      "guards": {
+        "baseline": {
+          "npu": true,
+          "fused": false
+        },
+        "candidate": {
+          "npu": true,
+          "fused": false
+        }
+      },
+      "different_bf16": 0,
+      "matches_isolated_fixture": true
+    }
+  ],
+  "adapters": [
+    "vllm",
+    "vllm.logger",
+    "vllm.triton_utils",
+    "vllm_omni",
+    "vllm_omni.platforms",
+    "vllm_omni.diffusion",
+    "vllm_omni.diffusion.models",
+    "vllm_omni.diffusion.attention",
+    "vllm_omni.diffusion.attention.backends",
+    "vllm_omni.diffusion.layers",
+    "vllm_omni.diffusion.attention.backends.abstract",
+    "vllm_omni.diffusion.attention.layer",
+    "vllm_omni.diffusion.layers.swiglu7",
+    "vllm_omni.diffusion.layers.rope",
+    "vllm_omni.diffusion.layers.mhc"
+  ],
+  "source": {
+    "tests/diffusion/models/magi2/test_magi2_npu.py": "4584f3d67653c458381b65edb1e184ce83919fc7006886884b59250a948da08b",
+    "pyproject.toml": "4e8e0291084ee0c978409a06576c7bd20ae5c215847a521e8800f1c25f92b5b1",
+    "baseline": "8035a72a1c730c2415927262da84e35b72d36c1714fe45f7f670c3c51de3d236",
+    "candidate": "00921bb288cb30b5f3d454aaa218858b5c424c2002d4dde26a589d7bb2390215",
+    "tests/helpers/mark.py": "cabe40c2341c672e47af6ac418086dd4119fd0d850a1aa70e875e75d643c0206",
+    "vllm_omni/platforms/npu/__init__.py": "e8bf869c95f7ddada1b98cf678157ae77a431517058e451178968ecd5319ffc3",
+    "vllm_omni/diffusion/models/magi2/layers/npu/mhc_kernels.py": "f0eeb59b696d46e057821159a5b6ce526a4d36285ef97227e6bf752cc1885948"
+  },
+  "git": [
+    {
+      "dir": "base",
+      "commit": "03fc5b510e571e8d39646fd071e219aad431ffb5",
+      "tree": "8e8be20a6e52aa30bb6f56291569835095d0937f",
+      "dirty": false
+    },
+    {
+      "dir": "head",
+      "commit": "be787c7feb76b5a502dd6f97bb8d8e5548d9ad37",
+      "tree": "baad07b25239ad4b940f5c01d9dcde66256eaed2",
+      "dirty": false
+    }
+  ],
+  "python": "3.11.4 (main, Sep  9 2026, 06:56:34) [GCC 9.4.0]",
+  "torch": "2.7.1+cpu",
+  "torch_npu": "2.7.1.post4",
+  "pytest": "8.3.2",
+  "chip": "Ascend910_9362",
+  "driver": "98a6e8afdd9c964e9f164cc7f4e98ad660c58838da28c1a44f6263fac2df964e",
+  "triton": "3.2.0",
+  "is_a5": false,
+  "has_extract_slice": true,
+  "test_call": "passed",
+  "pytest_rc": 0
+}

@@ -1,0 +1,43 @@
+{
+  "rows": 8193,
+  "seed": 271229,
+  "period": 32,
+  "input": {
+    "sha256": "7df9f8580f6b0de0e7e0785675c4839307b88ac94e7c06b415b7e0b35c92629c",
+    "bytes": 503705640
+  },
+  "device": "Ascend910_9362",
+  "storage": "little endian uint16 storing exact BF16 bits in C order",
+  "outputs": {
+    "baseline": {
+      "commit": "03fc5b510e571e8d39646fd071e219aad431ffb5",
+      "bits": {
+        "sha256": "7853444c13457c3d22f2b2e97f4f413a2bab1b0dfb4ac3cf9a316cfa5482ffcf",
+        "bytes": 402702336
+      },
+      "compressed_sha256": "dcdb5f38d7c3b0398dfb4e940f34d0649fa1ea4d015f019cf9d7a7eaf726e7fc",
+      "file": "baseline.npz",
+      "live": 503707648,
+      "reserved": 509607936,
+      "max_allocated": 2920448000,
+      "max_reserved": 3135242240
+    },
+    "candidate": {
+      "commit": "be787c7feb76b5a502dd6f97bb8d8e5548d9ad37",
+      "bits": {
+        "sha256": "7853444c13457c3d22f2b2e97f4f413a2bab1b0dfb4ac3cf9a316cfa5482ffcf",
+        "bytes": 402702336
+      },
+      "compressed_sha256": "dcdb5f38d7c3b0398dfb4e940f34d0649fa1ea4d015f019cf9d7a7eaf726e7fc",
+      "file": "candidate.npz",
+      "live": 503707648,
+      "reserved": 509607936,
+      "max_allocated": 963039744,
+      "max_reserved": 996147200
+    }
+  },
+  "use": "Separate output sample, without timing, 32 random columns repeated 192 times per stream per row",
+  "torch": "2.7.1+cpu",
+  "numpy": "1.26.4",
+  "bitwise_equal": true
+}
