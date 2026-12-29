@@ -1,0 +1,11 @@
+{
+  "identity": "47554f42e819ddd90d031b9966c9adb954a478c12c33e107460dad281220c496",
+  "checked_utc": "2026-12-29T11:45:14.301246+00:00",
+  "physical": [
+    8,
+    9
+  ],
+  "health": "OK",
+  "idle": true,
+  "smi_sha256": "95bb650587bf09f48390312be1a749250173de5fb56b7caa74adc5d21d1d21a9"
+}

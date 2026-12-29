@@ -1,0 +1,2379 @@
+{
+  "status": "complete",
+  "base": "03fc5b510e571e8d39646fd071e219aad431ffb5",
+  "original_blob": "78fdd7a217bc7317c4a33110460daa723f099733",
+  "experimental_blob": "6538e26ecdfbfc6434efe6e2028ad273ab1aa48c",
+  "patch_sha256": "97f2a0e95f92cdc412c4403fabf58ff058252cc36ccb2b02c96e022c255e47e8",
+  "sources": {
+    "modeling.py": "6538e26ecdfbfc6434efe6e2028ad273ab1aa48c",
+    "configuration.py": "568e7527c01663a5764bbf6d94ff49dcc0a35d42",
+    "data_proxy.py": "69d15caeeb1be01508587173d7c400c4f78757b3",
+    "parallel.py": "caada6a2d68ab148a8f5955c0181e15e760754ff",
+    "attention_parallel.py": "cb19591ec6442a4f2d42cc58cb28dbac062e6fb5",
+    "common_layers.py": "550ca4e75c5b560c892595cc7f1ae7f900b61adf",
+    "references.py": "556c21bddb9fc28b213f5fd5dcad470638882fa6",
+    "vllm_omni/platforms/npu/__init__.py": "481aeb61591f4151ad3be3e61e778d6a8c4d2fd2",
+    "layers/__init__.py": "3441c451fa8f37a289417a36b6aec72df3f2e581",
+    "layers/npu/normalization.py": "37028c7b7268e6ea517c68edb68157c0c7b7bbf0",
+    "layers/npu/norm_rope.py": "1bc98dc1c7bf896e07ac7051e0b1f5887c7060ee",
+    "layers/npu/attention_ops.py": "73851047eafb9f157565d3b12aa493dbb23ca1fb"
+  },
+  "driver_sha256": "753ac9b002144673a2819576ab1dcef38c53347575d22de108d4989656820c4e",
+  "planned": [
+    "edge1",
+    "chain1",
+    "chain3"
+  ],
+  "per_case_pairs": 12,
+  "python": "3.11.4 (main, Sep  9 2026, 06:56:34) [GCC 9.4.0]",
+  "byteorder": "little",
+  "weights": "seeded random; untrained",
+  "full_model": false,
+  "notes": [
+    "one local rank",
+    "no vLLM service or model checkpoint",
+    "Attention wrapper forwards to the original kernel",
+    "Triton disabled; MAGI2_MHC_FUSION=0",
+    "synthetic tensor inputs",
+    "same inputs and weights per A/B",
+    "ABBA warmup after unmeasured AB trace plus independent A/A and B/B",
+    "first arm's result retained in second arm's live bytes",
+    "peak delta includes returned tensors",
+    "same-device repeated samples; no general inference",
+    "status=complete means the audit ran; check point_check and order-specific timings separately",
+    "fullref changes both attention arms explicitly; no implicit fallback on native"
+  ],
+  "rows": [
+    {
+      "case": "edge1",
+      "phase": "complete",
+      "kind": "chain",
+      "t": 8191,
+      "modalities": 1,
+      "width": 6144,
+      "intermediate_size": 256,
+      "sinkhorn_iterations": 20,
+      "four_streams": true,
+      "parameter_count": 5314584,
+      "parameters": {
+        "hc.bias": {
+          "shape": [
+            24
+          ],
+          "dtype": "torch.float32"
+        },
+        "hc.proj.weight": {
+          "shape": [
+            24,
+            24576
+          ],
+          "dtype": "torch.float32"
+        },
+        "mlp.pre_norm.weight": {
+          "shape": [
+            6144
+          ],
+          "dtype": "torch.float32"
+        },
+        "mlp.gate_up_proj.weight": {
+          "shape": [
+            512,
+            6144
+          ],
+          "dtype": "torch.bfloat16"
+        },
+        "mlp.down_proj.weight": {
+          "shape": [
+            6144,
+            256
+          ],
+          "dtype": "torch.bfloat16"
+        }
+      },
+      "weight_seed": 298110,
+      "weight_bytes": 11821152,
+      "attention": "none",
+      "sizes": [
+        8126,
+        32,
+        33
+      ],
+      "observed_calls": {
+        "A": {
+          "pre": 1,
+          "sinkhorn": 1,
+          "mlp": 1,
+          "score_v2": 0,
+          "upstream_torch": 0
+        },
+        "B": {
+          "pre": 1,
+          "sinkhorn": 1,
+          "mlp": 1,
+          "score_v2": 0,
+          "upstream_torch": 0
+        }
+      },
+      "trace": {
+        "seed": 298140,
+        "A": [
+          {
+            "shapes": [
+              [
+                8191,
+                4,
+                6144
+              ],
+              [
+                8191,
+                6144
+              ],
+              [
+                8191,
+                4
+              ],
+              [
+                8191,
+                4,
+                4
+              ]
+            ],
+            "strides": [
+              [
+                24576,
+                6144,
+                1
+              ],
+              [
+                6144,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                16,
+                4,
+                1
+              ]
+            ],
+            "chunks": [
+              8191
+            ],
+            "write_gates_sha256": "e653aa9a7617e789e22871d402b3cfe4e93885da3a0f7029fc077e527678943d",
+            "mixer_sha256": "a3c3904d487638cd3ceb99c99c603d12aeb26724804542f59287e99c7914fa3c",
+            "residual_sha256": "b70bf3c49b0dd12c9437fc038d14e3434c5269b95670d546dd340f8a77d7b04e",
+            "branch_sha256": "81cddafcbeaaea8536690c9c70d636789d908bae9c28d28d21975b57e8230f1f"
+          }
+        ],
+        "B": [
+          {
+            "shapes": [
+              [
+                8191,
+                4,
+                6144
+              ],
+              [
+                8191,
+                6144
+              ],
+              [
+                8191,
+                4
+              ],
+              [
+                8191,
+                4,
+                4
+              ]
+            ],
+            "strides": [
+              [
+                24576,
+                6144,
+                1
+              ],
+              [
+                6144,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                16,
+                4,
+                1
+              ]
+            ],
+            "chunks": [
+              8191
+            ],
+            "write_gates_sha256": "e653aa9a7617e789e22871d402b3cfe4e93885da3a0f7029fc077e527678943d",
+            "mixer_sha256": "a3c3904d487638cd3ceb99c99c603d12aeb26724804542f59287e99c7914fa3c",
+            "residual_sha256": "b70bf3c49b0dd12c9437fc038d14e3434c5269b95670d546dd340f8a77d7b04e",
+            "branch_sha256": "81cddafcbeaaea8536690c9c70d636789d908bae9c28d28d21975b57e8230f1f"
+          }
+        ],
+        "outputs": [
+          {
+            "output": "hidden",
+            "shape": [
+              8191,
+              4,
+              6144
+            ],
+            "dtype": "torch.bfloat16",
+            "elements": 201302016,
+            "bytes": 402604032,
+            "torch_equal": true,
+            "bit_mismatches": 0,
+            "finite": true,
+            "first_hash": "b70bf3c49b0dd12c9437fc038d14e3434c5269b95670d546dd340f8a77d7b04e",
+            "second_hash": "b70bf3c49b0dd12c9437fc038d14e3434c5269b95670d546dd340f8a77d7b04e",
+            "first_md5": "5fc8c669f7759cf32f5c40bfb00bee24",
+            "second_md5": "5fc8c669f7759cf32f5c40bfb00bee24"
+          }
+        ],
+        "same_intermediates": true,
+        "matches_repeat_A": true,
+        "matches_repeat_B": true
+      },
+      "repeat_A": [
+        {
+          "output": "hidden",
+          "shape": [
+            8191,
+            4,
+            6144
+          ],
+          "dtype": "torch.bfloat16",
+          "elements": 201302016,
+          "bytes": 402604032,
+          "torch_equal": true,
+          "bit_mismatches": 0,
+          "finite": true,
+          "first_hash": "b70bf3c49b0dd12c9437fc038d14e3434c5269b95670d546dd340f8a77d7b04e",
+          "second_hash": "b70bf3c49b0dd12c9437fc038d14e3434c5269b95670d546dd340f8a77d7b04e",
+          "first_md5": "5fc8c669f7759cf32f5c40bfb00bee24",
+          "second_md5": "5fc8c669f7759cf32f5c40bfb00bee24"
+        }
+      ],
+      "repeat_B": [
+        {
+          "output": "hidden",
+          "shape": [
+            8191,
+            4,
+            6144
+          ],
+          "dtype": "torch.bfloat16",
+          "elements": 201302016,
+          "bytes": 402604032,
+          "torch_equal": true,
+          "bit_mismatches": 0,
+          "finite": true,
+          "first_hash": "b70bf3c49b0dd12c9437fc038d14e3434c5269b95670d546dd340f8a77d7b04e",
+          "second_hash": "b70bf3c49b0dd12c9437fc038d14e3434c5269b95670d546dd340f8a77d7b04e",
+          "first_md5": "5fc8c669f7759cf32f5c40bfb00bee24",
+          "second_md5": "5fc8c669f7759cf32f5c40bfb00bee24"
+        }
+      ],
+      "controls": {
+        "AA": true,
+        "BB": true,
+        "AB": true,
+        "intermediates": true,
+        "direct_matches_trace": true
+      },
+      "exercised_chunking": false,
+      "expected_chunking": false,
+      "pairs": [
+        {
+          "seed": 298200,
+          "order": "AB",
+          "A": {
+            "live_bytes": 414708736,
+            "wall_ms": 30.453314073383808,
+            "ms": 26.283979415893555,
+            "max_allocated_bytes": 2932131840,
+            "peak": 2517423104
+          },
+          "B": {
+            "live_bytes": 817313280,
+            "wall_ms": 29.54192878678441,
+            "ms": 26.336240768432617,
+            "max_allocated_bytes": 3334736384,
+            "peak": 2517423104
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8191,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201302016,
+              "bytes": 402604032,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true,
+              "first_hash": "fa7869c2230045a760763c38a65ed29ab4096e11b8423ce3a08e98f6124d4e53",
+              "second_hash": "fa7869c2230045a760763c38a65ed29ab4096e11b8423ce3a08e98f6124d4e53",
+              "first_md5": "50a0c48523b43fa670ffc0e466b179e4",
+              "second_md5": "50a0c48523b43fa670ffc0e466b179e4"
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298201,
+          "order": "BA",
+          "B": {
+            "live_bytes": 414708736,
+            "wall_ms": 26.682937052100897,
+            "ms": 26.30929946899414,
+            "max_allocated_bytes": 2932131840,
+            "peak": 2517423104
+          },
+          "A": {
+            "live_bytes": 817313280,
+            "wall_ms": 27.42696600034833,
+            "ms": 26.31805992126465,
+            "max_allocated_bytes": 3334736384,
+            "peak": 2517423104
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8191,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201302016,
+              "bytes": 402604032,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298202,
+          "order": "AB",
+          "A": {
+            "live_bytes": 414708736,
+            "wall_ms": 26.68363694101572,
+            "ms": 26.281160354614258,
+            "max_allocated_bytes": 2932131840,
+            "peak": 2517423104
+          },
+          "B": {
+            "live_bytes": 817313280,
+            "wall_ms": 27.428616769611835,
+            "ms": 26.3316593170166,
+            "max_allocated_bytes": 3334736384,
+            "peak": 2517423104
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8191,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201302016,
+              "bytes": 402604032,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298203,
+          "order": "BA",
+          "B": {
+            "live_bytes": 414708736,
+            "wall_ms": 26.6914670355618,
+            "ms": 26.295799255371094,
+            "max_allocated_bytes": 2932131840,
+            "peak": 2517423104
+          },
+          "A": {
+            "live_bytes": 817313280,
+            "wall_ms": 27.464418206363916,
+            "ms": 26.33989906311035,
+            "max_allocated_bytes": 3334736384,
+            "peak": 2517423104
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8191,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201302016,
+              "bytes": 402604032,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298204,
+          "order": "AB",
+          "A": {
+            "live_bytes": 414708736,
+            "wall_ms": 26.71467885375023,
+            "ms": 26.313020706176758,
+            "max_allocated_bytes": 2932131840,
+            "peak": 2517423104
+          },
+          "B": {
+            "live_bytes": 817313280,
+            "wall_ms": 27.395735029131174,
+            "ms": 26.334199905395508,
+            "max_allocated_bytes": 3334736384,
+            "peak": 2517423104
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8191,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201302016,
+              "bytes": 402604032,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298205,
+          "order": "BA",
+          "B": {
+            "live_bytes": 414708736,
+            "wall_ms": 26.68832801282406,
+            "ms": 26.293840408325195,
+            "max_allocated_bytes": 2932131840,
+            "peak": 2517423104
+          },
+          "A": {
+            "live_bytes": 817313280,
+            "wall_ms": 27.43546711280942,
+            "ms": 26.31678009033203,
+            "max_allocated_bytes": 3334736384,
+            "peak": 2517423104
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8191,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201302016,
+              "bytes": 402604032,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298206,
+          "order": "AB",
+          "A": {
+            "live_bytes": 414708736,
+            "wall_ms": 26.683876756578684,
+            "ms": 26.279460906982422,
+            "max_allocated_bytes": 2932131840,
+            "peak": 2517423104
+          },
+          "B": {
+            "live_bytes": 817313280,
+            "wall_ms": 27.397945057600737,
+            "ms": 26.305240631103516,
+            "max_allocated_bytes": 3334736384,
+            "peak": 2517423104
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8191,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201302016,
+              "bytes": 402604032,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298207,
+          "order": "BA",
+          "B": {
+            "live_bytes": 414708736,
+            "wall_ms": 26.70198818668723,
+            "ms": 26.291439056396484,
+            "max_allocated_bytes": 2932131840,
+            "peak": 2517423104
+          },
+          "A": {
+            "live_bytes": 817313280,
+            "wall_ms": 27.458897791802883,
+            "ms": 26.36870002746582,
+            "max_allocated_bytes": 3334736384,
+            "peak": 2517423104
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8191,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201302016,
+              "bytes": 402604032,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298208,
+          "order": "AB",
+          "A": {
+            "live_bytes": 414708736,
+            "wall_ms": 26.688058394938707,
+            "ms": 26.285280227661133,
+            "max_allocated_bytes": 2932131840,
+            "peak": 2517423104
+          },
+          "B": {
+            "live_bytes": 817313280,
+            "wall_ms": 27.3876148276031,
+            "ms": 26.3372802734375,
+            "max_allocated_bytes": 3334736384,
+            "peak": 2517423104
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8191,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201302016,
+              "bytes": 402604032,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298209,
+          "order": "BA",
+          "B": {
+            "live_bytes": 414708736,
+            "wall_ms": 26.673066895455122,
+            "ms": 26.29283905029297,
+            "max_allocated_bytes": 2932131840,
+            "peak": 2517423104
+          },
+          "A": {
+            "live_bytes": 817313280,
+            "wall_ms": 27.40194508805871,
+            "ms": 26.327939987182617,
+            "max_allocated_bytes": 3334736384,
+            "peak": 2517423104
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8191,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201302016,
+              "bytes": 402604032,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298210,
+          "order": "AB",
+          "A": {
+            "live_bytes": 414708736,
+            "wall_ms": 26.657165959477425,
+            "ms": 26.28619956970215,
+            "max_allocated_bytes": 2932131840,
+            "peak": 2517423104
+          },
+          "B": {
+            "live_bytes": 817313280,
+            "wall_ms": 27.385074645280838,
+            "ms": 26.306299209594727,
+            "max_allocated_bytes": 3334736384,
+            "peak": 2517423104
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8191,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201302016,
+              "bytes": 402604032,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298211,
+          "order": "BA",
+          "B": {
+            "live_bytes": 414708736,
+            "wall_ms": 26.67777705937624,
+            "ms": 26.277820587158203,
+            "max_allocated_bytes": 2932131840,
+            "peak": 2517423104
+          },
+          "A": {
+            "live_bytes": 817313280,
+            "wall_ms": 27.112993877381086,
+            "ms": 26.333879470825195,
+            "max_allocated_bytes": 3334736384,
+            "peak": 2517423104
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8191,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201302016,
+              "bytes": 402604032,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        }
+      ],
+      "first_pair_fingerprints": {
+        "A": {
+          "hidden": {
+            "bytes": 402604032,
+            "md5": "50a0c48523b43fa670ffc0e466b179e4",
+            "sha256": "fa7869c2230045a760763c38a65ed29ab4096e11b8423ce3a08e98f6124d4e53"
+          }
+        },
+        "B": {
+          "hidden": {
+            "bytes": 402604032,
+            "md5": "50a0c48523b43fa670ffc0e466b179e4",
+            "sha256": "fa7869c2230045a760763c38a65ed29ab4096e11b8423ce3a08e98f6124d4e53"
+          }
+        }
+      },
+      "summary": {
+        "ms": {
+          "A": 26.314900398254395,
+          "B": 26.30576992034912,
+          "delta": -0.009130477905273438,
+          "B_lower": 6,
+          "B_median_not_higher": true,
+          "paired_ratio": 0.9997844587230608,
+          "orders": {
+            "AB": {
+              "A": 26.284629821777344,
+              "B": 26.332929611206055
+            },
+            "BA": {
+              "A": 26.330909729003906,
+              "B": 26.293339729309082
+            }
+          }
+        },
+        "wall_ms": {
+          "A": 27.2574694827199,
+          "B": 27.043531415984035,
+          "delta": -0.21393806673586369,
+          "B_lower": 7,
+          "B_median_not_higher": true,
+          "paired_ratio": 1.0218201036712418,
+          "orders": {
+            "AB": {
+              "A": 26.685967575758696,
+              "B": 27.396840043365955
+            },
+            "BA": {
+              "A": 27.431216556578875,
+              "B": 26.685632532462478
+            }
+          }
+        },
+        "peak": {
+          "A": 2517423104.0,
+          "B": 2517423104.0,
+          "delta": 0.0,
+          "B_lower": 0,
+          "B_median_not_higher": true,
+          "paired_ratio": 1.0,
+          "orders": {
+            "AB": {
+              "A": 2517423104.0,
+              "B": 2517423104.0
+            },
+            "BA": {
+              "A": 2517423104.0,
+              "B": 2517423104.0
+            }
+          }
+        }
+      },
+      "point_check": {
+        "both_time_medians_not_higher": true,
+        "peak_median_lower": false
+      }
+    },
+    {
+      "case": "chain1",
+      "phase": "complete",
+      "kind": "chain",
+      "t": 8192,
+      "modalities": 1,
+      "width": 6144,
+      "intermediate_size": 256,
+      "sinkhorn_iterations": 20,
+      "four_streams": true,
+      "parameter_count": 5314584,
+      "parameters": {
+        "hc.bias": {
+          "shape": [
+            24
+          ],
+          "dtype": "torch.float32"
+        },
+        "hc.proj.weight": {
+          "shape": [
+            24,
+            24576
+          ],
+          "dtype": "torch.float32"
+        },
+        "mlp.pre_norm.weight": {
+          "shape": [
+            6144
+          ],
+          "dtype": "torch.float32"
+        },
+        "mlp.gate_up_proj.weight": {
+          "shape": [
+            512,
+            6144
+          ],
+          "dtype": "torch.bfloat16"
+        },
+        "mlp.down_proj.weight": {
+          "shape": [
+            6144,
+            256
+          ],
+          "dtype": "torch.bfloat16"
+        }
+      },
+      "weight_seed": 298110,
+      "weight_bytes": 11821152,
+      "attention": "none",
+      "sizes": [
+        8127,
+        32,
+        33
+      ],
+      "observed_calls": {
+        "A": {
+          "pre": 1,
+          "sinkhorn": 1,
+          "mlp": 1,
+          "score_v2": 0,
+          "upstream_torch": 0
+        },
+        "B": {
+          "pre": 1,
+          "sinkhorn": 1,
+          "mlp": 1,
+          "score_v2": 0,
+          "upstream_torch": 0
+        }
+      },
+      "trace": {
+        "seed": 298140,
+        "A": [
+          {
+            "shapes": [
+              [
+                8192,
+                4,
+                6144
+              ],
+              [
+                8192,
+                6144
+              ],
+              [
+                8192,
+                4
+              ],
+              [
+                8192,
+                4,
+                4
+              ]
+            ],
+            "strides": [
+              [
+                24576,
+                6144,
+                1
+              ],
+              [
+                6144,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                16,
+                4,
+                1
+              ]
+            ],
+            "chunks": [
+              8192
+            ],
+            "write_gates_sha256": "d1289e751003fbde74bedc92d3cd0aea11bf68fe75dd0243774650988fe0c419",
+            "mixer_sha256": "3fa853c5292e03e6cbcda3ca3bf585c48776a6de37c6f748263f500d64c16e3d",
+            "residual_sha256": "e69aa72bb1ceca5c659f4211f88760c74f603edb5ff4bc765829dff7b92fa6fb",
+            "branch_sha256": "dae529a6bafd383a61328f914b616662ceae0e31bc34055879a0895b1edb6421"
+          }
+        ],
+        "B": [
+          {
+            "shapes": [
+              [
+                8192,
+                4,
+                6144
+              ],
+              [
+                8192,
+                6144
+              ],
+              [
+                8192,
+                4
+              ],
+              [
+                8192,
+                4,
+                4
+              ]
+            ],
+            "strides": [
+              [
+                24576,
+                6144,
+                1
+              ],
+              [
+                6144,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                16,
+                4,
+                1
+              ]
+            ],
+            "chunks": [
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256
+            ],
+            "write_gates_sha256": "d1289e751003fbde74bedc92d3cd0aea11bf68fe75dd0243774650988fe0c419",
+            "mixer_sha256": "3fa853c5292e03e6cbcda3ca3bf585c48776a6de37c6f748263f500d64c16e3d",
+            "residual_sha256": "e69aa72bb1ceca5c659f4211f88760c74f603edb5ff4bc765829dff7b92fa6fb",
+            "branch_sha256": "dae529a6bafd383a61328f914b616662ceae0e31bc34055879a0895b1edb6421"
+          }
+        ],
+        "outputs": [
+          {
+            "output": "hidden",
+            "shape": [
+              8192,
+              4,
+              6144
+            ],
+            "dtype": "torch.bfloat16",
+            "elements": 201326592,
+            "bytes": 402653184,
+            "torch_equal": true,
+            "bit_mismatches": 0,
+            "finite": true,
+            "first_hash": "e69aa72bb1ceca5c659f4211f88760c74f603edb5ff4bc765829dff7b92fa6fb",
+            "second_hash": "e69aa72bb1ceca5c659f4211f88760c74f603edb5ff4bc765829dff7b92fa6fb",
+            "first_md5": "c48306978523a1b7ec3c1df17dc37470",
+            "second_md5": "c48306978523a1b7ec3c1df17dc37470"
+          }
+        ],
+        "same_intermediates": true,
+        "matches_repeat_A": true,
+        "matches_repeat_B": true
+      },
+      "repeat_A": [
+        {
+          "output": "hidden",
+          "shape": [
+            8192,
+            4,
+            6144
+          ],
+          "dtype": "torch.bfloat16",
+          "elements": 201326592,
+          "bytes": 402653184,
+          "torch_equal": true,
+          "bit_mismatches": 0,
+          "finite": true,
+          "first_hash": "e69aa72bb1ceca5c659f4211f88760c74f603edb5ff4bc765829dff7b92fa6fb",
+          "second_hash": "e69aa72bb1ceca5c659f4211f88760c74f603edb5ff4bc765829dff7b92fa6fb",
+          "first_md5": "c48306978523a1b7ec3c1df17dc37470",
+          "second_md5": "c48306978523a1b7ec3c1df17dc37470"
+        }
+      ],
+      "repeat_B": [
+        {
+          "output": "hidden",
+          "shape": [
+            8192,
+            4,
+            6144
+          ],
+          "dtype": "torch.bfloat16",
+          "elements": 201326592,
+          "bytes": 402653184,
+          "torch_equal": true,
+          "bit_mismatches": 0,
+          "finite": true,
+          "first_hash": "e69aa72bb1ceca5c659f4211f88760c74f603edb5ff4bc765829dff7b92fa6fb",
+          "second_hash": "e69aa72bb1ceca5c659f4211f88760c74f603edb5ff4bc765829dff7b92fa6fb",
+          "first_md5": "c48306978523a1b7ec3c1df17dc37470",
+          "second_md5": "c48306978523a1b7ec3c1df17dc37470"
+        }
+      ],
+      "controls": {
+        "AA": true,
+        "BB": true,
+        "AB": true,
+        "intermediates": true,
+        "direct_matches_trace": true
+      },
+      "exercised_chunking": true,
+      "expected_chunking": true,
+      "pairs": [
+        {
+          "seed": 298200,
+          "order": "AB",
+          "A": {
+            "live_bytes": 414709248,
+            "wall_ms": 26.643026154488325,
+            "ms": 26.23072052001953,
+            "max_allocated_bytes": 2932147200,
+            "peak": 2517437952
+          },
+          "B": {
+            "live_bytes": 817362944,
+            "wall_ms": 25.130287278443575,
+            "ms": 23.995479583740234,
+            "max_allocated_bytes": 2428011520,
+            "peak": 1610648576
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8192,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201326592,
+              "bytes": 402653184,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true,
+              "first_hash": "db87063047e6f42103d2c2da2fcdf6eba0e1e8c2eb9a1cf31bb099912dcfded8",
+              "second_hash": "db87063047e6f42103d2c2da2fcdf6eba0e1e8c2eb9a1cf31bb099912dcfded8",
+              "first_md5": "374d12e7a16edc3819f049ebf3dcb52b",
+              "second_md5": "374d12e7a16edc3819f049ebf3dcb52b"
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298201,
+          "order": "BA",
+          "B": {
+            "live_bytes": 414709248,
+            "wall_ms": 24.289623834192753,
+            "ms": 23.919679641723633,
+            "max_allocated_bytes": 2025357824,
+            "peak": 1610648576
+          },
+          "A": {
+            "live_bytes": 817362944,
+            "wall_ms": 26.615814305841923,
+            "ms": 26.329259872436523,
+            "max_allocated_bytes": 3334800896,
+            "peak": 2517437952
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8192,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201326592,
+              "bytes": 402653184,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298202,
+          "order": "AB",
+          "A": {
+            "live_bytes": 414709248,
+            "wall_ms": 26.612934190779924,
+            "ms": 26.22443962097168,
+            "max_allocated_bytes": 2932147200,
+            "peak": 2517437952
+          },
+          "B": {
+            "live_bytes": 817362944,
+            "wall_ms": 25.129377376288176,
+            "ms": 24.014020919799805,
+            "max_allocated_bytes": 2428011520,
+            "peak": 1610648576
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8192,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201326592,
+              "bytes": 402653184,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298203,
+          "order": "BA",
+          "B": {
+            "live_bytes": 414709248,
+            "wall_ms": 24.31276487186551,
+            "ms": 23.93596076965332,
+            "max_allocated_bytes": 2025357824,
+            "peak": 1610648576
+          },
+          "A": {
+            "live_bytes": 817362944,
+            "wall_ms": 26.646875776350498,
+            "ms": 26.3518009185791,
+            "max_allocated_bytes": 3334800896,
+            "peak": 2517437952
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8192,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201326592,
+              "bytes": 402653184,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298204,
+          "order": "AB",
+          "A": {
+            "live_bytes": 414709248,
+            "wall_ms": 26.62410493940115,
+            "ms": 26.241899490356445,
+            "max_allocated_bytes": 2932147200,
+            "peak": 2517437952
+          },
+          "B": {
+            "live_bytes": 817362944,
+            "wall_ms": 25.091145653277636,
+            "ms": 23.980600357055664,
+            "max_allocated_bytes": 2428011520,
+            "peak": 1610648576
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8192,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201326592,
+              "bytes": 402653184,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298205,
+          "order": "BA",
+          "B": {
+            "live_bytes": 414709248,
+            "wall_ms": 24.266334250569344,
+            "ms": 23.888120651245117,
+            "max_allocated_bytes": 2025357824,
+            "peak": 1610648576
+          },
+          "A": {
+            "live_bytes": 817362944,
+            "wall_ms": 26.60063374787569,
+            "ms": 26.32077980041504,
+            "max_allocated_bytes": 3334800896,
+            "peak": 2517437952
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8192,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201326592,
+              "bytes": 402653184,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298206,
+          "order": "AB",
+          "A": {
+            "live_bytes": 414709248,
+            "wall_ms": 26.593054179102182,
+            "ms": 26.225919723510742,
+            "max_allocated_bytes": 2932147200,
+            "peak": 2517437952
+          },
+          "B": {
+            "live_bytes": 817362944,
+            "wall_ms": 25.143558159470558,
+            "ms": 23.993860244750977,
+            "max_allocated_bytes": 2428011520,
+            "peak": 1610648576
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8192,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201326592,
+              "bytes": 402653184,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298207,
+          "order": "BA",
+          "B": {
+            "live_bytes": 414709248,
+            "wall_ms": 24.30234383791685,
+            "ms": 23.936859130859375,
+            "max_allocated_bytes": 2025357824,
+            "peak": 1610648576
+          },
+          "A": {
+            "live_bytes": 817362944,
+            "wall_ms": 26.61030413582921,
+            "ms": 26.34193992614746,
+            "max_allocated_bytes": 3334800896,
+            "peak": 2517437952
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8192,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201326592,
+              "bytes": 402653184,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298208,
+          "order": "AB",
+          "A": {
+            "live_bytes": 414709248,
+            "wall_ms": 26.650866027921438,
+            "ms": 26.26028060913086,
+            "max_allocated_bytes": 2932147200,
+            "peak": 2517437952
+          },
+          "B": {
+            "live_bytes": 817362944,
+            "wall_ms": 25.107446126639843,
+            "ms": 23.979360580444336,
+            "max_allocated_bytes": 2428011520,
+            "peak": 1610648576
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8192,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201326592,
+              "bytes": 402653184,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298209,
+          "order": "BA",
+          "B": {
+            "live_bytes": 414709248,
+            "wall_ms": 24.333056062459946,
+            "ms": 23.941219329833984,
+            "max_allocated_bytes": 2025357824,
+            "peak": 1610648576
+          },
+          "A": {
+            "live_bytes": 817362944,
+            "wall_ms": 26.476058643311262,
+            "ms": 26.323259353637695,
+            "max_allocated_bytes": 3334800896,
+            "peak": 2517437952
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8192,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201326592,
+              "bytes": 402653184,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298210,
+          "order": "AB",
+          "A": {
+            "live_bytes": 414709248,
+            "wall_ms": 26.582983788102865,
+            "ms": 26.21225929260254,
+            "max_allocated_bytes": 2932147200,
+            "peak": 2517437952
+          },
+          "B": {
+            "live_bytes": 817362944,
+            "wall_ms": 25.12404602020979,
+            "ms": 23.987539291381836,
+            "max_allocated_bytes": 2428011520,
+            "peak": 1610648576
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8192,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201326592,
+              "bytes": 402653184,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298211,
+          "order": "BA",
+          "B": {
+            "live_bytes": 414709248,
+            "wall_ms": 24.27135407924652,
+            "ms": 23.926740646362305,
+            "max_allocated_bytes": 2025357824,
+            "peak": 1610648576
+          },
+          "A": {
+            "live_bytes": 817362944,
+            "wall_ms": 26.5914942137897,
+            "ms": 26.34741973876953,
+            "max_allocated_bytes": 3334800896,
+            "peak": 2517437952
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8192,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201326592,
+              "bytes": 402653184,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        }
+      ],
+      "first_pair_fingerprints": {
+        "A": {
+          "hidden": {
+            "bytes": 402653184,
+            "md5": "374d12e7a16edc3819f049ebf3dcb52b",
+            "sha256": "db87063047e6f42103d2c2da2fcdf6eba0e1e8c2eb9a1cf31bb099912dcfded8"
+          }
+        },
+        "B": {
+          "hidden": {
+            "bytes": 402653184,
+            "md5": "374d12e7a16edc3819f049ebf3dcb52b",
+            "sha256": "db87063047e6f42103d2c2da2fcdf6eba0e1e8c2eb9a1cf31bb099912dcfded8"
+          }
+        }
+      },
+      "summary": {
+        "ms": {
+          "A": 26.29053020477295,
+          "B": 23.96028995513916,
+          "delta": -2.330240249633789,
+          "B_lower": 12,
+          "B_median_not_higher": true,
+          "paired_ratio": 1.0973077433394585,
+          "orders": {
+            "AB": {
+              "A": 26.228320121765137,
+              "B": 23.990699768066406
+            },
+            "BA": {
+              "A": 26.335599899291992,
+              "B": 23.931350708007812
+            }
+          }
+        },
+        "wall_ms": {
+          "A": 26.611619163304567,
+          "B": 24.71210085786879,
+          "delta": -1.8995183054357767,
+          "B_lower": 12,
+          "B_median_not_higher": true,
+          "paired_ratio": 1.074771099547768,
+          "orders": {
+            "AB": {
+              "A": 26.618519565090537,
+              "B": 25.126711698248982
+            },
+            "BA": {
+              "A": 26.60546894185245,
+              "B": 24.295983836054802
+            }
+          }
+        },
+        "peak": {
+          "A": 2517437952.0,
+          "B": 1610648576.0,
+          "delta": -906789376.0,
+          "B_lower": 12,
+          "B_median_not_higher": true,
+          "paired_ratio": 1.5629964161716676,
+          "orders": {
+            "AB": {
+              "A": 2517437952.0,
+              "B": 1610648576.0
+            },
+            "BA": {
+              "A": 2517437952.0,
+              "B": 1610648576.0
+            }
+          }
+        }
+      },
+      "point_check": {
+        "both_time_medians_not_higher": true,
+        "peak_median_lower": true
+      }
+    },
+    {
+      "case": "chain3",
+      "phase": "complete",
+      "kind": "chain",
+      "t": 8193,
+      "modalities": 3,
+      "width": 6144,
+      "intermediate_size": 256,
+      "sinkhorn_iterations": 20,
+      "four_streams": true,
+      "parameter_count": 15943704,
+      "parameters": {
+        "hc.bias": {
+          "shape": [
+            24
+          ],
+          "dtype": "torch.float32"
+        },
+        "hc.proj.weight": {
+          "shape": [
+            72,
+            24576
+          ],
+          "dtype": "torch.float32"
+        },
+        "mlp.pre_norm.weight": {
+          "shape": [
+            18432
+          ],
+          "dtype": "torch.float32"
+        },
+        "mlp.gate_up_proj.weight": {
+          "shape": [
+            1536,
+            6144
+          ],
+          "dtype": "torch.bfloat16"
+        },
+        "mlp.down_proj.weight": {
+          "shape": [
+            18432,
+            256
+          ],
+          "dtype": "torch.bfloat16"
+        }
+      },
+      "weight_seed": 298110,
+      "weight_bytes": 35463264,
+      "attention": "none",
+      "sizes": [
+        8128,
+        32,
+        33
+      ],
+      "observed_calls": {
+        "A": {
+          "pre": 1,
+          "sinkhorn": 1,
+          "mlp": 1,
+          "score_v2": 0,
+          "upstream_torch": 0
+        },
+        "B": {
+          "pre": 1,
+          "sinkhorn": 1,
+          "mlp": 1,
+          "score_v2": 0,
+          "upstream_torch": 0
+        }
+      },
+      "trace": {
+        "seed": 298140,
+        "A": [
+          {
+            "shapes": [
+              [
+                8193,
+                4,
+                6144
+              ],
+              [
+                8193,
+                6144
+              ],
+              [
+                8193,
+                4
+              ],
+              [
+                8193,
+                4,
+                4
+              ]
+            ],
+            "strides": [
+              [
+                24576,
+                6144,
+                1
+              ],
+              [
+                6144,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                16,
+                4,
+                1
+              ]
+            ],
+            "chunks": [
+              8193
+            ],
+            "write_gates_sha256": "96bb7f0182053ba0bc14aa687bbc55756b2aa5430602ebb755810c2859ae3b33",
+            "mixer_sha256": "accee9c26079ae0c5871a13e50919cf1f5ab830843f8b466d5b2b8a6ba62a021",
+            "residual_sha256": "39eadc67d540dfc1b3e9f8233d7fa7da98942d1477beee1373973d5fd431670a",
+            "branch_sha256": "3ef525f56d11e189168a302be2c0aa85292f036ec4f0ad959b0ef95fbe0fe24e"
+          }
+        ],
+        "B": [
+          {
+            "shapes": [
+              [
+                8193,
+                4,
+                6144
+              ],
+              [
+                8193,
+                6144
+              ],
+              [
+                8193,
+                4
+              ],
+              [
+                8193,
+                4,
+                4
+              ]
+            ],
+            "strides": [
+              [
+                24576,
+                6144,
+                1
+              ],
+              [
+                6144,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                16,
+                4,
+                1
+              ]
+            ],
+            "chunks": [
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              256,
+              1
+            ],
+            "write_gates_sha256": "96bb7f0182053ba0bc14aa687bbc55756b2aa5430602ebb755810c2859ae3b33",
+            "mixer_sha256": "accee9c26079ae0c5871a13e50919cf1f5ab830843f8b466d5b2b8a6ba62a021",
+            "residual_sha256": "39eadc67d540dfc1b3e9f8233d7fa7da98942d1477beee1373973d5fd431670a",
+            "branch_sha256": "3ef525f56d11e189168a302be2c0aa85292f036ec4f0ad959b0ef95fbe0fe24e"
+          }
+        ],
+        "outputs": [
+          {
+            "output": "hidden",
+            "shape": [
+              8193,
+              4,
+              6144
+            ],
+            "dtype": "torch.bfloat16",
+            "elements": 201351168,
+            "bytes": 402702336,
+            "torch_equal": true,
+            "bit_mismatches": 0,
+            "finite": true,
+            "first_hash": "39eadc67d540dfc1b3e9f8233d7fa7da98942d1477beee1373973d5fd431670a",
+            "second_hash": "39eadc67d540dfc1b3e9f8233d7fa7da98942d1477beee1373973d5fd431670a",
+            "first_md5": "e5e71d54b07414b1896debff6f6dae27",
+            "second_md5": "e5e71d54b07414b1896debff6f6dae27"
+          }
+        ],
+        "same_intermediates": true,
+        "matches_repeat_A": true,
+        "matches_repeat_B": true
+      },
+      "repeat_A": [
+        {
+          "output": "hidden",
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "dtype": "torch.bfloat16",
+          "elements": 201351168,
+          "bytes": 402702336,
+          "torch_equal": true,
+          "bit_mismatches": 0,
+          "finite": true,
+          "first_hash": "39eadc67d540dfc1b3e9f8233d7fa7da98942d1477beee1373973d5fd431670a",
+          "second_hash": "39eadc67d540dfc1b3e9f8233d7fa7da98942d1477beee1373973d5fd431670a",
+          "first_md5": "e5e71d54b07414b1896debff6f6dae27",
+          "second_md5": "e5e71d54b07414b1896debff6f6dae27"
+        }
+      ],
+      "repeat_B": [
+        {
+          "output": "hidden",
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "dtype": "torch.bfloat16",
+          "elements": 201351168,
+          "bytes": 402702336,
+          "torch_equal": true,
+          "bit_mismatches": 0,
+          "finite": true,
+          "first_hash": "39eadc67d540dfc1b3e9f8233d7fa7da98942d1477beee1373973d5fd431670a",
+          "second_hash": "39eadc67d540dfc1b3e9f8233d7fa7da98942d1477beee1373973d5fd431670a",
+          "first_md5": "e5e71d54b07414b1896debff6f6dae27",
+          "second_md5": "e5e71d54b07414b1896debff6f6dae27"
+        }
+      ],
+      "controls": {
+        "AA": true,
+        "BB": true,
+        "AB": true,
+        "intermediates": true,
+        "direct_matches_trace": true
+      },
+      "exercised_chunking": true,
+      "expected_chunking": true,
+      "pairs": [
+        {
+          "seed": 298200,
+          "order": "AB",
+          "A": {
+            "live_bytes": 438400512,
+            "wall_ms": 26.777951046824455,
+            "ms": 26.36370086669922,
+            "max_allocated_bytes": 2956145664,
+            "peak": 2517745152
+          },
+          "B": {
+            "live_bytes": 841103360,
+            "wall_ms": 25.23626107722521,
+            "ms": 24.147159576416016,
+            "max_allocated_bytes": 2451948544,
+            "peak": 1610845184
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8193,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201351168,
+              "bytes": 402702336,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true,
+              "first_hash": "3d973bb9cb80dc652f88be980b2caa12d82f458cab4b94e20a0011c90a556847",
+              "second_hash": "3d973bb9cb80dc652f88be980b2caa12d82f458cab4b94e20a0011c90a556847",
+              "first_md5": "91d1aa256258a5f58647fcac911e3db9",
+              "second_md5": "91d1aa256258a5f58647fcac911e3db9"
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298201,
+          "order": "BA",
+          "B": {
+            "live_bytes": 438400512,
+            "wall_ms": 24.481482338160276,
+            "ms": 24.10371971130371,
+            "max_allocated_bytes": 2049245696,
+            "peak": 1610845184
+          },
+          "A": {
+            "live_bytes": 841103360,
+            "wall_ms": 28.260028921067715,
+            "ms": 26.458879470825195,
+            "max_allocated_bytes": 3358848512,
+            "peak": 2517745152
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8193,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201351168,
+              "bytes": 402702336,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298202,
+          "order": "AB",
+          "A": {
+            "live_bytes": 438400512,
+            "wall_ms": 26.73867903649807,
+            "ms": 26.369779586791992,
+            "max_allocated_bytes": 2956145664,
+            "peak": 2517745152
+          },
+          "B": {
+            "live_bytes": 841103360,
+            "wall_ms": 25.46021994203329,
+            "ms": 24.1710205078125,
+            "max_allocated_bytes": 2451948544,
+            "peak": 1610845184
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8193,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201351168,
+              "bytes": 402702336,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298203,
+          "order": "BA",
+          "B": {
+            "live_bytes": 438400512,
+            "wall_ms": 24.583036080002785,
+            "ms": 24.13633918762207,
+            "max_allocated_bytes": 2049245696,
+            "peak": 1610845184
+          },
+          "A": {
+            "live_bytes": 841103360,
+            "wall_ms": 26.61317540332675,
+            "ms": 26.43585968017578,
+            "max_allocated_bytes": 3358848512,
+            "peak": 2517745152
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8193,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201351168,
+              "bytes": 402702336,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298204,
+          "order": "AB",
+          "A": {
+            "live_bytes": 438400512,
+            "wall_ms": 26.754479855298996,
+            "ms": 26.369739532470703,
+            "max_allocated_bytes": 2956145664,
+            "peak": 2517745152
+          },
+          "B": {
+            "live_bytes": 841103360,
+            "wall_ms": 25.321414228528738,
+            "ms": 24.174039840698242,
+            "max_allocated_bytes": 2451948544,
+            "peak": 1610845184
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8193,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201351168,
+              "bytes": 402702336,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298205,
+          "order": "BA",
+          "B": {
+            "live_bytes": 438400512,
+            "wall_ms": 24.53629393130541,
+            "ms": 24.112159729003906,
+            "max_allocated_bytes": 2049245696,
+            "peak": 1610845184
+          },
+          "A": {
+            "live_bytes": 841103360,
+            "wall_ms": 26.615304872393608,
+            "ms": 26.460460662841797,
+            "max_allocated_bytes": 3358848512,
+            "peak": 2517745152
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8193,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201351168,
+              "bytes": 402702336,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298206,
+          "order": "AB",
+          "A": {
+            "live_bytes": 438400512,
+            "wall_ms": 26.72342862933874,
+            "ms": 26.332979202270508,
+            "max_allocated_bytes": 2956145664,
+            "peak": 2517745152
+          },
+          "B": {
+            "live_bytes": 841103360,
+            "wall_ms": 25.068604853004217,
+            "ms": 24.211580276489258,
+            "max_allocated_bytes": 2451948544,
+            "peak": 1610845184
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8193,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201351168,
+              "bytes": 402702336,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298207,
+          "order": "BA",
+          "B": {
+            "live_bytes": 438400512,
+            "wall_ms": 24.536753073334694,
+            "ms": 24.119300842285156,
+            "max_allocated_bytes": 2049245696,
+            "peak": 1610845184
+          },
+          "A": {
+            "live_bytes": 841103360,
+            "wall_ms": 26.656075846403837,
+            "ms": 26.473939895629883,
+            "max_allocated_bytes": 3358848512,
+            "peak": 2517745152
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8193,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201351168,
+              "bytes": 402702336,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298208,
+          "order": "AB",
+          "A": {
+            "live_bytes": 438400512,
+            "wall_ms": 26.74175938591361,
+            "ms": 26.35733985900879,
+            "max_allocated_bytes": 2956145664,
+            "peak": 2517745152
+          },
+          "B": {
+            "live_bytes": 841103360,
+            "wall_ms": 25.251080747693777,
+            "ms": 24.159460067749023,
+            "max_allocated_bytes": 2451948544,
+            "peak": 1610845184
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8193,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201351168,
+              "bytes": 402702336,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298209,
+          "order": "BA",
+          "B": {
+            "live_bytes": 438400512,
+            "wall_ms": 24.52450431883335,
+            "ms": 24.135379791259766,
+            "max_allocated_bytes": 2049245696,
+            "peak": 1610845184
+          },
+          "A": {
+            "live_bytes": 841103360,
+            "wall_ms": 27.495839167386293,
+            "ms": 26.464380264282227,
+            "max_allocated_bytes": 3358848512,
+            "peak": 2517745152
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8193,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201351168,
+              "bytes": 402702336,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298210,
+          "order": "AB",
+          "A": {
+            "live_bytes": 438400512,
+            "wall_ms": 26.72796882688999,
+            "ms": 26.348499298095703,
+            "max_allocated_bytes": 2956145664,
+            "peak": 2517745152
+          },
+          "B": {
+            "live_bytes": 841103360,
+            "wall_ms": 25.377995800226927,
+            "ms": 24.186019897460938,
+            "max_allocated_bytes": 2451948544,
+            "peak": 1610845184
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8193,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201351168,
+              "bytes": 402702336,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        },
+        {
+          "seed": 298211,
+          "order": "BA",
+          "B": {
+            "live_bytes": 438400512,
+            "wall_ms": 24.59614584222436,
+            "ms": 24.142080307006836,
+            "max_allocated_bytes": 2049245696,
+            "peak": 1610845184
+          },
+          "A": {
+            "live_bytes": 841103360,
+            "wall_ms": 27.1683968603611,
+            "ms": 26.48539924621582,
+            "max_allocated_bytes": 3358848512,
+            "peak": 2517745152
+          },
+          "outputs": [
+            {
+              "output": "hidden",
+              "shape": [
+                8193,
+                4,
+                6144
+              ],
+              "dtype": "torch.bfloat16",
+              "elements": 201351168,
+              "bytes": 402702336,
+              "torch_equal": true,
+              "bit_mismatches": 0,
+              "finite": true
+            }
+          ],
+          "equal": true
+        }
+      ],
+      "first_pair_fingerprints": {
+        "A": {
+          "hidden": {
+            "bytes": 402702336,
+            "md5": "91d1aa256258a5f58647fcac911e3db9",
+            "sha256": "3d973bb9cb80dc652f88be980b2caa12d82f458cab4b94e20a0011c90a556847"
+          }
+        },
+        "B": {
+          "hidden": {
+            "bytes": 402702336,
+            "md5": "91d1aa256258a5f58647fcac911e3db9",
+            "sha256": "3d973bb9cb80dc652f88be980b2caa12d82f458cab4b94e20a0011c90a556847"
+          }
+        }
+      },
+      "summary": {
+        "ms": {
+          "A": 26.402819633483887,
+          "B": 24.144619941711426,
+          "delta": -2.258199691772461,
+          "B_lower": 12,
+          "B_median_not_higher": true,
+          "paired_ratio": 1.0935325881715274,
+          "orders": {
+            "AB": {
+              "A": 26.360520362854004,
+              "B": 24.17253017425537
+            },
+            "BA": {
+              "A": 26.46242046356201,
+              "B": 24.12734031677246
+            }
+          }
+        },
+        "wall_ms": {
+          "A": 26.74021921120584,
+          "B": 24.83237534761429,
+          "delta": -1.9078438635915518,
+          "B_lower": 12,
+          "B_median_not_higher": true,
+          "paired_ratio": 1.0742973694978157,
+          "orders": {
+            "AB": {
+              "A": 26.74021921120584,
+              "B": 25.286247488111258
+            },
+            "BA": {
+              "A": 26.912236353382468,
+              "B": 24.53652350232005
+            }
+          }
+        },
+        "peak": {
+          "A": 2517745152.0,
+          "B": 1610845184.0,
+          "delta": -906899968.0,
+          "B_lower": 12,
+          "B_median_not_higher": true,
+          "paired_ratio": 1.5629963555827349,
+          "orders": {
+            "AB": {
+              "A": 2517745152.0,
+              "B": 1610845184.0
+            },
+            "BA": {
+              "A": 2517745152.0,
+              "B": 1610845184.0
+            }
+          }
+        }
+      },
+      "point_check": {
+        "both_time_medians_not_higher": true,
+        "peak_median_lower": true
+      }
+    }
+  ],
+  "seconds": 39.989,
+  "chip": "Ascend910_9362",
+  "torch_npu": "2.7.1.post4",
+  "cann": "9.0.0",
+  "has_score_v2": true,
+  "device": "npu:0",
+  "torch": "2.7.1+cpu",
+  "methods": {
+    "A": "fec7a807ba106b82f3e2d108740eafc9bc36e0a5d1ae5f33127c5a726a35cbdb",
+    "B": "1c58b22529353c54b632c395bd37a74e225fac02e7c6bcf12099f7d942a567e4"
+  },
+  "min_rows": 8192,
+  "rows_bound": 256,
+  "pre_sha256": "0aad6dd727342a7684e886213724d2076caeef7c10f839fc9bf7e6b4131b9c90",
+  "sinkhorn_sha256": "1f0fec90399ef97e8138d7e2fedba7a3febfc976c64046604e60c3620d511b89",
+  "forward_sha256": "7869e08384648ce5aeded172259956ca93406310cd36ca7134e1e2fa88d3d284",
+  "deterministic": false,
+  "fusion_flag": "0"
+}

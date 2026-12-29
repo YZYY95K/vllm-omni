@@ -1,0 +1,43 @@
+{
+  "seed": 298200,
+  "rows": 16382,
+  "rank": 0,
+  "files": {
+    "A-video.npy": {
+      "payload_sha256": "c01f52ee3a534c353e7c71ae9174af1cbcd2ce2c5a3ef61954eb9892b4df72ef",
+      "file_sha256": "5609ab55277468ccfae224b94759b8bd33b3b608203f7015fa5fb56e9e9b415f",
+      "shape": [
+        48,
+        9,
+        32,
+        56
+      ]
+    },
+    "A-audio.npy": {
+      "payload_sha256": "3a0f29504855fdb2be725794ced8a0e7ac15453b223cd89c9c15f2dd854997ba",
+      "file_sha256": "99c89c2c3f5ec0c6209e3caa55811974287c26d47ac796200696ae1d36ec6d87",
+      "shape": [
+        114,
+        64
+      ]
+    },
+    "B-video.npy": {
+      "payload_sha256": "c01f52ee3a534c353e7c71ae9174af1cbcd2ce2c5a3ef61954eb9892b4df72ef",
+      "file_sha256": "5609ab55277468ccfae224b94759b8bd33b3b608203f7015fa5fb56e9e9b415f",
+      "shape": [
+        48,
+        9,
+        32,
+        56
+      ]
+    },
+    "B-audio.npy": {
+      "payload_sha256": "3a0f29504855fdb2be725794ced8a0e7ac15453b223cd89c9c15f2dd854997ba",
+      "file_sha256": "99c89c2c3f5ec0c6209e3caa55811974287c26d47ac796200696ae1d36ec6d87",
+      "shape": [
+        114,
+        64
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+8193 periodic sample: identical BF16 words 201351168
+edge1 8191 12/12 exact {'ms': [26.3149, 26.30577], 'wall_ms': [27.25747, 27.04353], 'peak': [2517423104.0, 2517423104.0]} {'both_time_medians_not_higher': True, 'peak_median_lower': False}
+chain1 8192 12/12 exact {'ms': [26.29053, 23.96029], 'wall_ms': [26.61162, 24.7121], 'peak': [2517437952.0, 1610648576.0]} {'both_time_medians_not_higher': True, 'peak_median_lower': True}
+chain3 8193 12/12 exact {'ms': [26.40282, 24.14462], 'wall_ms': [26.74022, 24.83238], 'peak': [2517745152.0, 1610845184.0]} {'both_time_medians_not_higher': True, 'peak_median_lower': True}
+native 8193 12/12 exact {'ms': [129.47791, 125.21233], 'wall_ms': [130.35314, 126.3056], 'peak': [3626784256.0, 3626784256.0]} {'both_time_medians_not_higher': True, 'peak_median_lower': False}
+long3 28420 12/12 exact {'ms': [87.17296, 79.25796], 'wall_ms': [88.81045, 81.00544], 'peak': [8733663744.0, 5587716096.0]} {'both_time_medians_not_higher': True, 'peak_median_lower': True}
+fullref 8193 12/12 exact {'ms': [382.92018, 378.90208], 'wall_ms': [384.23884, 380.30885], 'peak': [4469944320.0, 4469944320.0]} {'both_time_medians_not_higher': True, 'peak_median_lower': False}
+native 11738 12/12 exact {'ms': [196.91525, 190.7016], 'wall_ms': [198.16638, 191.42887], 'peak': [5196827136.0, 5196827136.0], 'diagnostic_post_peak': [[3462430208, 3462430208], [633575936, 633575936]]} {'both_time_medians_not_higher': True, 'peak_median_lower': False}
+native 28420 12/12 exact {'ms': [588.51593, 572.0589], 'wall_ms': [589.73984, 573.86057], 'peak': [12580630016.0, 12580630016.0], 'diagnostic_post_peak': [[8383497216, 8383497216], [1453529600, 1453529600]]} {'both_time_medians_not_higher': True, 'peak_median_lower': False}
+native 32068 12/12 exact {'ms': [700.5831, 686.28635], 'wall_ms': [701.91262, 686.71028], 'peak': [14195482624.0, 14195482624.0], 'diagnostic_post_peak': [[9459336192, 9459336192], [1632836096, 1632836096]]} {'both_time_medians_not_higher': True, 'peak_median_lower': False}
+velocity-native video 1548288 bytes x4 exact
+velocity-native audio 16384 bytes x4 exact
+velocity-fullref video 1548288 bytes x4 exact
+velocity-fullref audio 16384 bytes x4 exact
+velocity-32068 video 5443200 bytes x4 exact
+velocity-32068 audio 13824 bytes x4 exact
+Numerical checks complete. Inspect all point checks above for timing and peak, including controls.

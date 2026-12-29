@@ -1,0 +1,53 @@
+{
+  "index": 12,
+  "seed": 97312,
+  "source_sha256": "00921bb288cb30b5f3d454aaa218858b5c424c2002d4dde26a589d7bb2390215",
+  "warmup": {
+    "seed": 97101,
+    "inputs": {
+      "sha256": "9ed683d539acb0554803bfb504519739732d23fc8b04caf608c1185b6131fbf2",
+      "bytes": 1747261600
+    },
+    "outputs": [
+      {
+        "sha256": "27fb4511986b513de77c50d1aed89c24202c4ee1258d42e0a4c1394d70d44107",
+        "bytes": 1396899840
+      },
+      {
+        "sha256": "27fb4511986b513de77c50d1aed89c24202c4ee1258d42e0a4c1394d70d44107",
+        "bytes": 1396899840
+      }
+    ]
+  },
+  "inputs": {
+    "sha256": "8c31be66b2349952727bbcc42d4d3a2d1d2bdd3e4d6f9ae9822c411bcd9417c4",
+    "bytes": 1747261600
+  },
+  "output": {
+    "sha256": "3d08b2b0ab9875a1897fb493dcc63b016990c4b3225604d78417ce1ec092330b",
+    "bytes": 1396899840
+  },
+  "qualified": true,
+  "live_before": 1747263488,
+  "max_allocated": 3200793088,
+  "reserved_before": 4196401152,
+  "max_reserved": 4196401152,
+  "metrics": {
+    "peak_bytes": 1453529600,
+    "device_ms": 29.81909942626953,
+    "wall_ms": 34.16981687769294
+  },
+  "arm": "candidate",
+  "rows": 28420,
+  "pairs": 12,
+  "environment": {
+    "chip": "Ascend910_9362",
+    "device": "npu:0",
+    "current_npu": 0,
+    "torch": "2.7.1+cpu",
+    "torch_npu": "2.7.1.post4",
+    "fixture_sha256": "af303ec19bfd498e8ac7c6a0da196a54c476f8237757e1fb7d0fd5453c64b300",
+    "fusion": false,
+    "triton_discovery": false
+  }
+}

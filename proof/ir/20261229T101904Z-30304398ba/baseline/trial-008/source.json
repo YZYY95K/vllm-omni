@@ -1,0 +1,26 @@
+{
+  "path": "/mnt/workspace/00-magi7-d7772b0b/proof/ir/20261229T101904Z-30304398ba/baseline/trial-008",
+  "side": "baseline",
+  "before": {
+    "path": "/mnt/workspace/00-magi7-d7772b0b/base",
+    "available": true,
+    "head": "03fc5b510e571e8d39646fd071e219aad431ffb5",
+    "git_root": "/mnt/workspace/00-magi7-d7772b0b/base",
+    "dirty": false,
+    "dirty_hash": "79a336dccf10bdb1849e17ad3be45494068b95fb3f0f9181aa3ed8153e84ec96",
+    "untracked": [],
+    "submodules": [],
+    "snapshot_hash": "8619de84177c288bce32ab0a69bc6f3f0bdff4f98835a29df059753c647b206e"
+  },
+  "after": {
+    "path": "/mnt/workspace/00-magi7-d7772b0b/base",
+    "available": true,
+    "head": "03fc5b510e571e8d39646fd071e219aad431ffb5",
+    "git_root": "/mnt/workspace/00-magi7-d7772b0b/base",
+    "dirty": false,
+    "dirty_hash": "79a336dccf10bdb1849e17ad3be45494068b95fb3f0f9181aa3ed8153e84ec96",
+    "untracked": [],
+    "submodules": [],
+    "snapshot_hash": "8619de84177c288bce32ab0a69bc6f3f0bdff4f98835a29df059753c647b206e"
+  }
+}

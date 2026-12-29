@@ -1,0 +1,54 @@
+{
+  "A1_audio.npy": {
+    "bytes": 16512,
+    "sha256": "d09bdd5c01927d03938b808e469dc3416314c7657e3af7a11093d78a382ad2f5"
+  },
+  "A1_video.npy": {
+    "bytes": 1548416,
+    "sha256": "c95ce85eba9d090adabb3f9bbdaba2e2477f0966d4087d7d704018d297f32f4e"
+  },
+  "A2_audio.npy": {
+    "bytes": 16512,
+    "sha256": "d09bdd5c01927d03938b808e469dc3416314c7657e3af7a11093d78a382ad2f5"
+  },
+  "A2_video.npy": {
+    "bytes": 1548416,
+    "sha256": "c95ce85eba9d090adabb3f9bbdaba2e2477f0966d4087d7d704018d297f32f4e"
+  },
+  "B1_audio.npy": {
+    "bytes": 16512,
+    "sha256": "d09bdd5c01927d03938b808e469dc3416314c7657e3af7a11093d78a382ad2f5"
+  },
+  "B1_video.npy": {
+    "bytes": 1548416,
+    "sha256": "c95ce85eba9d090adabb3f9bbdaba2e2477f0966d4087d7d704018d297f32f4e"
+  },
+  "B2_audio.npy": {
+    "bytes": 16512,
+    "sha256": "d09bdd5c01927d03938b808e469dc3416314c7657e3af7a11093d78a382ad2f5"
+  },
+  "B2_video.npy": {
+    "bytes": 1548416,
+    "sha256": "c95ce85eba9d090adabb3f9bbdaba2e2477f0966d4087d7d704018d297f32f4e"
+  },
+  "driver.py": {
+    "bytes": 124846,
+    "sha256": "753ac9b002144673a2819576ab1dcef38c53347575d22de108d4989656820c4e"
+  },
+  "prior.json": {
+    "bytes": 36640,
+    "sha256": "5059e6e33a9e3117cacefef80dc371877ad787c8b751423c7c5270156a13a10b"
+  },
+  "reproduce.txt": {
+    "bytes": 179,
+    "sha256": "9478d9019e2ecdac2397d17b3fdd3379740c2c9f8635a1844bdca85904fc934a"
+  },
+  "result.json": {
+    "bytes": 15355,
+    "sha256": "fce9da9cf110b526377d39e8e7f4795335c679fe527425b2b2d69fdb02bde07b"
+  },
+  "save_layer_pairs.py": {
+    "bytes": 13242,
+    "sha256": "2c60f084bc014b0cb2d941078ac00dc62b8c4e0fdd1ad4df42396e2379bab87e"
+  }
+}

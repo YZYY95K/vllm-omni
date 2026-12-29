@@ -1,0 +1,51 @@
+{
+  "card": {
+    "id": "8",
+    "phy_id": "8",
+    "npu_id": "4",
+    "chip_id": "0",
+    "name": "Ascend910",
+    "model": "Ascend910",
+    "health": "OK",
+    "driver_version": "25.5.5",
+    "memory_total_mb": 65536
+  },
+  "assigned": [
+    {
+      "id": "8",
+      "phy_id": "8",
+      "npu_id": "4",
+      "chip_id": "0",
+      "name": "Ascend910",
+      "model": "Ascend910",
+      "health": "OK",
+      "driver_version": "25.5.5",
+      "memory_total_mb": 65536
+    },
+    {
+      "id": "9",
+      "phy_id": "9",
+      "npu_id": "4",
+      "chip_id": "1",
+      "name": "Ascend910",
+      "model": "Ascend910",
+      "health": "OK",
+      "driver_version": "25.5.5",
+      "memory_total_mb": 65536
+    }
+  ],
+  "rt_visible": "0",
+  "process_count": 0,
+  "process_table": true,
+  "logical": 0,
+  "device": "Ascend910_9362",
+  "visible_count": 1,
+  "free_total_bytes": [
+    65365770240,
+    65787658240
+  ],
+  "torch": "2.7.1+cpu",
+  "torch_npu": "2.7.1.post4",
+  "cann": "9.0.0",
+  "score_v2": true
+}

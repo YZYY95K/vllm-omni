@@ -1,0 +1,63 @@
+{
+  "verdict": "PASS",
+  "reasons": [],
+  "required_trial_checks": [
+    "qualified"
+  ],
+  "metric_key": "metrics.peak_bytes",
+  "metric_unit": "bytes",
+  "comparison_scope": "isolated_mhc_post_allocated_including_result",
+  "direction": "minimize",
+  "min_improvement_pct": 70.0,
+  "baseline": {
+    "values": [
+      8383300608.0,
+      8383300608.0,
+      8383300608.0,
+      8383300608.0,
+      8383300608.0,
+      8383300608.0,
+      8383300608.0,
+      8383300608.0,
+      8383300608.0,
+      8383300608.0,
+      8383300608.0,
+      8383300608.0
+    ],
+    "median": 8383300608.0,
+    "min": 8383300608.0,
+    "max": 8383300608.0,
+    "range_pct_of_median": 0.0,
+    "excluded_trials": 0
+  },
+  "candidate": {
+    "values": [
+      1453529600.0,
+      1453529600.0,
+      1453529600.0,
+      1453529600.0,
+      1453529600.0,
+      1453529600.0,
+      1453529600.0,
+      1453529600.0,
+      1453529600.0,
+      1453529600.0,
+      1453529600.0,
+      1453529600.0
+    ],
+    "median": 1453529600.0,
+    "min": 1453529600.0,
+    "max": 1453529600.0,
+    "range_pct_of_median": 0.0,
+    "excluded_trials": 0
+  },
+  "improvement_pct": 82.66160706902328,
+  "measurement_method": "Alternating AB/BA sequential trials; median and range are descriptive only.",
+  "quality_contract": "Exit zero covers only the supplied validation command; inspect its logs and coverage.",
+  "source_integrity": {
+    "verified": true,
+    "reason": "Git source snapshots unchanged",
+    "command_checks": 25
+  },
+  "statistical_significance": "not established"
+}

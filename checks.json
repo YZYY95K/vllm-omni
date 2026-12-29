@@ -1,0 +1,1932 @@
+{
+  "base": "03fc5b510e571e8d39646fd071e219aad431ffb5",
+  "head": "d7772b0b182ecf1b31dea7aac290d1748bb3d6fa",
+  "tree": "342a96c1f1553300ff9d91a3cc995ff514d731b4",
+  "scope": "Condensed compatibility and style records for the pinned diff. Not A3 timings. Only the explicit changed-file checks are covered. Diagnostics and transient JUnit paths omitted.",
+  "arm64": [
+    {
+      "tag": "post-whitespace",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_yaml",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_buildkite",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_marks",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_test",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_forbidden_imports",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_spdx_header",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_code_style",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_forbidden_api",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_source_provenance",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check-merge-conflict",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check-added-large-files",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-detect-private-key",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-debug-statement-hook",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-end-of-file-fixer",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-mixed-line-ending",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-trailing-whitespace-fixer",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-typos",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-ruff",
+      "rc": 0,
+      "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "tag": "post-bugbear",
+      "rc": 0,
+      "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "tag": "post-format",
+      "rc": 0,
+      "log_sha256": "3bc53bf3e981a98a34a852e175bf9b77af841edea74fca595d9aedcbaf9a4938"
+    },
+    {
+      "tag": "post-mypy-3.10",
+      "rc": 0,
+      "log_sha256": "5fb0e40838e8952ae82ba9af71f57bd1bcfff4f8d63b7326ba45d66a9d0e9172"
+    },
+    {
+      "tag": "post-mypy-3.11",
+      "rc": 0,
+      "log_sha256": "a086a19a00923d5cdb49485fc2a4e266970ff8be84620cda5b5efaf4e3c0062d"
+    },
+    {
+      "tag": "post-mypy-3.12",
+      "rc": 0,
+      "log_sha256": "9f5325d78a89ecd69a89addd7a93f0e13766f1d6546ce348f9c1206b6b707164"
+    },
+    {
+      "tag": "post-mypy-3.13",
+      "rc": 0,
+      "log_sha256": "37920ae0ae211e3af0ccf9e4168e02ec19e9686d3778ec1fbde331e483c3609a"
+    }
+  ],
+  "x86_64": [
+    {
+      "tag": "post-whitespace",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_yaml",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_buildkite",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_marks",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_test",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_forbidden_imports",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_spdx_header",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_code_style",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_forbidden_api",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check_source_provenance",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check-merge-conflict",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-check-added-large-files",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-detect-private-key",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-debug-statement-hook",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-end-of-file-fixer",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-mixed-line-ending",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-trailing-whitespace-fixer",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-typos",
+      "rc": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "tag": "post-ruff",
+      "rc": 0,
+      "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "tag": "post-bugbear",
+      "rc": 0,
+      "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "tag": "post-format",
+      "rc": 0,
+      "log_sha256": "3bc53bf3e981a98a34a852e175bf9b77af841edea74fca595d9aedcbaf9a4938"
+    },
+    {
+      "tag": "post-mypy-3.10",
+      "rc": 0,
+      "log_sha256": "5fb0e40838e8952ae82ba9af71f57bd1bcfff4f8d63b7326ba45d66a9d0e9172"
+    },
+    {
+      "tag": "post-mypy-3.11",
+      "rc": 0,
+      "log_sha256": "a086a19a00923d5cdb49485fc2a4e266970ff8be84620cda5b5efaf4e3c0062d"
+    },
+    {
+      "tag": "post-mypy-3.12",
+      "rc": 0,
+      "log_sha256": "9f5325d78a89ecd69a89addd7a93f0e13766f1d6546ce348f9c1206b6b707164"
+    },
+    {
+      "tag": "post-mypy-3.13",
+      "rc": 0,
+      "log_sha256": "37920ae0ae211e3af0ccf9e4168e02ec19e9686d3778ec1fbde331e483c3609a"
+    }
+  ],
+  "cpu": {
+    "source": "03fc5b510e571e8d39646fd071e219aad431ffb5",
+    "upstream_vllm": "770a0d5eab903ce8c34f7fd24334cb190dabae94",
+    "python": "3.12.3",
+    "versions": {
+      "diffusers": "0.42.1",
+      "torch": "2.14.0+cpu",
+      "torchaudio": "2.11.0+cpu",
+      "torchvision": "0.29.0+cpu",
+      "transformers": "5.25.1",
+      "triton": "3.8.0+cpu",
+      "vllm": "0.36.0+cpu"
+    },
+    "probes": {
+      "base": {
+        "source_sha256": {
+          "vllm_omni/__init__.py": "83da5614ff042cc06b0627134ba1af25218e3ec1456f535ae3beede4c26b271a",
+          "vllm_omni/diffusion/models/magi2/configuration.py": "4444a68d6d2be5862295fd69f744852b4891cb53de584bc70078e2b9e1c35b3c",
+          "vllm_omni/diffusion/models/magi2/data_proxy.py": "09fcc5989f52a8818992238e49c2a7065368f9de3ea232c48f748dde10583218",
+          "vllm_omni/diffusion/models/magi2/modeling.py": "8035a72a1c730c2415927262da84e35b72d36c1714fe45f7f670c3c51de3d236",
+          "vllm_omni/diffusion/models/magi2/pipeline.py": "787e5d25f308e23c1777c145dcf517608f26f3a41d9ab3b2de2dba76801ff980",
+          "vllm_omni/diffusion/models/magi2/region_editing.py": "43fbe91517807cf521c07e6c70bcec8e9bf21d0f938f94c77e2e04a739a3cde1"
+        },
+        "extra_dynamic_fullgraph": {
+          "256": {
+            "ok": false,
+            "error": "FailOnRecompileLimitHit",
+            "message": "Hard failure due to fullgraph=True"
+          },
+          "6144": {
+            "ok": false,
+            "error": "FailOnRecompileLimitHit",
+            "message": "Hard failure due to fullgraph=True"
+          }
+        }
+      },
+      "post": {
+        "source_sha256": {
+          "vllm_omni/__init__.py": "83da5614ff042cc06b0627134ba1af25218e3ec1456f535ae3beede4c26b271a",
+          "vllm_omni/diffusion/models/magi2/configuration.py": "4444a68d6d2be5862295fd69f744852b4891cb53de584bc70078e2b9e1c35b3c",
+          "vllm_omni/diffusion/models/magi2/data_proxy.py": "09fcc5989f52a8818992238e49c2a7065368f9de3ea232c48f748dde10583218",
+          "vllm_omni/diffusion/models/magi2/modeling.py": "00921bb288cb30b5f3d454aaa218858b5c424c2002d4dde26a589d7bb2390215",
+          "vllm_omni/diffusion/models/magi2/pipeline.py": "787e5d25f308e23c1777c145dcf517608f26f3a41d9ab3b2de2dba76801ff980",
+          "vllm_omni/diffusion/models/magi2/region_editing.py": "43fbe91517807cf521c07e6c70bcec8e9bf21d0f938f94c77e2e04a739a3cde1"
+        },
+        "extra_dynamic_fullgraph": {
+          "256": {
+            "ok": false,
+            "error": "FailOnRecompileLimitHit",
+            "message": "Hard failure due to fullgraph=True"
+          },
+          "6144": {
+            "ok": false,
+            "error": "FailOnRecompileLimitHit",
+            "message": "Hard failure due to fullgraph=True"
+          }
+        }
+      }
+    },
+    "pytest": {
+      "base-cpu": {
+        "rc": 0,
+        "argv": [
+          "-B",
+          "-m",
+          "pytest",
+          "-q",
+          "--tb=short",
+          "-rs",
+          "--disable-warnings",
+          "--color=no",
+          "-p",
+          "no:cacheprovider",
+          "--run-level=core_model",
+          "-m",
+          "cpu and core_model",
+          "tests/diffusion/models/magi2/test_magi2_model.py",
+          "tests/diffusion/models/magi2/test_magi2_attention.py",
+          "tests/diffusion/models/magi2/test_magi2_edit.py",
+          "tests/diffusion/models/magi2/test_magi2_pipeline.py",
+          "tests/diffusion/models/magi2/test_magi2_steps.py"
+        ],
+        "passed": 208,
+        "skipped": 0,
+        "failure": 0,
+        "error": 0,
+        "nodes_sha256": "e800fd331f998d76cca6a88ad7b317c6946343f8058c128ffa00392385d0afd0"
+      },
+      "base-npu": {
+        "rc": 5,
+        "argv": [
+          "-B",
+          "-m",
+          "pytest",
+          "-q",
+          "--tb=short",
+          "-rs",
+          "--disable-warnings",
+          "--color=no",
+          "-p",
+          "no:cacheprovider",
+          "--run-level=core_model",
+          "tests/diffusion/models/magi2/test_magi2_npu.py"
+        ],
+        "passed": 0,
+        "skipped": 1,
+        "failure": 0,
+        "error": 0,
+        "nodes_sha256": "63297792f957eb7c533a46d872a3c75d50baf17ac84b2d93a09274d442f55794"
+      },
+      "post-npu": {
+        "rc": 5,
+        "argv": [
+          "-B",
+          "-m",
+          "pytest",
+          "-q",
+          "--tb=short",
+          "-rs",
+          "--disable-warnings",
+          "--color=no",
+          "-p",
+          "no:cacheprovider",
+          "--run-level=core_model",
+          "tests/diffusion/models/magi2/test_magi2_npu.py"
+        ],
+        "passed": 0,
+        "skipped": 1,
+        "failure": 0,
+        "error": 0,
+        "nodes_sha256": "63297792f957eb7c533a46d872a3c75d50baf17ac84b2d93a09274d442f55794"
+      },
+      "post-cpu": {
+        "rc": 0,
+        "argv": [
+          "-B",
+          "-m",
+          "pytest",
+          "-q",
+          "--tb=short",
+          "-rs",
+          "--disable-warnings",
+          "--color=no",
+          "-p",
+          "no:cacheprovider",
+          "--run-level=core_model",
+          "-m",
+          "cpu and core_model",
+          "tests/diffusion/models/magi2/test_magi2_model.py",
+          "tests/diffusion/models/magi2/test_magi2_attention.py",
+          "tests/diffusion/models/magi2/test_magi2_edit.py",
+          "tests/diffusion/models/magi2/test_magi2_pipeline.py",
+          "tests/diffusion/models/magi2/test_magi2_steps.py"
+        ],
+        "passed": 208,
+        "skipped": 0,
+        "failure": 0,
+        "error": 0,
+        "nodes_sha256": "e800fd331f998d76cca6a88ad7b317c6946343f8058c128ffa00392385d0afd0"
+      }
+    }
+  },
+  "cuda_post": {
+    "scope": [
+      "AST extraction of Magi2HyperConnection.post, original constants and selectors",
+      "Isolated package with real CUDA device, is_cuda() reads torch.cuda.is_available()",
+      "vllm.triton_utils shim exposes installed triton and triton.language",
+      "Unedited upstream CUDA kernel file and execution_policy.py",
+      "Eager mode traces original Triton and einsum calls using delegating wrappers",
+      "Dynamo uses torch.compile(fullgraph=True) with FX eager backend, no Inductor",
+      "No model weights, service, or NPU runtime. Compare A and B within each route."
+    ],
+    "mode_note": "Original run skipped both 28420-row arms at the trial memory guard. Separate sequential GPU-to-host readback replayed those two seeds and two 8192-row anchors. Equal outputs refer only to the same route between revisions.",
+    "torch": "2.11.0+cu130",
+    "triton": "3.6.0",
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "bf16_native": false,
+    "patch": "97f2a0e95f92cdc412c4403fabf58ff058252cc36ccb2b02c96e022c255e47e8",
+    "source_blob": "6538e26ecdfbfc6434efe6e2028ad273ab1aa48c",
+    "original_driver": "1f9b54a8693b0d9831f40a08aa9090aa697d0b07b5b59028f305828bc290e71c",
+    "sequential_driver": "5495fdde96c3878936f430d74f196f4f5c9e88236675696d468e2c48b17835d7",
+    "unique_cases": 40,
+    "original": [
+      {
+        "t": 1,
+        "mode": "fused",
+        "seed": 58600,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "e49ca50a4ff47f1e785dcbea6a74cd25b60423cd772d6d3b152835d4edd818a5",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            1,
+            4,
+            6144
+          ],
+          "output_bytes": 49152,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "e49ca50a4ff47f1e785dcbea6a74cd25b60423cd772d6d3b152835d4edd818a5",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            1,
+            4,
+            6144
+          ],
+          "output_bytes": 49152,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 1,
+        "mode": "deterministic",
+        "seed": 58601,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "540d36879e26a1b95b29dc3d0c921e812d13ca20bdaf5bb62b05d20d05669f92",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            1,
+            4,
+            6144
+          ],
+          "output_bytes": 49152,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "540d36879e26a1b95b29dc3d0c921e812d13ca20bdaf5bb62b05d20d05669f92",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            1,
+            4,
+            6144
+          ],
+          "output_bytes": 49152,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 257,
+        "mode": "fused",
+        "seed": 58602,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "90226f7ebdb6727a276826bb134154100ef0592920592c6029fdb84475012f8c",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            257,
+            4,
+            6144
+          ],
+          "output_bytes": 12632064,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "90226f7ebdb6727a276826bb134154100ef0592920592c6029fdb84475012f8c",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            257,
+            4,
+            6144
+          ],
+          "output_bytes": 12632064,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 257,
+        "mode": "deterministic",
+        "seed": 58603,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "2e3904f8aeae7638f3c7320ade2b762732df27b5eb1a9b4e54f404f815badb45",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            257,
+            4,
+            6144
+          ],
+          "output_bytes": 12632064,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "2e3904f8aeae7638f3c7320ade2b762732df27b5eb1a9b4e54f404f815badb45",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            257,
+            4,
+            6144
+          ],
+          "output_bytes": 12632064,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 4095,
+        "mode": "fused",
+        "seed": 58604,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "b9dd20894a6184a4cb119c8488501f0cbf69b3b666619994e991e9926f1bd378",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4095,
+            4,
+            6144
+          ],
+          "output_bytes": 201277440,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "b9dd20894a6184a4cb119c8488501f0cbf69b3b666619994e991e9926f1bd378",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4095,
+            4,
+            6144
+          ],
+          "output_bytes": 201277440,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 4095,
+        "mode": "deterministic",
+        "seed": 58605,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "88640d5aef41395eccba7178583d683fe98c9abd80983553c58813ee5c7cd870",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4095,
+            4,
+            6144
+          ],
+          "output_bytes": 201277440,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "88640d5aef41395eccba7178583d683fe98c9abd80983553c58813ee5c7cd870",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4095,
+            4,
+            6144
+          ],
+          "output_bytes": 201277440,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 4096,
+        "mode": "fused",
+        "seed": 58606,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "031f42edde184ff244df95d49b9c3891dd760c8d6cfdf10447324a81f211a9bb",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4096,
+            4,
+            6144
+          ],
+          "output_bytes": 201326592,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "031f42edde184ff244df95d49b9c3891dd760c8d6cfdf10447324a81f211a9bb",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4096,
+            4,
+            6144
+          ],
+          "output_bytes": 201326592,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 4096,
+        "mode": "deterministic",
+        "seed": 58607,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "1acdab30b295d985416567567011838d32497d8ef17a877e5aeef5b44177dd0b",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4096,
+            4,
+            6144
+          ],
+          "output_bytes": 201326592,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "1acdab30b295d985416567567011838d32497d8ef17a877e5aeef5b44177dd0b",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4096,
+            4,
+            6144
+          ],
+          "output_bytes": 201326592,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 4097,
+        "mode": "fused",
+        "seed": 58608,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "2acd9dcd18349a66a1853c4afd9741fbab79540064cfcf2e30bceee9ba8fc23b",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "2acd9dcd18349a66a1853c4afd9741fbab79540064cfcf2e30bceee9ba8fc23b",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 4097,
+        "mode": "deterministic",
+        "seed": 58609,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "9aac7ce3d21505823f5be3253af1faa8e0872f93c0dc1bb0f18515c77e0c9154",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "9aac7ce3d21505823f5be3253af1faa8e0872f93c0dc1bb0f18515c77e0c9154",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8191,
+        "mode": "fused",
+        "seed": 58610,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "ab6091c742cbb16a31719d49e3dcd5c704c3de70fa19ff50febaad2de26ca73d",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8191,
+            4,
+            6144
+          ],
+          "output_bytes": 402604032,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "ab6091c742cbb16a31719d49e3dcd5c704c3de70fa19ff50febaad2de26ca73d",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8191,
+            4,
+            6144
+          ],
+          "output_bytes": 402604032,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8191,
+        "mode": "deterministic",
+        "seed": 58611,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "5c3d8f9c62947738bdbb81e40ac5d934b5bb91661b0b0cab7de47241fe081f5c",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8191,
+            4,
+            6144
+          ],
+          "output_bytes": 402604032,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "5c3d8f9c62947738bdbb81e40ac5d934b5bb91661b0b0cab7de47241fe081f5c",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8191,
+            4,
+            6144
+          ],
+          "output_bytes": 402604032,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8192,
+        "mode": "fused",
+        "seed": 58612,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "e72348e10fbc49680a26fcb81ee807b0ae650aa716ff2fc62e3897debfdff0f6",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8192,
+            4,
+            6144
+          ],
+          "output_bytes": 402653184,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "e72348e10fbc49680a26fcb81ee807b0ae650aa716ff2fc62e3897debfdff0f6",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8192,
+            4,
+            6144
+          ],
+          "output_bytes": 402653184,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8192,
+        "mode": "deterministic",
+        "seed": 58613,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "3592298b66d4235c1529faebc121e0bab74df23943f7413f15b65ac10e3f0d8a",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8192,
+            4,
+            6144
+          ],
+          "output_bytes": 402653184,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "3592298b66d4235c1529faebc121e0bab74df23943f7413f15b65ac10e3f0d8a",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8192,
+            4,
+            6144
+          ],
+          "output_bytes": 402653184,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8193,
+        "mode": "fused",
+        "seed": 58614,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "a980ecb0119824189d8dcd353bd9fd98d77235b0ae0d5f3a3e72db6920d035ba",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "a980ecb0119824189d8dcd353bd9fd98d77235b0ae0d5f3a3e72db6920d035ba",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8193,
+        "mode": "deterministic",
+        "seed": 58615,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "ff4ba092536d672ace141e10dd3add821ae3364b019ca7c4c476861c958a537e",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "ff4ba092536d672ace141e10dd3add821ae3364b019ca7c4c476861c958a537e",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 11738,
+        "mode": "fused",
+        "seed": 58616,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "8ebaabd3dca539b82e3bb02f64c345231e880aa4f766c0e775e91f4c746576fa",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            11738,
+            4,
+            6144
+          ],
+          "output_bytes": 576946176,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "8ebaabd3dca539b82e3bb02f64c345231e880aa4f766c0e775e91f4c746576fa",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            11738,
+            4,
+            6144
+          ],
+          "output_bytes": 576946176,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 11738,
+        "mode": "deterministic",
+        "seed": 58617,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "2d6974ab590654b36fe787df4d81bd3ab5a58360743fab39e15838f8d349af39",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            11738,
+            4,
+            6144
+          ],
+          "output_bytes": 576946176,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "2d6974ab590654b36fe787df4d81bd3ab5a58360743fab39e15838f8d349af39",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            11738,
+            4,
+            6144
+          ],
+          "output_bytes": 576946176,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 28420,
+        "mode": "fused",
+        "seed": 58618,
+        "status": "skipped_memory",
+        "passed": false
+      },
+      {
+        "t": 28420,
+        "mode": "deterministic",
+        "seed": 58619,
+        "status": "skipped_memory",
+        "passed": false
+      },
+      {
+        "t": 4097,
+        "mode": "strided-s",
+        "seed": 58620,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "43a4133cf8b08647f93dbd596a1e4bb71392cfc7d7d07a04a85b66ae26844df3",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "43a4133cf8b08647f93dbd596a1e4bb71392cfc7d7d07a04a85b66ae26844df3",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 4097,
+        "mode": "strided-out",
+        "seed": 58621,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "61da268ea3716f6684c22cb688d787225fa78589e867202b70040868d6f38754",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "61da268ea3716f6684c22cb688d787225fa78589e867202b70040868d6f38754",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 4097,
+        "mode": "mixed-gate",
+        "seed": 58622,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "f74b317b56f6947a15fa17d5dcc332e906e21fe5a6c9d26baeb7aad040724ce7",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "f74b317b56f6947a15fa17d5dcc332e906e21fe5a6c9d26baeb7aad040724ce7",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 4097,
+        "mode": "mixed-res",
+        "seed": 58623,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "d0154ef8f28b88bd887a57e021a115ef41162cb6bbd27862da305818e29a1e08",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "d0154ef8f28b88bd887a57e021a115ef41162cb6bbd27862da305818e29a1e08",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 4097,
+        "mode": "mixed-branch",
+        "seed": 58624,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "653372c4fdb14c9f9281697afc3519ed4dafc762193608e499f92552f095b30d",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "653372c4fdb14c9f9281697afc3519ed4dafc762193608e499f92552f095b30d",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 4097,
+        "mode": "float16",
+        "seed": 58625,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "d7e0ebcf3fd96bc4e4ae382047e7baf45879646ba6dd9a488814ec736637d493",
+          "route_ok": true,
+          "dtype": "torch.float16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "d7e0ebcf3fd96bc4e4ae382047e7baf45879646ba6dd9a488814ec736637d493",
+          "route_ok": true,
+          "dtype": "torch.float16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 4097,
+        "mode": "broadcast",
+        "seed": 58626,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "9a7c8ea9cf43bafacf97e99b8285e58a65a556bd6e7fdf711b9f1ace25c0bd5c",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "9a7c8ea9cf43bafacf97e99b8285e58a65a556bd6e7fdf711b9f1ace25c0bd5c",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8193,
+        "mode": "strided-s",
+        "seed": 58627,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "59b1b0129cbcb83b634dbd61767ed826c74e26be482551bdf51ea35a69dc450b",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "59b1b0129cbcb83b634dbd61767ed826c74e26be482551bdf51ea35a69dc450b",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8193,
+        "mode": "strided-out",
+        "seed": 58628,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "e6d06f300f6bde0416059e5d26f7f9b12ef600ff05b78ad69a48e2ba4657f04e",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "e6d06f300f6bde0416059e5d26f7f9b12ef600ff05b78ad69a48e2ba4657f04e",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8193,
+        "mode": "mixed-gate",
+        "seed": 58629,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "bc01e28838036e508a68fd46f9d361d938c4a8cdee28bb10664d05a75a241af4",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "bc01e28838036e508a68fd46f9d361d938c4a8cdee28bb10664d05a75a241af4",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8193,
+        "mode": "mixed-res",
+        "seed": 58630,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "d44f77b6a61d6b49994c7fb0dd3f208083ac4978e773b4552bca302c774b8b94",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "d44f77b6a61d6b49994c7fb0dd3f208083ac4978e773b4552bca302c774b8b94",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8193,
+        "mode": "mixed-branch",
+        "seed": 58631,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "d847f06c95d900e8271f3242202b16fff24ab5634c4da46e7f6a53c4d746a406",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "d847f06c95d900e8271f3242202b16fff24ab5634c4da46e7f6a53c4d746a406",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8193,
+        "mode": "float16",
+        "seed": 58632,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "6d14aa4c07e1b78c2f69c4559accaf24b62e0fe068ada00a6801c88e0d29c1cd",
+          "route_ok": true,
+          "dtype": "torch.float16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "6d14aa4c07e1b78c2f69c4559accaf24b62e0fe068ada00a6801c88e0d29c1cd",
+          "route_ok": true,
+          "dtype": "torch.float16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8193,
+        "mode": "broadcast",
+        "seed": 58633,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "0921d550c78afd57a13814e4a7a47890c02649050d7e1ff6ad39376e90d69852",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "0921d550c78afd57a13814e4a7a47890c02649050d7e1ff6ad39376e90d69852",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 4095,
+        "mode": "dynamo",
+        "seed": 58634,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "c13953511c2051fcb42501d1b991c721b88ed8f930a4fa00e4c13beafc63469a",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4095,
+            4,
+            6144
+          ],
+          "output_bytes": 201277440,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "c13953511c2051fcb42501d1b991c721b88ed8f930a4fa00e4c13beafc63469a",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4095,
+            4,
+            6144
+          ],
+          "output_bytes": 201277440,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 4096,
+        "mode": "dynamo",
+        "seed": 58635,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "0d51f961c0fc91d469dd18acbe8ddf00670e0bc26dc0f0bb644ee977c9ede0af",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4096,
+            4,
+            6144
+          ],
+          "output_bytes": 201326592,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "0d51f961c0fc91d469dd18acbe8ddf00670e0bc26dc0f0bb644ee977c9ede0af",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4096,
+            4,
+            6144
+          ],
+          "output_bytes": 201326592,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 4097,
+        "mode": "dynamo",
+        "seed": 58636,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "5e9e6dbbefe4a97146ced15300d075b1690b0e57566da50fdc75b0462d576d6c",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "5e9e6dbbefe4a97146ced15300d075b1690b0e57566da50fdc75b0462d576d6c",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            4097,
+            4,
+            6144
+          ],
+          "output_bytes": 201375744,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8191,
+        "mode": "dynamo",
+        "seed": 58637,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "8c6c7bb6949a22279ec8b7154644f499ab2291847cf302f0586930186426d968",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8191,
+            4,
+            6144
+          ],
+          "output_bytes": 402604032,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "8c6c7bb6949a22279ec8b7154644f499ab2291847cf302f0586930186426d968",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8191,
+            4,
+            6144
+          ],
+          "output_bytes": 402604032,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8192,
+        "mode": "dynamo",
+        "seed": 58638,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "0dcefefac839df6513b2fe8394e30a82757404888567d3c3ddc6fc11750876ee",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8192,
+            4,
+            6144
+          ],
+          "output_bytes": 402653184,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "0dcefefac839df6513b2fe8394e30a82757404888567d3c3ddc6fc11750876ee",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8192,
+            4,
+            6144
+          ],
+          "output_bytes": 402653184,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8193,
+        "mode": "dynamo",
+        "seed": 58639,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "d6cb59d0b524a433d5a116bb1525a2e9877bcc00c18a31212e30da8bf55875d6",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "d6cb59d0b524a433d5a116bb1525a2e9877bcc00c18a31212e30da8bf55875d6",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8193,
+            4,
+            6144
+          ],
+          "output_bytes": 402702336,
+          "input_versions_unchanged": true
+        }
+      }
+    ],
+    "sequential": [
+      {
+        "t": 8192,
+        "mode": "fused",
+        "seed": 58612,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "e72348e10fbc49680a26fcb81ee807b0ae650aa716ff2fc62e3897debfdff0f6",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8192,
+            4,
+            6144
+          ],
+          "output_bytes": 402653184,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "e72348e10fbc49680a26fcb81ee807b0ae650aa716ff2fc62e3897debfdff0f6",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8192,
+            4,
+            6144
+          ],
+          "output_bytes": 402653184,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 8192,
+        "mode": "deterministic",
+        "seed": 58613,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "3592298b66d4235c1529faebc121e0bab74df23943f7413f15b65ac10e3f0d8a",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8192,
+            4,
+            6144
+          ],
+          "output_bytes": 402653184,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "3592298b66d4235c1529faebc121e0bab74df23943f7413f15b65ac10e3f0d8a",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            8192,
+            4,
+            6144
+          ],
+          "output_bytes": 402653184,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 28420,
+        "mode": "fused",
+        "seed": 58618,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "e7ec39ac12dadfa1b3c11f45cdc2744af2c1c04adc36451fff30fa7af1dc64e6",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            28420,
+            4,
+            6144
+          ],
+          "output_bytes": 1396899840,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "e7ec39ac12dadfa1b3c11f45cdc2744af2c1c04adc36451fff30fa7af1dc64e6",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            28420,
+            4,
+            6144
+          ],
+          "output_bytes": 1396899840,
+          "input_versions_unchanged": true
+        }
+      },
+      {
+        "t": 28420,
+        "mode": "deterministic",
+        "seed": 58619,
+        "status": "passed",
+        "passed": true,
+        "diff_bytes": 0,
+        "exact": true,
+        "A": {
+          "sha256": "4ea7cae660f405483e63a12971344b6583356b0b4cc75ba02fc6e889bd823a2f",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            28420,
+            4,
+            6144
+          ],
+          "output_bytes": 1396899840,
+          "input_versions_unchanged": true
+        },
+        "B": {
+          "sha256": "4ea7cae660f405483e63a12971344b6583356b0b4cc75ba02fc6e889bd823a2f",
+          "route_ok": true,
+          "dtype": "torch.bfloat16",
+          "finite": true,
+          "shape": [
+            28420,
+            4,
+            6144
+          ],
+          "output_bytes": 1396899840,
+          "input_versions_unchanged": true
+        }
+      }
+    ]
+  }
+}

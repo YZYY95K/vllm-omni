@@ -1,0 +1,723 @@
+{
+  "rows": 28420,
+  "seed": 153420,
+  "status": "passed",
+  "warmups": [
+    {
+      "order": "AB",
+      "instrumented": true,
+      "check": {
+        "differing_elements": 0,
+        "finite": true,
+        "bitwise_equal": true,
+        "compared_elements": 698449920,
+        "output_bytes": 1396899840,
+        "passed": true
+      }
+    },
+    {
+      "order": "BA",
+      "instrumented": false,
+      "check": {
+        "differing_elements": 0,
+        "finite": true,
+        "bitwise_equal": true,
+        "compared_elements": 698449920,
+        "output_bytes": 1396899840,
+        "passed": true
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "order": "AB",
+      "index": 1,
+      "seed": 153420,
+      "inputs_unchanged": true,
+      "A": {
+        "live_before": 1747263488,
+        "max_allocated": 10130564096,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 8383300608,
+        "device_ms": 37.411861419677734,
+        "wall_ms": 40.9852908924222
+      },
+      "B": {
+        "live_before": 3144163840,
+        "max_allocated": 4597693440,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 1453529600,
+        "device_ms": 29.869680404663086,
+        "wall_ms": 31.958550214767456
+      },
+      "check": {
+        "differing_elements": 0,
+        "finite": true,
+        "bitwise_equal": true,
+        "compared_elements": 698449920,
+        "output_bytes": 1396899840,
+        "A": {
+          "sha256": "abdeab032f40ece8550655526ca21560e0fd5cf9af20b3cb9f0c6e27c28bf8a1",
+          "bytes": 1396899840
+        },
+        "B": {
+          "sha256": "abdeab032f40ece8550655526ca21560e0fd5cf9af20b3cb9f0c6e27c28bf8a1",
+          "bytes": 1396899840
+        },
+        "hashes_equal": true,
+        "passed": true
+      }
+    },
+    {
+      "order": "BA",
+      "index": 2,
+      "seed": 153420,
+      "inputs_unchanged": true,
+      "B": {
+        "live_before": 1747263488,
+        "max_allocated": 3200793088,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 1453529600,
+        "device_ms": 29.780820846557617,
+        "wall_ms": 31.252914108335972
+      },
+      "A": {
+        "live_before": 3144163840,
+        "max_allocated": 11527464448,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 8383300608,
+        "device_ms": 37.40629959106445,
+        "wall_ms": 40.251921862363815
+      },
+      "check": {
+        "differing_elements": 0,
+        "finite": true,
+        "bitwise_equal": true,
+        "compared_elements": 698449920,
+        "output_bytes": 1396899840,
+        "passed": true
+      }
+    },
+    {
+      "order": "AB",
+      "index": 3,
+      "seed": 153420,
+      "inputs_unchanged": true,
+      "A": {
+        "live_before": 1747263488,
+        "max_allocated": 10130564096,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 8383300608,
+        "device_ms": 37.39537811279297,
+        "wall_ms": 41.309152729809284
+      },
+      "B": {
+        "live_before": 3144163840,
+        "max_allocated": 4597693440,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 1453529600,
+        "device_ms": 29.88909912109375,
+        "wall_ms": 32.06523507833481
+      },
+      "check": {
+        "differing_elements": 0,
+        "finite": true,
+        "bitwise_equal": true,
+        "compared_elements": 698449920,
+        "output_bytes": 1396899840,
+        "passed": true
+      }
+    },
+    {
+      "order": "BA",
+      "index": 4,
+      "seed": 153420,
+      "inputs_unchanged": true,
+      "B": {
+        "live_before": 1747263488,
+        "max_allocated": 3200793088,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 1453529600,
+        "device_ms": 29.79405975341797,
+        "wall_ms": 33.52986183017492
+      },
+      "A": {
+        "live_before": 3144163840,
+        "max_allocated": 11527464448,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 8383300608,
+        "device_ms": 37.386558532714844,
+        "wall_ms": 37.635581102222204
+      },
+      "check": {
+        "differing_elements": 0,
+        "finite": true,
+        "bitwise_equal": true,
+        "compared_elements": 698449920,
+        "output_bytes": 1396899840,
+        "passed": true
+      }
+    },
+    {
+      "order": "AB",
+      "index": 5,
+      "seed": 153420,
+      "inputs_unchanged": true,
+      "A": {
+        "live_before": 1747263488,
+        "max_allocated": 10130564096,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 8383300608,
+        "device_ms": 37.3872184753418,
+        "wall_ms": 41.25832160934806
+      },
+      "B": {
+        "live_before": 3144163840,
+        "max_allocated": 4597693440,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 1453529600,
+        "device_ms": 29.879480361938477,
+        "wall_ms": 32.11850579828024
+      },
+      "check": {
+        "differing_elements": 0,
+        "finite": true,
+        "bitwise_equal": true,
+        "compared_elements": 698449920,
+        "output_bytes": 1396899840,
+        "passed": true
+      }
+    },
+    {
+      "order": "BA",
+      "index": 6,
+      "seed": 153420,
+      "inputs_unchanged": true,
+      "B": {
+        "live_before": 1747263488,
+        "max_allocated": 3200793088,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 1453529600,
+        "device_ms": 29.800020217895508,
+        "wall_ms": 33.385086338967085
+      },
+      "A": {
+        "live_before": 3144163840,
+        "max_allocated": 11527464448,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 8383300608,
+        "device_ms": 37.38999938964844,
+        "wall_ms": 37.639881018549204
+      },
+      "check": {
+        "differing_elements": 0,
+        "finite": true,
+        "bitwise_equal": true,
+        "compared_elements": 698449920,
+        "output_bytes": 1396899840,
+        "passed": true
+      }
+    },
+    {
+      "order": "AB",
+      "index": 7,
+      "seed": 153420,
+      "inputs_unchanged": true,
+      "A": {
+        "live_before": 1747263488,
+        "max_allocated": 10130564096,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 8383300608,
+        "device_ms": 37.385780334472656,
+        "wall_ms": 41.09751479700208
+      },
+      "B": {
+        "live_before": 3144163840,
+        "max_allocated": 4597693440,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 1453529600,
+        "device_ms": 29.871740341186523,
+        "wall_ms": 32.059694174677134
+      },
+      "check": {
+        "differing_elements": 0,
+        "finite": true,
+        "bitwise_equal": true,
+        "compared_elements": 698449920,
+        "output_bytes": 1396899840,
+        "passed": true
+      }
+    },
+    {
+      "order": "BA",
+      "index": 8,
+      "seed": 153420,
+      "inputs_unchanged": true,
+      "B": {
+        "live_before": 1747263488,
+        "max_allocated": 3200793088,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 1453529600,
+        "device_ms": 29.80742073059082,
+        "wall_ms": 33.59831403940916
+      },
+      "A": {
+        "live_before": 3144163840,
+        "max_allocated": 11527464448,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 8383300608,
+        "device_ms": 37.372581481933594,
+        "wall_ms": 38.16993115469813
+      },
+      "check": {
+        "differing_elements": 0,
+        "finite": true,
+        "bitwise_equal": true,
+        "compared_elements": 698449920,
+        "output_bytes": 1396899840,
+        "passed": true
+      }
+    },
+    {
+      "order": "AB",
+      "index": 9,
+      "seed": 153420,
+      "inputs_unchanged": true,
+      "A": {
+        "live_before": 1747263488,
+        "max_allocated": 10130564096,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 8383300608,
+        "device_ms": 37.3956413269043,
+        "wall_ms": 41.1055451259017
+      },
+      "B": {
+        "live_before": 3144163840,
+        "max_allocated": 4597693440,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 1453529600,
+        "device_ms": 29.89232063293457,
+        "wall_ms": 32.09601482376456
+      },
+      "check": {
+        "differing_elements": 0,
+        "finite": true,
+        "bitwise_equal": true,
+        "compared_elements": 698449920,
+        "output_bytes": 1396899840,
+        "passed": true
+      }
+    },
+    {
+      "order": "BA",
+      "index": 10,
+      "seed": 153420,
+      "inputs_unchanged": true,
+      "B": {
+        "live_before": 1747263488,
+        "max_allocated": 3200793088,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 1453529600,
+        "device_ms": 29.796520233154297,
+        "wall_ms": 33.47005881369114
+      },
+      "A": {
+        "live_before": 3144163840,
+        "max_allocated": 11527464448,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 8383300608,
+        "device_ms": 37.405181884765625,
+        "wall_ms": 38.40008098632097
+      },
+      "check": {
+        "differing_elements": 0,
+        "finite": true,
+        "bitwise_equal": true,
+        "compared_elements": 698449920,
+        "output_bytes": 1396899840,
+        "passed": true
+      }
+    },
+    {
+      "order": "AB",
+      "index": 11,
+      "seed": 153420,
+      "inputs_unchanged": true,
+      "A": {
+        "live_before": 1747263488,
+        "max_allocated": 10130564096,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 8383300608,
+        "device_ms": 37.38016128540039,
+        "wall_ms": 40.98609974607825
+      },
+      "B": {
+        "live_before": 3144163840,
+        "max_allocated": 4597693440,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 1453529600,
+        "device_ms": 29.8770809173584,
+        "wall_ms": 31.677369959652424
+      },
+      "check": {
+        "differing_elements": 0,
+        "finite": true,
+        "bitwise_equal": true,
+        "compared_elements": 698449920,
+        "output_bytes": 1396899840,
+        "passed": true
+      }
+    },
+    {
+      "order": "BA",
+      "index": 12,
+      "seed": 153420,
+      "inputs_unchanged": true,
+      "B": {
+        "live_before": 1747263488,
+        "max_allocated": 3200793088,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 1453529600,
+        "device_ms": 29.80813980102539,
+        "wall_ms": 33.37710537016392
+      },
+      "A": {
+        "live_before": 3144163840,
+        "max_allocated": 11527464448,
+        "reserved_before": 12582912000,
+        "max_reserved": 12582912000,
+        "peak_bytes": 8383300608,
+        "device_ms": 37.40066146850586,
+        "wall_ms": 39.90902891382575
+      },
+      "check": {
+        "differing_elements": 0,
+        "finite": true,
+        "bitwise_equal": true,
+        "compared_elements": 698449920,
+        "output_bytes": 1396899840,
+        "passed": true
+      }
+    }
+  ],
+  "role": "optimized",
+  "memory": {
+    "free": 65342144512,
+    "total": 65787658240,
+    "expected": 11525560480,
+    "needed": 13673044128,
+    "sufficient": true
+  },
+  "input_before": {
+    "sha256": "d60bc627d832ae915f0a2378cb391f51436f47029a0c815fc24770da51a65e05",
+    "bytes": 1747261600
+  },
+  "guard": {
+    "expected": {
+      "A": [
+        28420
+      ],
+      "B": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        4
+      ]
+    },
+    "observed": {
+      "A": [
+        28420
+      ],
+      "B": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        4
+      ]
+    },
+    "matched": true
+  },
+  "input_after": {
+    "sha256": "d60bc627d832ae915f0a2378cb391f51436f47029a0c815fc24770da51a65e05",
+    "bytes": 1747261600
+  },
+  "medians": {
+    "peak_bytes": {
+      "A": 8383300608.0,
+      "B": 1453529600.0,
+      "reduction_pct": 82.66160706902328,
+      "wins": 12,
+      "paired_median_A_over_B": 5.76754722298053,
+      "AB_median_A_over_B": 5.76754722298053,
+      "BA_median_A_over_B": 5.76754722298053
+    },
+    "device_ms": {
+      "A": 37.3926887512207,
+      "B": 29.83891010284424,
+      "reduction_pct": 20.201218207743533,
+      "wins": 12,
+      "paired_median_A_over_B": 1.2531520783752965,
+      "AB_median_A_over_B": 1.2512025190935412,
+      "BA_median_A_over_B": 1.2547728339273858
+    },
+    "wall_ms": {
+      "A": 40.61860637739301,
+      "B": 32.1072603110224,
+      "reduction_pct": 20.954303521126572,
+      "wins": 12,
+      "paired_median_A_over_B": 1.2813057950193418,
+      "AB_median_A_over_B": 1.2835084592470951,
+      "BA_median_A_over_B": 1.1416816751769603
+    }
+  },
+  "gates": {
+    "expected_dispatch": true,
+    "all_warmups_exact": true,
+    "all_measured_exact": true,
+    "inputs_unchanged": true,
+    "peak_covers_output": true,
+    "peak_reduction_at_least_70pct": true,
+    "device_nonregression": true,
+    "wall_nonregression": true
+  },
+  "failed": []
+}
