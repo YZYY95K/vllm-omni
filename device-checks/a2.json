@@ -1,0 +1,154 @@
+{
+  "device": {
+    "commit": "d82d17ebdf86aa71375aefdb8079eb07d59964ab",
+    "torch": "2.9.0+cpu",
+    "torch_npu": "2.9.0",
+    "pytest": "8.4.2",
+    "time": "2026-12-30T11:45:09Z",
+    "device": 0,
+    "device_name": "Ascend910B4",
+    "count": 1
+  },
+  "git": {
+    "tests/diffusion/models/magi2/test_magi2_npu.py": "98aba617ba2080499bc2861a777587c8edf6a851",
+    "tests/helpers/mark.py": "2b10baeecd8a88caf8aa87427b8592ad9aa266d3",
+    "pyproject.toml": "7f08301492b7bfe8dbe95a9805ac4e3d4f8ae090"
+  },
+  "observations": [
+    {
+      "selector": "A2",
+      "reports": {
+        "setup": "passed",
+        "call": "skipped",
+        "teardown": "passed"
+      },
+      "lines": [
+        47,
+        48,
+        49
+      ],
+      "names": [
+        "Ascend910B4"
+      ],
+      "selected": [
+        "tests/diffusion/models/magi2/test_magi2_npu.py::test_base_a3_mhc_post_chunking"
+      ],
+      "marks": [
+        "A2",
+        "A3",
+        "A5",
+        "cards_1",
+        "core_model",
+        "diffusion",
+        "npu"
+      ],
+      "skip_reason": "Skipped: MAGI-2 mHC post chunking requires Ascend A3, got Ascend910B4",
+      "pytest_rc": 0
+    },
+    {
+      "selector": "A3",
+      "reports": {
+        "setup": "passed",
+        "call": "skipped",
+        "teardown": "passed"
+      },
+      "lines": [
+        47,
+        48,
+        49
+      ],
+      "names": [
+        "Ascend910B4"
+      ],
+      "selected": [
+        "tests/diffusion/models/magi2/test_magi2_npu.py::test_base_a3_mhc_post_chunking"
+      ],
+      "marks": [
+        "A2",
+        "A3",
+        "A5",
+        "cards_1",
+        "core_model",
+        "diffusion",
+        "npu"
+      ],
+      "skip_reason": "Skipped: MAGI-2 mHC post chunking requires Ascend A3, got Ascend910B4",
+      "pytest_rc": 0
+    },
+    {
+      "selector": "A5",
+      "reports": {
+        "setup": "passed",
+        "call": "skipped",
+        "teardown": "passed"
+      },
+      "lines": [
+        47,
+        48,
+        49
+      ],
+      "names": [
+        "Ascend910B4"
+      ],
+      "selected": [
+        "tests/diffusion/models/magi2/test_magi2_npu.py::test_base_a3_mhc_post_chunking"
+      ],
+      "marks": [
+        "A2",
+        "A3",
+        "A5",
+        "cards_1",
+        "core_model",
+        "diffusion",
+        "npu"
+      ],
+      "skip_reason": "Skipped: MAGI-2 mHC post chunking requires Ascend A3, got Ascend910B4",
+      "pytest_rc": 0
+    }
+  ],
+  "final": {
+    "commit": "d82d17ebdf86aa71375aefdb8079eb07d59964ab",
+    "torch": "2.9.0+cpu",
+    "torch_npu": "2.9.0",
+    "pytest": "8.4.2",
+    "time": "2026-12-30T11:45:09Z",
+    "device": 0,
+    "device_name": "Ascend910B4",
+    "count": 1,
+    "selectors": [
+      "A2",
+      "A3",
+      "A5"
+    ],
+    "lines": [
+      [
+        47,
+        48,
+        49
+      ],
+      [
+        47,
+        48,
+        49
+      ],
+      [
+        47,
+        48,
+        49
+      ]
+    ],
+    "name_queries": [
+      [
+        "Ascend910B4"
+      ],
+      [
+        "Ascend910B4"
+      ],
+      [
+        "Ascend910B4"
+      ]
+    ],
+    "original_torch": true
+  },
+  "scope": "Same A2 device under three pytest expressions. The complete test file, marker definitions and pyproject.toml match the Git objects. --noconftest. Inactive model imports use placeholders. No model weights or A3 calculations. Test qualification only."
+}

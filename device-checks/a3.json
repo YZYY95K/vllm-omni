@@ -1,0 +1,434 @@
+{
+  "head": "d82d17ebdf86aa71375aefdb8079eb07d59964ab",
+  "tree": "86d3971e92027e15480cef8ee179eca2ee34e4d1",
+  "status": "complete",
+  "selected": [
+    {
+      "node": "tests/diffusion/models/magi2/test_magi2_npu.py::test_base_a3_mhc_post_chunking",
+      "marks": [
+        "A2",
+        "A3",
+        "A5",
+        "cards_1",
+        "cards_1",
+        "cards_1",
+        "core_model",
+        "diffusion",
+        "npu",
+        "npu",
+        "npu"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "rows": 8191,
+      "chunks": [],
+      "seed": 20269421,
+      "inputs": [
+        "e4c9ff02459ced5ba8d1bd047e9230dbf4fa2f05524ea426b977916839e68a71",
+        "a46ffdfa0062892b18accdba702012b98c6056a298bf665d9ef1c903d53f05b4",
+        "c379ae48d326623f3fd9adbacfc87fc139e0d9ed6184b2c93f6ee2a260f44252",
+        "adc5d8ae5f5ab0f3b1adfa44fb83c50a43bbe088d8c7f7cbecb91d771c02a5f7"
+      ],
+      "expected": "ff23d23eafac4dd3acbc9f255a8105f3da4af1a6a9a6a6273f0105528017c905",
+      "actual": "ff23d23eafac4dd3acbc9f255a8105f3da4af1a6a9a6a6273f0105528017c905",
+      "different_bf16": 0,
+      "finite": true
+    },
+    {
+      "rows": 8192,
+      "chunks": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256
+      ],
+      "seed": 20269422,
+      "inputs": [
+        "c8d846f9c973d7f68dc9e2a3180eb53bc0d88ffbde51dfef7a7d8957231cd204",
+        "94f9a1028190ca309240ed2686539d99d0b5604d105c618ba78bf3c744f65e51",
+        "ab096093410048c82b5745f0d475a2e8ba8701f0ae31b8018eb134271dec2b24",
+        "c289900fe8400614d3d21124da43aba20a0cfe61623087c388d71b56c1b3b576"
+      ],
+      "expected": "1cd1361726b1cd7f9aeaaea3ff7f8925a23773e7e647146a930d487641908924",
+      "actual": "1cd1361726b1cd7f9aeaaea3ff7f8925a23773e7e647146a930d487641908924",
+      "different_bf16": 0,
+      "finite": true
+    },
+    {
+      "rows": 8193,
+      "chunks": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        1
+      ],
+      "seed": 20269423,
+      "inputs": [
+        "aa4d3b7d1975e9f808e48f8c1acae62db9b7edf66334a5819a7e9f628a6710dd",
+        "7941b3ec19afb8b7ab9b12769b010960b05e9f642738c9fd96a27cf2d6ef0a10",
+        "c030c5c80b512b25c0d18b9fed134f149243dc3081706469d33b20e11f077912",
+        "6d67e9a0596c81fd178e88f3c747391080391ae740a581d6da57215007d7c0e0"
+      ],
+      "expected": "791f2c8dc647b6f4643e84a01c30d817127bcfa2d4f181458e855b5ad08492cc",
+      "actual": "791f2c8dc647b6f4643e84a01c30d817127bcfa2d4f181458e855b5ad08492cc",
+      "different_bf16": 0,
+      "finite": true
+    },
+    {
+      "rows": 28420,
+      "chunks": [
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        4
+      ],
+      "seed": 20289650,
+      "inputs": [
+        "ea2cb3e36fd3a240a50434426b1eb1ae705a2fd07bc7859d45031bb1fc43a7e6",
+        "07d03ff7c9b2c1b2b4ff116620cc23923a13e42935d3913dffc88736bae9bb29",
+        "bf718eb1379ce4873d4379664bcfb7bdc53c26b9c71d8ff503874bce63994cf7",
+        "aced656b59156a67e947cdf345b24aaf3b979e35d440487345cbc0043ae85f1a"
+      ],
+      "expected": "05d4af82aa7ca5e724e0bed52db17fc005c0c1caa1f5a84c3a472c5aa149d0e2",
+      "actual": "05d4af82aa7ca5e724e0bed52db17fc005c0c1caa1f5a84c3a472c5aa149d0e2",
+      "different_bf16": 0,
+      "finite": true
+    }
+  ],
+  "adapters": [
+    "vllm",
+    "vllm.logger",
+    "vllm.triton_utils",
+    "vllm_omni",
+    "vllm_omni.platforms",
+    "vllm_omni.diffusion",
+    "vllm_omni.diffusion.models",
+    "vllm_omni.diffusion.attention",
+    "vllm_omni.diffusion.attention.backends",
+    "vllm_omni.diffusion.layers",
+    "vllm_omni.diffusion.attention.backends.abstract",
+    "vllm_omni.diffusion.attention.layer",
+    "vllm_omni.diffusion.layers.swiglu7",
+    "vllm_omni.diffusion.layers.rope",
+    "vllm_omni.diffusion.layers.mhc"
+  ],
+  "source": {
+    "vllm_omni/diffusion/models/magi2/modeling.py": "00921bb288cb30b5f3d454aaa218858b5c424c2002d4dde26a589d7bb2390215",
+    "tests/helpers/mark.py": "cabe40c2341c672e47af6ac418086dd4119fd0d850a1aa70e875e75d643c0206",
+    "vllm_omni/platforms/npu/__init__.py": "e8bf869c95f7ddada1b98cf678157ae77a431517058e451178968ecd5319ffc3",
+    "vllm_omni/diffusion/models/magi2/layers/npu/mhc_kernels.py": "f0eeb59b696d46e057821159a5b6ce526a4d36285ef97227e6bf752cc1885948",
+    "tests/diffusion/models/magi2/test_magi2_npu.py": "5557067fd42c454a97859c94b06fba6e281ec1bd3dc2606220fb107af8c5dc24",
+    "pyproject.toml": "4e8e0291084ee0c978409a06576c7bd20ae5c215847a521e8800f1c25f92b5b1"
+  },
+  "started": "2026-12-30T13:15:04Z",
+  "archive": "7fdb356bd9aec8c08e626d00cd5522767200bfdb69fd6cd8faad62014bd1f099",
+  "driver": "7a16f58d3a4110a128e67ea41f14b587b81281d7c9ad00506943fa24b2d66444",
+  "allocation": {
+    "mapped_chips": 2,
+    "package_idle": true,
+    "health": [
+      "OK",
+      "OK"
+    ]
+  },
+  "driver_header": "npu-smi 25.5.5                   Version: 25.5.5",
+  "chip": "Ascend910_9362",
+  "torch": "2.7.1+cpu",
+  "torch_npu": "2.7.1.post4",
+  "pytest": "8.3.2",
+  "python": "3.11.4 (main, Sep  9 2026, 06:56:34) [GCC 9.4.0]",
+  "logical": 0,
+  "triton": "3.2.0",
+  "test_call": "passed",
+  "pytest_rc": 0,
+  "pytest_checks": [
+    {
+      "rows": 8,
+      "expected": [
+        8
+      ],
+      "name": "Ascend910_9362",
+      "original": true
+    },
+    {
+      "rows": 9,
+      "expected": [
+        8,
+        1
+      ],
+      "name": "Ascend910_9362",
+      "original": true
+    },
+    {
+      "rows": 16,
+      "expected": [
+        8,
+        8
+      ],
+      "name": "Ascend910_9362",
+      "original": true
+    },
+    {
+      "rows": 17,
+      "expected": [
+        8,
+        8,
+        1
+      ],
+      "name": "Ascend910_9362",
+      "original": true
+    },
+    {
+      "rows": 17,
+      "expected": [
+        17
+      ],
+      "name": "Ascend910_9362",
+      "original": true
+    },
+    {
+      "rows": 17,
+      "expected": [
+        17
+      ],
+      "name": "Ascend910_9362",
+      "original": true
+    },
+    {
+      "rows": 17,
+      "expected": [
+        17
+      ],
+      "name": "Ascend910_9362",
+      "original": true
+    },
+    {
+      "rows": 17,
+      "expected": [
+        17
+      ],
+      "name": "Ascend910_9362",
+      "original": true
+    },
+    {
+      "rows": 17,
+      "expected": [
+        17
+      ],
+      "name": "Ascend910_9362",
+      "original": true
+    },
+    {
+      "rows": 17,
+      "expected": [
+        17
+      ],
+      "name": "Ascend910_9362",
+      "original": true
+    },
+    {
+      "rows": 17,
+      "expected": [
+        17
+      ],
+      "name": "Ascend910_9362",
+      "original": true
+    },
+    {
+      "rows": 17,
+      "expected": [
+        8,
+        8,
+        1
+      ],
+      "name": "Ascend910_9362",
+      "original": false
+    },
+    {
+      "rows": 17,
+      "expected": [
+        8,
+        8,
+        1
+      ],
+      "name": "Ascend910C",
+      "original": false
+    },
+    {
+      "rows": 17,
+      "expected": [
+        17
+      ],
+      "name": "Ascend910B3",
+      "original": false
+    }
+  ],
+  "ended": "2026-12-30T13:15:45Z"
+}
