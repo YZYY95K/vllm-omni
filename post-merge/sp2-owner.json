@@ -1,0 +1,33 @@
+{
+  "head": "abcf483fc84e87ab4db29ca1a8167c593397d569",
+  "tree": "10d3ccb870ae34851af25c8459075934922bd97d",
+  "status": "complete",
+  "selected": [],
+  "checks": [],
+  "adapters": [],
+  "source": {},
+  "started": "2027-01-01T03:39:58Z",
+  "archive": "964a787d29355ecc437e91e1c24e50eb0b8b97effa429777d2e3363ea84376da",
+  "driver": "9e6e0bc599f56172b376858f11963d71f989efa477d63226fa8188ea1289fd33",
+  "base": "988fd0d986a03cef800f85d28f768824c781265b",
+  "objects": {
+    "A": "28a40f57935b723b943929edfcf0e34cc7d03fae",
+    "B": "43e58d7dfa762059fd6e5a37b2efe1fd14361b87"
+  },
+  "baseline_archive": "74eea49a73161332e046dceac215b050ab9e7d84375a879a9d5199de01bc5807",
+  "factor_sha": {
+    "A": "1d3c823de255dd1bc5a993eefceddc708e08a073551615b469c40f5afe46ed7f",
+    "B": "84ee3c149692a05220f546c1136ae724732dc88396231bf18f73eeedc0ff5c41"
+  },
+  "sp2_driver": "9c80a9fbc74a517cb2bf2d9bfda7f007d20e292c122d03f91a1ad466ad1cf7bb",
+  "allocation": {
+    "mapped_chips": 2,
+    "package_idle": true,
+    "health": [
+      "OK",
+      "OK"
+    ]
+  },
+  "driver_header": "npu-smi 25.5.5                   Version: 25.5.5",
+  "end": "2027-01-01T03:41:44Z"
+}

@@ -1,0 +1,2042 @@
+{
+  "head": "abcf483fc84e87ab4db29ca1a8167c593397d569",
+  "tree": "10d3ccb870ae34851af25c8459075934922bd97d",
+  "status": "complete",
+  "selected": [],
+  "checks": [],
+  "adapters": [
+    "vllm",
+    "vllm.logger",
+    "vllm.triton_utils",
+    "vllm_omni",
+    "vllm_omni.platforms",
+    "vllm_omni.diffusion",
+    "vllm_omni.diffusion.models",
+    "vllm_omni.diffusion.attention",
+    "vllm_omni.diffusion.attention.backends",
+    "vllm_omni.diffusion.layers",
+    "vllm_omni.diffusion.attention.backends.abstract",
+    "vllm_omni.diffusion.attention.layer",
+    "vllm_omni.diffusion.layers.swiglu7",
+    "vllm_omni.diffusion.layers.rope",
+    "vllm_omni.diffusion.layers.mhc",
+    "vllm_omni.diffusion.distributed",
+    "vllm_omni.diffusion.distributed.mh_moe_head_groups"
+  ],
+  "source": {
+    "vllm_omni/diffusion/models/magi2/modeling.py": "84ee3c149692a05220f546c1136ae724732dc88396231bf18f73eeedc0ff5c41",
+    "tests/helpers/mark.py": "cabe40c2341c672e47af6ac418086dd4119fd0d850a1aa70e875e75d643c0206",
+    "vllm_omni/platforms/npu/__init__.py": "e8bf869c95f7ddada1b98cf678157ae77a431517058e451178968ecd5319ffc3",
+    "vllm_omni/diffusion/models/magi2/layers/npu/mhc_kernels.py": "f0eeb59b696d46e057821159a5b6ce526a4d36285ef97227e6bf752cc1885948",
+    "tests/diffusion/models/magi2/test_magi2_npu.py": "093faa8b83646ee11f8d4d6f81f6be298dd6758710c045672e946c00c56808cc",
+    "pyproject.toml": "4e8e0291084ee0c978409a06576c7bd20ae5c215847a521e8800f1c25f92b5b1"
+  },
+  "started": "2027-01-01T03:40:05Z",
+  "archive": "964a787d29355ecc437e91e1c24e50eb0b8b97effa429777d2e3363ea84376da",
+  "driver": "9e6e0bc599f56172b376858f11963d71f989efa477d63226fa8188ea1289fd33",
+  "base": "988fd0d986a03cef800f85d28f768824c781265b",
+  "objects": {
+    "A": "28a40f57935b723b943929edfcf0e34cc7d03fae",
+    "B": "43e58d7dfa762059fd6e5a37b2efe1fd14361b87"
+  },
+  "baseline_archive": "74eea49a73161332e046dceac215b050ab9e7d84375a879a9d5199de01bc5807",
+  "factor_sha": {
+    "A": "1d3c823de255dd1bc5a993eefceddc708e08a073551615b469c40f5afe46ed7f",
+    "B": "84ee3c149692a05220f546c1136ae724732dc88396231bf18f73eeedc0ff5c41"
+  },
+  "sp2_driver": "9c80a9fbc74a517cb2bf2d9bfda7f007d20e292c122d03f91a1ad466ad1cf7bb",
+  "rank": 0,
+  "logical_device": "npu:0",
+  "chip": "Ascend910_9362",
+  "free": 65330900992,
+  "torch": "2.7.1+cpu",
+  "torch_npu": "2.7.1.post4",
+  "python": "3.11.4 (main, Sep  9 2026, 06:56:34) [GCC 9.4.0]",
+  "runs": [
+    {
+      "tokens": 16382,
+      "local": 8191,
+      "rank": 0,
+      "input": "d52e9d8af64ee298ec07de359cd47ac1e2002e2dd7cd753aa747fcf260829298",
+      "local_s": "45214a919c335745d0659176fa67c556d1b6d86c623713b80e38e7797f7c401d",
+      "sizes": [
+        8191,
+        8191
+      ],
+      "counts": [
+        8191,
+        0,
+        0
+      ],
+      "before": [
+        "45214a919c335745d0659176fa67c556d1b6d86c623713b80e38e7797f7c401d",
+        "40101fc7aba9c3bc1970ef99edf22ae7181f0363825bcc3199058024e53a352d",
+        "63faca635270bbf55cfd3296ccd61066f50b5e92f7c213a2087aeb1c76368e32",
+        "243c8c26d73c53fdde96c127a1193639b03c9b9f5939d0fc2fd2800328ca1479"
+      ],
+      "base_ops": [
+        [
+          "tn,tc->tnc",
+          8191,
+          8191
+        ],
+        [
+          "tij,tjc->tic",
+          8191,
+          8191
+        ]
+      ],
+      "head_ops": [
+        [
+          "tn,tc->tnc",
+          8191,
+          8191
+        ],
+        [
+          "tij,tjc->tic",
+          8191,
+          8191
+        ]
+      ],
+      "compared": 402604032,
+      "local_hash": "fc7988561d8737b0764a1425f500f2f8f0daf2c4a0494d94304a9d971a976add",
+      "global_compared": 805208064,
+      "global_hash": "e7ecf55f534acfd8589e996eb4575231f4a8f668645e879ac38eca52918e6b1a",
+      "own_gather": "fc7988561d8737b0764a1425f500f2f8f0daf2c4a0494d94304a9d971a976add",
+      "vs_unpartitioned_bytes": 805208064,
+      "combined_equal": true,
+      "after": [
+        "45214a919c335745d0659176fa67c556d1b6d86c623713b80e38e7797f7c401d",
+        "40101fc7aba9c3bc1970ef99edf22ae7181f0363825bcc3199058024e53a352d",
+        "63faca635270bbf55cfd3296ccd61066f50b5e92f7c213a2087aeb1c76368e32",
+        "243c8c26d73c53fdde96c127a1193639b03c9b9f5939d0fc2fd2800328ca1479"
+      ]
+    },
+    {
+      "tokens": 16384,
+      "local": 8192,
+      "rank": 0,
+      "input": "340c6d630113f7db452ca324873164a2b6a1acafb285fe9db938d72abe1932c7",
+      "local_s": "284218fc034d1ec74f7fd0430285452fc998314e79ee7b2efc3c7db002878c2a",
+      "sizes": [
+        8192,
+        8192
+      ],
+      "counts": [
+        8192,
+        0,
+        0
+      ],
+      "before": [
+        "284218fc034d1ec74f7fd0430285452fc998314e79ee7b2efc3c7db002878c2a",
+        "12892426b18272f00be0fe69c05c2d6d7da0250aed96fae36a0422caf268209b",
+        "a07746330bd0b5396684b5b4e9df9e0206eadde0510ad144c8bb850356e356eb",
+        "821388c60d56a19836c638c55a08c2f817f5c293302d31b4cce50a968d5639b4"
+      ],
+      "base_ops": [
+        [
+          "tn,tc->tnc",
+          8192,
+          8192
+        ],
+        [
+          "tij,tjc->tic",
+          8192,
+          8192
+        ]
+      ],
+      "head_ops": [
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ]
+      ],
+      "compared": 402653184,
+      "local_hash": "278179c55ffc9554dc35bbc49238db5a99de669975bf560261381b0ec9a81370",
+      "global_compared": 805306368,
+      "global_hash": "50d3876b378f57a37bd574a43415e25c69cc068d5b7529f643da35aaaa410064",
+      "own_gather": "278179c55ffc9554dc35bbc49238db5a99de669975bf560261381b0ec9a81370",
+      "vs_unpartitioned_bytes": 805306368,
+      "combined_equal": true,
+      "after": [
+        "284218fc034d1ec74f7fd0430285452fc998314e79ee7b2efc3c7db002878c2a",
+        "12892426b18272f00be0fe69c05c2d6d7da0250aed96fae36a0422caf268209b",
+        "a07746330bd0b5396684b5b4e9df9e0206eadde0510ad144c8bb850356e356eb",
+        "821388c60d56a19836c638c55a08c2f817f5c293302d31b4cce50a968d5639b4"
+      ]
+    },
+    {
+      "tokens": 16386,
+      "local": 8193,
+      "rank": 0,
+      "input": "cfea15ba676f2ec9b61f12ad2ba25bdb317710fd11bcd13e3156fbe2865d874c",
+      "local_s": "44c389df4120ecbaf9be789f6539e6e7acc778568e85523d835e91094df05183",
+      "sizes": [
+        8193,
+        8193
+      ],
+      "counts": [
+        8193,
+        0,
+        0
+      ],
+      "before": [
+        "44c389df4120ecbaf9be789f6539e6e7acc778568e85523d835e91094df05183",
+        "e8a52daed52bea81f12ad9edbf5afbe2d58344b798647cd39fa3561c6579a3aa",
+        "1d165d5b289e1d4dff84e1766877fa478dd677a62fed3988259ce4d6253b058f",
+        "1075937a48ac7b44dfc09378e7cd2469886d6665d877ae86cdafcdc5f7087345"
+      ],
+      "base_ops": [
+        [
+          "tn,tc->tnc",
+          8193,
+          8193
+        ],
+        [
+          "tij,tjc->tic",
+          8193,
+          8193
+        ]
+      ],
+      "head_ops": [
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          1,
+          1
+        ],
+        [
+          "tn,tc->tnc",
+          1,
+          1
+        ]
+      ],
+      "compared": 402702336,
+      "local_hash": "04323ff2c41ab6d8d62b6e12e43cf8deccc5cf7f7b313116aaca421e66889ff7",
+      "global_compared": 805404672,
+      "global_hash": "ef058819f15e0fdec477111c33d7db4a2c9774e7bd83ab6c1af5672c2f1a5ea9",
+      "own_gather": "04323ff2c41ab6d8d62b6e12e43cf8deccc5cf7f7b313116aaca421e66889ff7",
+      "vs_unpartitioned_bytes": 805404672,
+      "combined_equal": true,
+      "after": [
+        "44c389df4120ecbaf9be789f6539e6e7acc778568e85523d835e91094df05183",
+        "e8a52daed52bea81f12ad9edbf5afbe2d58344b798647cd39fa3561c6579a3aa",
+        "1d165d5b289e1d4dff84e1766877fa478dd677a62fed3988259ce4d6253b058f",
+        "1075937a48ac7b44dfc09378e7cd2469886d6665d877ae86cdafcdc5f7087345"
+      ]
+    },
+    {
+      "tokens": 28420,
+      "local": 14210,
+      "rank": 0,
+      "input": "53cd3f76a0118dd8b1f00fffc87411eb85c85fa4f7bd2d6a07630ab7c735a056",
+      "local_s": "29e236babe23b4fb69d346e7ce67b0ac65d4f3ac7e4a1a493dd3eb5e653ca14a",
+      "sizes": [
+        14210,
+        14210
+      ],
+      "counts": [
+        14210,
+        0,
+        0
+      ],
+      "before": [
+        "29e236babe23b4fb69d346e7ce67b0ac65d4f3ac7e4a1a493dd3eb5e653ca14a",
+        "1e1fcc352283eb496a43047f1feac2d4def73850950386d9563671cc8af2215a",
+        "dd6247e0eed151520d974670573428168a871bb7327ba2a87653b4d8855aab84",
+        "90b05ecbb6480e0ae44cc194aafd0769d63eb41e6ebe38e957856fc00013e2d2"
+      ],
+      "base_ops": [
+        [
+          "tn,tc->tnc",
+          14210,
+          14210
+        ],
+        [
+          "tij,tjc->tic",
+          14210,
+          14210
+        ]
+      ],
+      "head_ops": [
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          256,
+          256
+        ],
+        [
+          "tn,tc->tnc",
+          256,
+          256
+        ],
+        [
+          "tij,tjc->tic",
+          130,
+          130
+        ],
+        [
+          "tn,tc->tnc",
+          130,
+          130
+        ]
+      ],
+      "compared": 698449920,
+      "local_hash": "ee9c23eb7252d1bcc54152fe34dd3efd88e952420774aab25a6502f9b66843eb",
+      "global_compared": 1396899840,
+      "global_hash": "0d9228328cea426bebaac2db05eb6917224468a57b0cec64c5ebd9afd8991873",
+      "own_gather": "ee9c23eb7252d1bcc54152fe34dd3efd88e952420774aab25a6502f9b66843eb",
+      "vs_unpartitioned_bytes": 1396899840,
+      "combined_equal": true,
+      "after": [
+        "29e236babe23b4fb69d346e7ce67b0ac65d4f3ac7e4a1a493dd3eb5e653ca14a",
+        "1e1fcc352283eb496a43047f1feac2d4def73850950386d9563671cc8af2215a",
+        "dd6247e0eed151520d974670573428168a871bb7327ba2a87653b4d8855aab84",
+        "90b05ecbb6480e0ae44cc194aafd0769d63eb41e6ebe38e957856fc00013e2d2"
+      ]
+    }
+  ],
+  "guards": [
+    {
+      "name": "broadcast-one-gate-row",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          8193,
+          6144
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          8193,
+          4,
+          4
+        ]
+      ],
+      "dtypes": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16"
+      ],
+      "steps": [
+        [
+          "tn,tc->tnc",
+          1,
+          8193
+        ],
+        [
+          "tij,tjc->tic",
+          8193,
+          8193
+        ]
+      ],
+      "bytes_compared": 402702336,
+      "differing_bytes": 0,
+      "output_sha": "2419b64c21b41c44ac8dd39369357d4e3854057a5f37f437e1a1e7308eda3829"
+    },
+    {
+      "name": "broadcast-one-gate-stream",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          8193,
+          6144
+        ],
+        [
+          8193,
+          1
+        ],
+        [
+          8193,
+          4,
+          4
+        ]
+      ],
+      "dtypes": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16"
+      ],
+      "steps": [
+        [
+          "tn,tc->tnc",
+          8193,
+          8193
+        ],
+        [
+          "tij,tjc->tic",
+          8193,
+          8193
+        ]
+      ],
+      "bytes_compared": 402702336,
+      "differing_bytes": 0,
+      "output_sha": "c5b75b47d1f2c9b232eed13fe627f58fdff1a8f29ba1aeac7e79e8ba4e8549d6"
+    },
+    {
+      "name": "broadcast-one-branch-row",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          1,
+          6144
+        ],
+        [
+          8193,
+          4
+        ],
+        [
+          8193,
+          4,
+          4
+        ]
+      ],
+      "dtypes": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16"
+      ],
+      "steps": [
+        [
+          "tn,tc->tnc",
+          8193,
+          1
+        ],
+        [
+          "tij,tjc->tic",
+          8193,
+          8193
+        ]
+      ],
+      "bytes_compared": 402702336,
+      "differing_bytes": 0,
+      "output_sha": "17e298280f0a0b90f3c22754255f55de33ea0dd6fa165e32cd4ec1de65f27699"
+    },
+    {
+      "name": "broadcast-one-residual-row",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          8193,
+          6144
+        ],
+        [
+          8193,
+          4
+        ],
+        [
+          1,
+          4,
+          4
+        ]
+      ],
+      "dtypes": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16"
+      ],
+      "steps": [
+        [
+          "tn,tc->tnc",
+          8193,
+          8193
+        ],
+        [
+          "tij,tjc->tic",
+          1,
+          8193
+        ]
+      ],
+      "bytes_compared": 402702336,
+      "differing_bytes": 0,
+      "output_sha": "16d5289463004ab6c18380121f7e94883598f7832cb35fc0f111bd1b2f10cb43"
+    },
+    {
+      "name": "one-residual-destination",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          8193,
+          6144
+        ],
+        [
+          8193,
+          4
+        ],
+        [
+          8193,
+          1,
+          4
+        ]
+      ],
+      "dtypes": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16"
+      ],
+      "steps": [
+        [
+          "tn,tc->tnc",
+          8193,
+          8193
+        ],
+        [
+          "tij,tjc->tic",
+          8193,
+          8193
+        ]
+      ],
+      "bytes_compared": 402702336,
+      "differing_bytes": 0,
+      "output_sha": "d9152941f11a5800a5c2a45282784a3134450acb4f298dc4b5a3d020d748af69"
+    },
+    {
+      "name": "one-residual-destination-view",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          8193,
+          6144
+        ],
+        [
+          8193,
+          4
+        ],
+        [
+          8193,
+          1,
+          4
+        ]
+      ],
+      "dtypes": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16"
+      ],
+      "steps": [
+        [
+          "tn,tc->tnc",
+          8193,
+          8193
+        ],
+        [
+          "tij,tjc->tic",
+          8193,
+          8193
+        ]
+      ],
+      "bytes_compared": 402702336,
+      "differing_bytes": 0,
+      "output_sha": "d9152941f11a5800a5c2a45282784a3134450acb4f298dc4b5a3d020d748af69"
+    },
+    {
+      "name": "only-branch-fp32",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          8193,
+          6144
+        ],
+        [
+          8193,
+          4
+        ],
+        [
+          8193,
+          4,
+          4
+        ]
+      ],
+      "dtypes": [
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.bfloat16",
+        "torch.bfloat16"
+      ],
+      "steps": [
+        [
+          "tn,tc->tnc",
+          8193,
+          8193
+        ],
+        [
+          "tij,tjc->tic",
+          8193,
+          8193
+        ]
+      ],
+      "bytes_compared": 402702336,
+      "differing_bytes": 0,
+      "output_sha": "04323ff2c41ab6d8d62b6e12e43cf8deccc5cf7f7b313116aaca421e66889ff7"
+    },
+    {
+      "name": "only-gate-fp32",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          8193,
+          6144
+        ],
+        [
+          8193,
+          4
+        ],
+        [
+          8193,
+          4,
+          4
+        ]
+      ],
+      "dtypes": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.float32",
+        "torch.bfloat16"
+      ],
+      "steps": [
+        [
+          "tn,tc->tnc",
+          8193,
+          8193
+        ],
+        [
+          "tij,tjc->tic",
+          8193,
+          8193
+        ]
+      ],
+      "bytes_compared": 402702336,
+      "differing_bytes": 0,
+      "output_sha": "04323ff2c41ab6d8d62b6e12e43cf8deccc5cf7f7b313116aaca421e66889ff7"
+    },
+    {
+      "name": "only-residual-fp32",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          8193,
+          6144
+        ],
+        [
+          8193,
+          4
+        ],
+        [
+          8193,
+          4,
+          4
+        ]
+      ],
+      "dtypes": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.float32"
+      ],
+      "steps": [
+        [
+          "tn,tc->tnc",
+          8193,
+          8193
+        ],
+        [
+          "tij,tjc->tic",
+          8193,
+          8193
+        ]
+      ],
+      "bytes_compared": 402702336,
+      "differing_bytes": 0,
+      "output_sha": "04323ff2c41ab6d8d62b6e12e43cf8deccc5cf7f7b313116aaca421e66889ff7"
+    },
+    {
+      "name": "only-streams-fp32",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          8193,
+          6144
+        ],
+        [
+          8193,
+          4
+        ],
+        [
+          8193,
+          4,
+          4
+        ]
+      ],
+      "dtypes": [
+        "torch.float32",
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16"
+      ],
+      "steps": [
+        [
+          "tn,tc->tnc",
+          8193,
+          8193
+        ],
+        [
+          "tij,tjc->tic",
+          8193,
+          8193
+        ]
+      ],
+      "bytes_compared": 805404672,
+      "differing_bytes": 0,
+      "output_sha": "3e7537a83813a6f2dc9c9b482c02359b8a70f58c93813b759f2376f9c340f741"
+    },
+    {
+      "name": "all-fp16",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          8193,
+          6144
+        ],
+        [
+          8193,
+          4
+        ],
+        [
+          8193,
+          4,
+          4
+        ]
+      ],
+      "dtypes": [
+        "torch.float16",
+        "torch.float16",
+        "torch.float16",
+        "torch.float16"
+      ],
+      "steps": [
+        [
+          "tn,tc->tnc",
+          8193,
+          8193
+        ],
+        [
+          "tij,tjc->tic",
+          8193,
+          8193
+        ]
+      ],
+      "bytes_compared": 402702336,
+      "differing_bytes": 0,
+      "output_sha": "5a71b6d8345e4eaa8b59b0104316eeccb2053e87f0ca0926e71fb35b66720a84"
+    },
+    {
+      "name": "all-fp32",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          8193,
+          6144
+        ],
+        [
+          8193,
+          4
+        ],
+        [
+          8193,
+          4,
+          4
+        ]
+      ],
+      "dtypes": [
+        "torch.float32",
+        "torch.float32",
+        "torch.float32",
+        "torch.float32"
+      ],
+      "steps": [
+        [
+          "tn,tc->tnc",
+          8193,
+          8193
+        ],
+        [
+          "tij,tjc->tic",
+          8193,
+          8193
+        ]
+      ],
+      "bytes_compared": 805404672,
+      "differing_bytes": 0,
+      "output_sha": "3e7537a83813a6f2dc9c9b482c02359b8a70f58c93813b759f2376f9c340f741"
+    }
+  ],
+  "triton": "3.2.0",
+  "post": {
+    "A": "fec7a807ba106b82f3e2d108740eafc9bc36e0a5d1ae5f33127c5a726a35cbdb",
+    "B": "1c58b22529353c54b632c395bd37a74e225fac02e7c6bcf12099f7d942a567e4"
+  },
+  "pre": {
+    "A": "0aad6dd727342a7684e886213724d2076caeef7c10f839fc9bf7e6b4131b9c90",
+    "B": "0aad6dd727342a7684e886213724d2076caeef7c10f839fc9bf7e6b4131b9c90"
+  },
+  "weights": {
+    "hc.bias": {
+      "shape": [
+        24
+      ],
+      "dtype": "torch.float32",
+      "seed": 421100,
+      "init": "normal",
+      "std": 0.02,
+      "bytes": 96,
+      "sha256": "a80e7367ba23652729d088c5957176941b9e6da7f5e1646cdae0746d4e099eb0"
+    },
+    "hc.proj.weight": {
+      "shape": [
+        72,
+        24576
+      ],
+      "dtype": "torch.float32",
+      "seed": 421101,
+      "init": "normal",
+      "std": 0.003827327723098716,
+      "bytes": 7077888,
+      "sha256": "129b5f3c99e8df55c8ac253c6d8605424225a2bec650af849314bb155a5b7c44"
+    }
+  },
+  "backend": "hccl",
+  "members": 2,
+  "control": 3,
+  "grad": "no_grad",
+  "end": "2027-01-01T03:41:34Z"
+}
