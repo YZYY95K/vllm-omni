@@ -1,0 +1,4363 @@
+{
+  "head": "abcf483fc84e87ab4db29ca1a8167c593397d569",
+  "tree": "10d3ccb870ae34851af25c8459075934922bd97d",
+  "status": "complete",
+  "selected": [],
+  "checks": [],
+  "adapters": [
+    "vllm",
+    "vllm.logger",
+    "vllm.triton_utils",
+    "vllm_omni",
+    "vllm_omni.platforms",
+    "vllm_omni.diffusion",
+    "vllm_omni.diffusion.models",
+    "vllm_omni.diffusion.attention",
+    "vllm_omni.diffusion.attention.backends",
+    "vllm_omni.diffusion.layers",
+    "vllm_omni.diffusion.attention.backends.abstract",
+    "vllm_omni.diffusion.attention.layer",
+    "vllm_omni.diffusion.layers.swiglu7",
+    "vllm_omni.diffusion.layers.rope",
+    "vllm_omni.diffusion.layers.mhc",
+    "vllm_omni.diffusion.distributed",
+    "vllm_omni.diffusion.distributed.mh_moe_head_groups"
+  ],
+  "source": {
+    "vllm_omni/diffusion/models/magi2/modeling.py": "84ee3c149692a05220f546c1136ae724732dc88396231bf18f73eeedc0ff5c41",
+    "tests/helpers/mark.py": "cabe40c2341c672e47af6ac418086dd4119fd0d850a1aa70e875e75d643c0206",
+    "vllm_omni/platforms/npu/__init__.py": "e8bf869c95f7ddada1b98cf678157ae77a431517058e451178968ecd5319ffc3",
+    "vllm_omni/diffusion/models/magi2/layers/npu/mhc_kernels.py": "f0eeb59b696d46e057821159a5b6ce526a4d36285ef97227e6bf752cc1885948",
+    "tests/diffusion/models/magi2/test_magi2_npu.py": "093faa8b83646ee11f8d4d6f81f6be298dd6758710c045672e946c00c56808cc",
+    "pyproject.toml": "4e8e0291084ee0c978409a06576c7bd20ae5c215847a521e8800f1c25f92b5b1"
+  },
+  "started": "2027-01-02T09:50:50Z",
+  "before_device": {
+    "health": "OK",
+    "used_mb": 3444,
+    "total_mb": 65536,
+    "ai_core_pct": 0,
+    "active": 0
+  },
+  "allocator_limit_fraction": 0.12,
+  "smi": "npu-smi 25.3.rc1                 Version: 25.3.rc1",
+  "archive": "964a787d29355ecc437e91e1c24e50eb0b8b97effa429777d2e3363ea84376da",
+  "driver": "5def2d5da5dcb4bf3de5fa0d884b72e054b8da55e89574a852966c5a8d06822e",
+  "base": "988fd0d986a03cef800f85d28f768824c781265b",
+  "objects": {
+    "A": "28a40f57935b723b943929edfcf0e34cc7d03fae",
+    "B": "43e58d7dfa762059fd6e5a37b2efe1fd14361b87"
+  },
+  "baseline_archive": "74eea49a73161332e046dceac215b050ab9e7d84375a879a9d5199de01bc5807",
+  "factor_sha": {
+    "A": "1d3c823de255dd1bc5a993eefceddc708e08a073551615b469c40f5afe46ed7f",
+    "B": "84ee3c149692a05220f546c1136ae724732dc88396231bf18f73eeedc0ff5c41"
+  },
+  "chip": "Ascend910B2C",
+  "torch": "2.10.0+cpu",
+  "torch_npu": "2.10.0.post7",
+  "pytest": "8.4.2",
+  "python": "3.12.16 (main, Oct 28 2026, 13:55:13) [GCC 12.3.1 (openEuler 12.3.1-110.oe2403sp4)]",
+  "logical": 0,
+  "triton": "3.6.0",
+  "post": {
+    "A": "fec7a807ba106b82f3e2d108740eafc9bc36e0a5d1ae5f33127c5a726a35cbdb",
+    "B": "1c58b22529353c54b632c395bd37a74e225fac02e7c6bcf12099f7d942a567e4"
+  },
+  "pre": {
+    "A": "0aad6dd727342a7684e886213724d2076caeef7c10f839fc9bf7e6b4131b9c90",
+    "B": "0aad6dd727342a7684e886213724d2076caeef7c10f839fc9bf7e6b4131b9c90"
+  },
+  "arms": {
+    "A": "base",
+    "C": "the same base function",
+    "B": "unchanged head",
+    "D": "head body with isolated cached real get_device_name"
+  },
+  "host_getter": [
+    {
+      "key": "direct",
+      "each_ns": 297.5390625
+    },
+    {
+      "key": "cached",
+      "each_ns": 71.126953125
+    },
+    {
+      "key": "cached",
+      "each_ns": 69.701171875
+    },
+    {
+      "key": "direct",
+      "each_ns": 286.048828125
+    },
+    {
+      "key": "direct",
+      "each_ns": 288.2578125
+    },
+    {
+      "key": "cached",
+      "each_ns": 71.439453125
+    },
+    {
+      "key": "cached",
+      "each_ns": 69.748046875
+    },
+    {
+      "key": "direct",
+      "each_ns": 296.166015625
+    },
+    {
+      "key": "direct",
+      "each_ns": 278.974609375
+    },
+    {
+      "key": "cached",
+      "each_ns": 71.419921875
+    },
+    {
+      "key": "cached",
+      "each_ns": 69.953125
+    },
+    {
+      "key": "direct",
+      "each_ns": 275.46484375
+    },
+    {
+      "key": "direct",
+      "each_ns": 282.466796875
+    },
+    {
+      "key": "cached",
+      "each_ns": 71.240234375
+    },
+    {
+      "key": "cached",
+      "each_ns": 70.427734375
+    },
+    {
+      "key": "direct",
+      "each_ns": 276.361328125
+    }
+  ],
+  "timing": [
+    {
+      "rows": 8193,
+      "seed": 20278294,
+      "inputs": [
+        "0913de86d4395f6f88f9b8208c5728cba4a8b303d803d44895e5453dbb7c7856",
+        "832690e303842975fd786aa7e190033e66ae27c14fcf39ab5be7e26994eaa927",
+        "c3c2a5034cfe01b4f12692b6c7cd5dfc11d97a13fe07025bae6a73b6a81e8f74",
+        "ab69f9a2fd12f4cb42032a08c640752d0f4ad7b7d81283e3bf585be0bcdecdd5"
+      ],
+      "expected": "b4abb77305a7d9801dd814dbd44eacea31e6268cda3fac8ec036be23d30aebc9",
+      "warm": [
+        [
+          {
+            "arm": "C",
+            "device_ms": 9.43082046508789,
+            "wall_ns": 9917051,
+            "different_bf16": 0
+          },
+          {
+            "arm": "D",
+            "device_ms": 9.344679832458496,
+            "wall_ns": 10014189,
+            "different_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 9.384039878845215,
+            "wall_ns": 9516254,
+            "different_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 9.350239753723145,
+            "wall_ns": 9495379,
+            "different_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "A",
+            "device_ms": 9.345879554748535,
+            "wall_ns": 9475336,
+            "different_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 9.393239974975586,
+            "wall_ns": 9550242,
+            "different_bf16": 0
+          },
+          {
+            "arm": "D",
+            "device_ms": 9.437060356140137,
+            "wall_ns": 9598986,
+            "different_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 9.346099853515625,
+            "wall_ns": 9478734,
+            "different_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "D",
+            "device_ms": 9.411479949951172,
+            "wall_ns": 9589824,
+            "different_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 9.373160362243652,
+            "wall_ns": 9569490,
+            "different_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 9.374360084533691,
+            "wall_ns": 9569303,
+            "different_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 9.367440223693848,
+            "wall_ns": 9539696,
+            "different_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "B",
+            "device_ms": 9.373680114746094,
+            "wall_ns": 9545500,
+            "different_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 9.354940414428711,
+            "wall_ns": 9517539,
+            "different_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 9.37123966217041,
+            "wall_ns": 9555251,
+            "different_bf16": 0
+          },
+          {
+            "arm": "D",
+            "device_ms": 9.385359764099121,
+            "wall_ns": 9522740,
+            "different_bf16": 0
+          }
+        ]
+      ],
+      "blocks": [
+        [
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.376680374145508,
+              "wall_ns": 9541092,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.361639976501465,
+              "wall_ns": 9494165,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.351920127868652,
+              "wall_ns": 9560484,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.392800331115723,
+              "wall_ns": 9514042,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.319600105285645,
+              "wall_ns": 9444790,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.384320259094238,
+              "wall_ns": 9522507,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.334259986877441,
+              "wall_ns": 9445636,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.335439682006836,
+              "wall_ns": 9445945,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.318619728088379,
+              "wall_ns": 9430968,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.393380165100098,
+              "wall_ns": 9573162,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.425820350646973,
+              "wall_ns": 9580338,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.388620376586914,
+              "wall_ns": 9553623,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.266180038452148,
+              "wall_ns": 17079885,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 15.4483003616333,
+              "wall_ns": 15565985,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.246139526367188,
+              "wall_ns": 9328779,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.343899726867676,
+              "wall_ns": 9459113,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.359999656677246,
+              "wall_ns": 9503967,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.423040390014648,
+              "wall_ns": 9584019,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.416580200195312,
+              "wall_ns": 9551926,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.398500442504883,
+              "wall_ns": 9526312,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.4268798828125,
+              "wall_ns": 9569008,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.367899894714355,
+              "wall_ns": 9525159,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.363320350646973,
+              "wall_ns": 9536967,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.392999649047852,
+              "wall_ns": 9516922,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.307100296020508,
+              "wall_ns": 9408332,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 25.406600952148438,
+              "wall_ns": 25514656,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.363459587097168,
+              "wall_ns": 9466843,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.332119941711426,
+              "wall_ns": 9439272,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.356539726257324,
+              "wall_ns": 16257358,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.340279579162598,
+              "wall_ns": 9481138,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.334460258483887,
+              "wall_ns": 9464208,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.329299926757812,
+              "wall_ns": 9438942,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.370380401611328,
+              "wall_ns": 9504596,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.343099594116211,
+              "wall_ns": 9453236,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.30564022064209,
+              "wall_ns": 9406201,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.310359954833984,
+              "wall_ns": 9399049,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.274880409240723,
+              "wall_ns": 9365712,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.314220428466797,
+              "wall_ns": 9405885,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.303979873657227,
+              "wall_ns": 9405763,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.271719932556152,
+              "wall_ns": 9356782,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.290760040283203,
+              "wall_ns": 9371893,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.267239570617676,
+              "wall_ns": 9355336,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.280879974365234,
+              "wall_ns": 9386896,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.337300300598145,
+              "wall_ns": 9441081,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.302619934082031,
+              "wall_ns": 9394026,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 10.137760162353516,
+              "wall_ns": 11063548,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.88677978515625,
+              "wall_ns": 10230060,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.324819564819336,
+              "wall_ns": 9424712,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.425359725952148,
+              "wall_ns": 9584031,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.378459930419922,
+              "wall_ns": 9547559,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.365659713745117,
+              "wall_ns": 9528642,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.399359703063965,
+              "wall_ns": 9558778,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.414560317993164,
+              "wall_ns": 9521146,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.323980331420898,
+              "wall_ns": 9425726,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.360440254211426,
+              "wall_ns": 9489569,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.403980255126953,
+              "wall_ns": 9545246,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.360340118408203,
+              "wall_ns": 9502342,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.413960456848145,
+              "wall_ns": 9563045,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.39031982421875,
+              "wall_ns": 9528071,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.288080215454102,
+              "wall_ns": 9367176,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.259699821472168,
+              "wall_ns": 9333343,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.294839859008789,
+              "wall_ns": 9372691,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.268759727478027,
+              "wall_ns": 9338692,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.259440422058105,
+              "wall_ns": 9331261,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.366820335388184,
+              "wall_ns": 9515082,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.396739959716797,
+              "wall_ns": 10416962,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.346559524536133,
+              "wall_ns": 9428189,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.2985200881958,
+              "wall_ns": 9389749,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.27064037322998,
+              "wall_ns": 9348405,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.294340133666992,
+              "wall_ns": 16707784,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.290060043334961,
+              "wall_ns": 17842260,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.248720169067383,
+              "wall_ns": 17696365,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.260880470275879,
+              "wall_ns": 17828747,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.240039825439453,
+              "wall_ns": 17763137,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.258560180664062,
+              "wall_ns": 17612303,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.293379783630371,
+              "wall_ns": 17863051,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.382399559020996,
+              "wall_ns": 17719618,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.316399574279785,
+              "wall_ns": 17488658,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.249500274658203,
+              "wall_ns": 17608036,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.29856014251709,
+              "wall_ns": 17688900,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.32800006866455,
+              "wall_ns": 9448618,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.3925199508667,
+              "wall_ns": 9518458,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.32114028930664,
+              "wall_ns": 9419840,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.274840354919434,
+              "wall_ns": 9353483,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.354100227355957,
+              "wall_ns": 16113081,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.42236042022705,
+              "wall_ns": 17413514,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.416580200195312,
+              "wall_ns": 17444243,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.35830020904541,
+              "wall_ns": 17412190,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.407259941101074,
+              "wall_ns": 17368893,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.35692024230957,
+              "wall_ns": 17405672,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.276639938354492,
+              "wall_ns": 17754641,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.2993803024292,
+              "wall_ns": 17781213,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.295940399169922,
+              "wall_ns": 17735056,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.277119636535645,
+              "wall_ns": 17743058,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.24374008178711,
+              "wall_ns": 17740961,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.302519798278809,
+              "wall_ns": 17988257,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.384539604187012,
+              "wall_ns": 9489968,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.268360137939453,
+              "wall_ns": 9339311,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.241419792175293,
+              "wall_ns": 9308043,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.291239738464355,
+              "wall_ns": 10897975,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.249059677124023,
+              "wall_ns": 17866617,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.287799835205078,
+              "wall_ns": 17657180,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.27616024017334,
+              "wall_ns": 17608759,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.248760223388672,
+              "wall_ns": 17742980,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.23036003112793,
+              "wall_ns": 17930040,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.373499870300293,
+              "wall_ns": 17633349,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.333979606628418,
+              "wall_ns": 17692107,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.301300048828125,
+              "wall_ns": 17666199,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.364700317382812,
+              "wall_ns": 17682177,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.311539649963379,
+              "wall_ns": 17473468,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.339639663696289,
+              "wall_ns": 17720327,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.315059661865234,
+              "wall_ns": 17806055,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.527219772338867,
+              "wall_ns": 9687933,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.329879760742188,
+              "wall_ns": 9422273,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.255419731140137,
+              "wall_ns": 9327019,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.326640129089355,
+              "wall_ns": 9388309,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.254059791564941,
+              "wall_ns": 15566037,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.283920288085938,
+              "wall_ns": 17869134,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.267900466918945,
+              "wall_ns": 18112495,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.239459991455078,
+              "wall_ns": 17847673,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.23330020904541,
+              "wall_ns": 17766166,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.283120155334473,
+              "wall_ns": 17536464,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.285099983215332,
+              "wall_ns": 17719192,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.27161979675293,
+              "wall_ns": 17765940,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.403039932250977,
+              "wall_ns": 17816303,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.316300392150879,
+              "wall_ns": 17844929,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.272359848022461,
+              "wall_ns": 17579714,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.298299789428711,
+              "wall_ns": 17768112,
+              "different_bf16": 0
+            }
+          ]
+        ]
+      ],
+      "hits": 36,
+      "misses": 0,
+      "median_us": {
+        "A": 9301.959991455078,
+        "B": 9335.780143737793,
+        "C": 9322.20983505249,
+        "D": 9359.999656677246
+      }
+    },
+    {
+      "rows": 8191,
+      "seed": 20278292,
+      "inputs": [
+        "f5975aa6f9f2a8ade944301d8159641dd3d361f573e6518993f3b27061feb11b",
+        "4ce863c12eec38be1a3f12a6cea92ee039518ab6ec829961f3cb1b02f0496a53",
+        "717a88ab37edf5e81712ed1fb95e96e2f6727e0c2d8902974495b35023250d9a",
+        "f102183e685aa70ed49070540d40798521e4e87995ec451f9053e5e9aada0af8"
+      ],
+      "expected": "6bf1ddb251f36c310f80ef869c94f6fcfd96cce649192a1e0402728d225f11be",
+      "warm": [
+        [
+          {
+            "arm": "B",
+            "device_ms": 9.483599662780762,
+            "wall_ns": 9693168,
+            "different_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 9.389579772949219,
+            "wall_ns": 9540673,
+            "different_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 9.422280311584473,
+            "wall_ns": 9548719,
+            "different_bf16": 0
+          },
+          {
+            "arm": "D",
+            "device_ms": 9.378140449523926,
+            "wall_ns": 9456600,
+            "different_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "D",
+            "device_ms": 9.353899955749512,
+            "wall_ns": 9430245,
+            "different_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 9.348039627075195,
+            "wall_ns": 9426742,
+            "different_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 9.43865966796875,
+            "wall_ns": 9608322,
+            "different_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 9.412460327148438,
+            "wall_ns": 9547453,
+            "different_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "C",
+            "device_ms": 9.372099876403809,
+            "wall_ns": 9525480,
+            "different_bf16": 0
+          },
+          {
+            "arm": "D",
+            "device_ms": 9.375300407409668,
+            "wall_ns": 9465517,
+            "different_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 9.363960266113281,
+            "wall_ns": 9441743,
+            "different_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 9.426580429077148,
+            "wall_ns": 9585526,
+            "different_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "A",
+            "device_ms": 9.38506031036377,
+            "wall_ns": 9477747,
+            "different_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 9.355899810791016,
+            "wall_ns": 9434051,
+            "different_bf16": 0
+          },
+          {
+            "arm": "D",
+            "device_ms": 9.346579551696777,
+            "wall_ns": 9425095,
+            "different_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 9.3185396194458,
+            "wall_ns": 9390475,
+            "different_bf16": 0
+          }
+        ]
+      ],
+      "blocks": [
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.418700218200684,
+              "wall_ns": 9574890,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.404780387878418,
+              "wall_ns": 9546828,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.413220405578613,
+              "wall_ns": 9544321,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.416780471801758,
+              "wall_ns": 9512442,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.419919967651367,
+              "wall_ns": 9556993,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.416339874267578,
+              "wall_ns": 9508454,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.369159698486328,
+              "wall_ns": 9452254,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.346940040588379,
+              "wall_ns": 9430632,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.380020141601562,
+              "wall_ns": 9455734,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.32196044921875,
+              "wall_ns": 9387798,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.370019912719727,
+              "wall_ns": 9439312,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.334179878234863,
+              "wall_ns": 9932417,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.388680458068848,
+              "wall_ns": 9460167,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.365799903869629,
+              "wall_ns": 9497525,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.408260345458984,
+              "wall_ns": 9521863,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.414580345153809,
+              "wall_ns": 9535034,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.457220077514648,
+              "wall_ns": 9574645,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.43612003326416,
+              "wall_ns": 9580821,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.460240364074707,
+              "wall_ns": 9585331,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.477120399475098,
+              "wall_ns": 9577469,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.42605972290039,
+              "wall_ns": 9531022,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.423299789428711,
+              "wall_ns": 9517639,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.444540023803711,
+              "wall_ns": 9552200,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.35986042022705,
+              "wall_ns": 9443829,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.337120056152344,
+              "wall_ns": 9413610,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.334540367126465,
+              "wall_ns": 9415798,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.449959754943848,
+              "wall_ns": 9600372,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.410900115966797,
+              "wall_ns": 9521398,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.366220474243164,
+              "wall_ns": 9453191,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.365099906921387,
+              "wall_ns": 9448827,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.344559669494629,
+              "wall_ns": 9428580,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.34961986541748,
+              "wall_ns": 9426057,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.443300247192383,
+              "wall_ns": 9562163,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.372879981994629,
+              "wall_ns": 9543247,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.45166015625,
+              "wall_ns": 9590840,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.368659973144531,
+              "wall_ns": 12374059,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.640359878540039,
+              "wall_ns": 14940186,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.448399543762207,
+              "wall_ns": 9568176,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.43239974975586,
+              "wall_ns": 9562043,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.368379592895508,
+              "wall_ns": 9464306,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.344240188598633,
+              "wall_ns": 9415237,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.388959884643555,
+              "wall_ns": 9513091,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.450639724731445,
+              "wall_ns": 9558246,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.395039558410645,
+              "wall_ns": 9491607,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.38599967956543,
+              "wall_ns": 9484731,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.401040077209473,
+              "wall_ns": 9539690,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.463959693908691,
+              "wall_ns": 9609334,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.429539680480957,
+              "wall_ns": 9545739,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.438400268554688,
+              "wall_ns": 9559349,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.350319862365723,
+              "wall_ns": 9431115,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.351719856262207,
+              "wall_ns": 9421162,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.344840049743652,
+              "wall_ns": 9420211,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.336739540100098,
+              "wall_ns": 9408918,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.345660209655762,
+              "wall_ns": 9417877,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.330840110778809,
+              "wall_ns": 9405874,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.442899703979492,
+              "wall_ns": 9564784,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.404000282287598,
+              "wall_ns": 9500877,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.408320426940918,
+              "wall_ns": 9502065,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.3925199508667,
+              "wall_ns": 9482008,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.447580337524414,
+              "wall_ns": 9550768,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.45576000213623,
+              "wall_ns": 9561323,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.435660362243652,
+              "wall_ns": 9556415,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.478059768676758,
+              "wall_ns": 9599386,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.437840461730957,
+              "wall_ns": 9547041,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.452659606933594,
+              "wall_ns": 9595344,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.385359764099121,
+              "wall_ns": 9485708,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.432559967041016,
+              "wall_ns": 9520134,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.451760292053223,
+              "wall_ns": 9555419,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.419340133666992,
+              "wall_ns": 9549318,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.411439895629883,
+              "wall_ns": 9522012,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.44517993927002,
+              "wall_ns": 9544266,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.427900314331055,
+              "wall_ns": 9549221,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.37887954711914,
+              "wall_ns": 9490628,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.344400405883789,
+              "wall_ns": 9434216,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.334859848022461,
+              "wall_ns": 9410055,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.360779762268066,
+              "wall_ns": 9435012,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.36299991607666,
+              "wall_ns": 9471126,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.341360092163086,
+              "wall_ns": 9421202,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.331119537353516,
+              "wall_ns": 9412511,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.350680351257324,
+              "wall_ns": 9427484,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.413100242614746,
+              "wall_ns": 9534242,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.431819915771484,
+              "wall_ns": 9599029,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.430459976196289,
+              "wall_ns": 9541964,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.435099601745605,
+              "wall_ns": 9548074,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.474860191345215,
+              "wall_ns": 9604769,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.397560119628906,
+              "wall_ns": 9541443,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.405400276184082,
+              "wall_ns": 9556864,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.441240310668945,
+              "wall_ns": 9586902,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.430060386657715,
+              "wall_ns": 9563950,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.451279640197754,
+              "wall_ns": 9558007,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.40641975402832,
+              "wall_ns": 9484586,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.3739595413208,
+              "wall_ns": 9495187,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.410799980163574,
+              "wall_ns": 9508865,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.410579681396484,
+              "wall_ns": 9515208,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.41100025177002,
+              "wall_ns": 9533381,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.380640029907227,
+              "wall_ns": 9481320,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.433420181274414,
+              "wall_ns": 9588125,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.42512035369873,
+              "wall_ns": 9568074,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.39822006225586,
+              "wall_ns": 9525019,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.374640464782715,
+              "wall_ns": 9491510,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.452980041503906,
+              "wall_ns": 9544603,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.381600379943848,
+              "wall_ns": 9454767,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.38152027130127,
+              "wall_ns": 9527507,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.461759567260742,
+              "wall_ns": 9652064,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.459460258483887,
+              "wall_ns": 9630396,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.439620018005371,
+              "wall_ns": 9585852,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.378379821777344,
+              "wall_ns": 9469722,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.328060150146484,
+              "wall_ns": 9404073,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.329899787902832,
+              "wall_ns": 9394971,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.349740028381348,
+              "wall_ns": 9431197,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.35319995880127,
+              "wall_ns": 9430828,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.358779907226562,
+              "wall_ns": 9431552,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.387479782104492,
+              "wall_ns": 9520011,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.378219604492188,
+              "wall_ns": 9470029,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.44849967956543,
+              "wall_ns": 9587919,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.416999816894531,
+              "wall_ns": 9547152,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.355420112609863,
+              "wall_ns": 9471549,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.337240219116211,
+              "wall_ns": 9458128,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.362500190734863,
+              "wall_ns": 9487352,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.440460205078125,
+              "wall_ns": 9551746,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.398039817810059,
+              "wall_ns": 9527673,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.372759819030762,
+              "wall_ns": 9490646,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.388259887695312,
+              "wall_ns": 9508431,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.356619834899902,
+              "wall_ns": 9441092,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.332559585571289,
+              "wall_ns": 9404339,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.348739624023438,
+              "wall_ns": 9436202,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.331839561462402,
+              "wall_ns": 9410047,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.41215991973877,
+              "wall_ns": 9531130,
+              "different_bf16": 0
+            }
+          ]
+        ]
+      ],
+      "hits": 0,
+      "misses": 0,
+      "median_us": {
+        "A": 9402.910232543945,
+        "B": 9396.539688110352,
+        "C": 9392.849922180176,
+        "D": 9407.37009048462
+      }
+    },
+    {
+      "rows": 12132,
+      "seed": 20282233,
+      "inputs": [
+        "906e44fefbac39a523fd632ca3c257ec120df794d55eed6aaa314014a87d0120",
+        "00e3a977c3431179ebd2cc4b1d55f9683eac6a0c9c8c7551b518b7cfd6e7d173",
+        "96fbcfeef12484013f2e44e4fc52338e15aac5536e80ed5128cd340761b8a789",
+        "a42324be876082e3838ec20b3c2954ffc46b1c54acf32ea53dcf8e08c10da1e3"
+      ],
+      "expected": "b5bdd38b686e44211cf0560aaafc95d388b3c8e0e44ca6fb97b58bc5cb4a75dc",
+      "warm": [
+        [
+          {
+            "arm": "B",
+            "device_ms": 13.995280265808105,
+            "wall_ns": 14247731,
+            "different_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 13.819040298461914,
+            "wall_ns": 13965409,
+            "different_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 13.79535961151123,
+            "wall_ns": 13922953,
+            "different_bf16": 0
+          },
+          {
+            "arm": "D",
+            "device_ms": 13.804719924926758,
+            "wall_ns": 13883294,
+            "different_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "A",
+            "device_ms": 13.756660461425781,
+            "wall_ns": 13833140,
+            "different_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 13.792499542236328,
+            "wall_ns": 13864928,
+            "different_bf16": 0
+          },
+          {
+            "arm": "D",
+            "device_ms": 13.781020164489746,
+            "wall_ns": 13874625,
+            "different_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 13.74917984008789,
+            "wall_ns": 13820961,
+            "different_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "D",
+            "device_ms": 13.772939682006836,
+            "wall_ns": 13845458,
+            "different_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 13.745320320129395,
+            "wall_ns": 13859228,
+            "different_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 13.74236011505127,
+            "wall_ns": 13848051,
+            "different_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 13.79613971710205,
+            "wall_ns": 21967138,
+            "different_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "C",
+            "device_ms": 13.750260353088379,
+            "wall_ns": 13891840,
+            "different_bf16": 0
+          },
+          {
+            "arm": "D",
+            "device_ms": 13.851900100708008,
+            "wall_ns": 13985806,
+            "different_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 13.78030014038086,
+            "wall_ns": 24083747,
+            "different_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 13.7608003616333,
+            "wall_ns": 13865089,
+            "different_bf16": 0
+          }
+        ]
+      ],
+      "blocks": [
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 13.836959838867188,
+              "wall_ns": 19431613,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.825679779052734,
+              "wall_ns": 13918017,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.807439804077148,
+              "wall_ns": 13891093,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.77184009552002,
+              "wall_ns": 24770574,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 13.807720184326172,
+              "wall_ns": 13893907,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.780119895935059,
+              "wall_ns": 13855409,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.765839576721191,
+              "wall_ns": 24604668,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.802760124206543,
+              "wall_ns": 13881037,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 13.761139869689941,
+              "wall_ns": 13856796,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.827879905700684,
+              "wall_ns": 25113513,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.811820030212402,
+              "wall_ns": 13889221,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.757399559020996,
+              "wall_ns": 13862184,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 13.79662036895752,
+              "wall_ns": 24592536,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.757740020751953,
+              "wall_ns": 13844323,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.73270034790039,
+              "wall_ns": 14273704,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.803640365600586,
+              "wall_ns": 22873070,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "D",
+              "device_ms": 13.919639587402344,
+              "wall_ns": 14089681,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.818679809570312,
+              "wall_ns": 13927934,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.854240417480469,
+              "wall_ns": 13958098,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.795780181884766,
+              "wall_ns": 13868547,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 13.892319679260254,
+              "wall_ns": 14062362,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.782819747924805,
+              "wall_ns": 13872033,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.791080474853516,
+              "wall_ns": 13899057,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.791939735412598,
+              "wall_ns": 13877408,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 13.83489990234375,
+              "wall_ns": 13938345,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.80601978302002,
+              "wall_ns": 13878837,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.795860290527344,
+              "wall_ns": 13869283,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.75436019897461,
+              "wall_ns": 13833633,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 13.768919944763184,
+              "wall_ns": 13843305,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.81447982788086,
+              "wall_ns": 13906196,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.766440391540527,
+              "wall_ns": 13846634,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.757399559020996,
+              "wall_ns": 13834144,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 13.813460350036621,
+              "wall_ns": 13945500,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.788140296936035,
+              "wall_ns": 13885721,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.788080215454102,
+              "wall_ns": 13889196,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.786600112915039,
+              "wall_ns": 13861197,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 13.791099548339844,
+              "wall_ns": 13869330,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.757800102233887,
+              "wall_ns": 13836865,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.744680404663086,
+              "wall_ns": 21036729,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.79092025756836,
+              "wall_ns": 13885808,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 13.736820220947266,
+              "wall_ns": 13830825,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.781620025634766,
+              "wall_ns": 24716351,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.833700180053711,
+              "wall_ns": 13970252,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.761460304260254,
+              "wall_ns": 13858699,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 13.884340286254883,
+              "wall_ns": 24038247,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.797760009765625,
+              "wall_ns": 13892576,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.764860153198242,
+              "wall_ns": 13854369,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.809040069580078,
+              "wall_ns": 24461529,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "A",
+              "device_ms": 13.817580223083496,
+              "wall_ns": 24745796,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.787079811096191,
+              "wall_ns": 13861152,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.814820289611816,
+              "wall_ns": 13915555,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.749699592590332,
+              "wall_ns": 24446642,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 13.764780044555664,
+              "wall_ns": 13841388,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.742420196533203,
+              "wall_ns": 13827032,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.735739707946777,
+              "wall_ns": 24709838,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.78223991394043,
+              "wall_ns": 13888955,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 13.777259826660156,
+              "wall_ns": 13865729,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.768879890441895,
+              "wall_ns": 24930422,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.775659561157227,
+              "wall_ns": 13854356,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.739279747009277,
+              "wall_ns": 13814997,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 13.771880149841309,
+              "wall_ns": 24878420,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.803380012512207,
+              "wall_ns": 13900712,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.804679870605469,
+              "wall_ns": 13906075,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.831439971923828,
+              "wall_ns": 23906638,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "A",
+              "device_ms": 13.800359725952148,
+              "wall_ns": 13891592,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.819680213928223,
+              "wall_ns": 13902593,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.796500205993652,
+              "wall_ns": 13881855,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.736339569091797,
+              "wall_ns": 13813387,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 13.754579544067383,
+              "wall_ns": 13868369,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.776780128479004,
+              "wall_ns": 13865021,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.774680137634277,
+              "wall_ns": 13855091,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.735639572143555,
+              "wall_ns": 13823288,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 13.778860092163086,
+              "wall_ns": 13863324,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.743240356445312,
+              "wall_ns": 13825184,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.745800018310547,
+              "wall_ns": 13816703,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.780059814453125,
+              "wall_ns": 13853595,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 13.776000022888184,
+              "wall_ns": 13851094,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.746959686279297,
+              "wall_ns": 13815255,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.734959602355957,
+              "wall_ns": 13812922,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.781519889831543,
+              "wall_ns": 13854723,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "A",
+              "device_ms": 13.832340240478516,
+              "wall_ns": 13937790,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.84179973602295,
+              "wall_ns": 13930017,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.787019729614258,
+              "wall_ns": 13869912,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.738120079040527,
+              "wall_ns": 13809188,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 13.769840240478516,
+              "wall_ns": 13837852,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.737279891967773,
+              "wall_ns": 13811583,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.742639541625977,
+              "wall_ns": 13817330,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.774920463562012,
+              "wall_ns": 13846586,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 13.767180442810059,
+              "wall_ns": 13836627,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.735639572143555,
+              "wall_ns": 13799563,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.718040466308594,
+              "wall_ns": 13787654,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.778739929199219,
+              "wall_ns": 13873430,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 13.745479583740234,
+              "wall_ns": 21784304,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.781180381774902,
+              "wall_ns": 13853556,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.777739524841309,
+              "wall_ns": 13862071,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.747099876403809,
+              "wall_ns": 24221003,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "A",
+              "device_ms": 13.803600311279297,
+              "wall_ns": 13908748,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.823699951171875,
+              "wall_ns": 13925596,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.774580001831055,
+              "wall_ns": 13843859,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.747039794921875,
+              "wall_ns": 13825996,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 13.731780052185059,
+              "wall_ns": 13802223,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.759140014648438,
+              "wall_ns": 13841947,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.772600173950195,
+              "wall_ns": 13852533,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.73639965057373,
+              "wall_ns": 13814970,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 13.7735595703125,
+              "wall_ns": 13876172,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.771539688110352,
+              "wall_ns": 13855486,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.743419647216797,
+              "wall_ns": 13817407,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.77538013458252,
+              "wall_ns": 13851833,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 13.753120422363281,
+              "wall_ns": 13822029,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.73606014251709,
+              "wall_ns": 13808532,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.811260223388672,
+              "wall_ns": 13911188,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.804679870605469,
+              "wall_ns": 13884100,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "A",
+              "device_ms": 13.807860374450684,
+              "wall_ns": 19542518,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.860939979553223,
+              "wall_ns": 13961814,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.794179916381836,
+              "wall_ns": 13875664,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.781940460205078,
+              "wall_ns": 24308527,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 13.727080345153809,
+              "wall_ns": 14251662,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.840439796447754,
+              "wall_ns": 14032778,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.85241985321045,
+              "wall_ns": 23265677,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.887459754943848,
+              "wall_ns": 14059881,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 13.821260452270508,
+              "wall_ns": 13931468,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 13.812540054321289,
+              "wall_ns": 23727028,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.789119720458984,
+              "wall_ns": 13881079,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.884519577026367,
+              "wall_ns": 13997699,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 13.814040184020996,
+              "wall_ns": 23773834,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 13.82804012298584,
+              "wall_ns": 13929576,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 13.870579719543457,
+              "wall_ns": 13980609,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 13.79658031463623,
+              "wall_ns": 24702513,
+              "different_bf16": 0
+            }
+          ]
+        ]
+      ],
+      "hits": 36,
+      "misses": 0,
+      "median_us": {
+        "A": 13771.689891815186,
+        "B": 13789.50023651123,
+        "C": 13755.98955154419,
+        "D": 13793.059825897217
+      }
+    },
+    {
+      "rows": 8192,
+      "seed": 20278293,
+      "inputs": [
+        "189e63fd4a4a779b76d5db22c7506742c5422f4e78ddf0ef114d591a6fd3e10f",
+        "d69416f52e1c2fa534086f0403dc5911c1dd333ac6a687f44aa96b6c96c75cbb",
+        "e58f09f9103a60df9dc4e85fb8fdc56dcae509de767081e892a5756d3fc103da",
+        "4ca7ebc0cf07fe17f100853bb294077f406f3e320f357e542ceb27efb088aca5"
+      ],
+      "expected": "ea72c45d031be93971ae9659a183f158138d97ae579b389c1466c736bed86571",
+      "warm": [
+        [
+          {
+            "arm": "D",
+            "device_ms": 9.408699989318848,
+            "wall_ns": 9571916,
+            "different_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 9.237199783325195,
+            "wall_ns": 9319247,
+            "different_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 9.234219551086426,
+            "wall_ns": 9340015,
+            "different_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 9.285759925842285,
+            "wall_ns": 9413839,
+            "different_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "B",
+            "device_ms": 9.325579643249512,
+            "wall_ns": 20539277,
+            "different_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 9.23486042022705,
+            "wall_ns": 9329524,
+            "different_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 9.208660125732422,
+            "wall_ns": 9299370,
+            "different_bf16": 0
+          },
+          {
+            "arm": "D",
+            "device_ms": 9.261240005493164,
+            "wall_ns": 9335168,
+            "different_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "C",
+            "device_ms": 9.222940444946289,
+            "wall_ns": 9314218,
+            "different_bf16": 0
+          },
+          {
+            "arm": "D",
+            "device_ms": 9.322380065917969,
+            "wall_ns": 9427795,
+            "different_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 9.305379867553711,
+            "wall_ns": 9444761,
+            "different_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 9.313139915466309,
+            "wall_ns": 9416310,
+            "different_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "A",
+            "device_ms": 9.35554027557373,
+            "wall_ns": 9495743,
+            "different_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 9.347479820251465,
+            "wall_ns": 9445137,
+            "different_bf16": 0
+          },
+          {
+            "arm": "D",
+            "device_ms": 9.2608003616333,
+            "wall_ns": 9341816,
+            "different_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 9.222979545593262,
+            "wall_ns": 9294849,
+            "different_bf16": 0
+          }
+        ]
+      ],
+      "blocks": [
+        [
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.354599952697754,
+              "wall_ns": 9484474,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.316699981689453,
+              "wall_ns": 9407800,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.242799758911133,
+              "wall_ns": 9311066,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.267840385437012,
+              "wall_ns": 9333034,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.258500099182129,
+              "wall_ns": 9326615,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.236680030822754,
+              "wall_ns": 9304233,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.221199989318848,
+              "wall_ns": 9293099,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.266400337219238,
+              "wall_ns": 9342652,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.234439849853516,
+              "wall_ns": 9315719,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.26554012298584,
+              "wall_ns": 9381235,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.252079963684082,
+              "wall_ns": 22588736,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.23196029663086,
+              "wall_ns": 9308940,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.301159858703613,
+              "wall_ns": 9394093,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.311059951782227,
+              "wall_ns": 9408372,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.327659606933594,
+              "wall_ns": 9427843,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.26476001739502,
+              "wall_ns": 9359507,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.358380317687988,
+              "wall_ns": 9469632,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.254659652709961,
+              "wall_ns": 9367835,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.317440032958984,
+              "wall_ns": 9423075,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.333200454711914,
+              "wall_ns": 9429436,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.297080039978027,
+              "wall_ns": 9387857,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.30601978302002,
+              "wall_ns": 9393948,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.34984016418457,
+              "wall_ns": 9447242,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.281359672546387,
+              "wall_ns": 9369493,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.278840065002441,
+              "wall_ns": 9364140,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.238140106201172,
+              "wall_ns": 9315953,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.216480255126953,
+              "wall_ns": 9315103,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.28849983215332,
+              "wall_ns": 9369851,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.23661994934082,
+              "wall_ns": 37798676,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.31663990020752,
+              "wall_ns": 9403732,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.349080085754395,
+              "wall_ns": 9443431,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.333919525146484,
+              "wall_ns": 9435366,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.315139770507812,
+              "wall_ns": 9475983,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.280400276184082,
+              "wall_ns": 9435251,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.327939987182617,
+              "wall_ns": 9476214,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.285940170288086,
+              "wall_ns": 9384925,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.268879890441895,
+              "wall_ns": 9363121,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.32133960723877,
+              "wall_ns": 9457641,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.288299560546875,
+              "wall_ns": 43246055,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.322179794311523,
+              "wall_ns": 9438114,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.325160026550293,
+              "wall_ns": 9466102,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.33761978149414,
+              "wall_ns": 9449688,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.279939651489258,
+              "wall_ns": 9361306,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.208780288696289,
+              "wall_ns": 9338033,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.258660316467285,
+              "wall_ns": 9323774,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.22677993774414,
+              "wall_ns": 9293500,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.225799560546875,
+              "wall_ns": 9353304,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.283220291137695,
+              "wall_ns": 9398803,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.346920013427734,
+              "wall_ns": 9504959,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.287420272827148,
+              "wall_ns": 9409807,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.339960098266602,
+              "wall_ns": 9483806,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.344400405883789,
+              "wall_ns": 9458090,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.317779541015625,
+              "wall_ns": 9442172,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.37693977355957,
+              "wall_ns": 9507909,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.252140045166016,
+              "wall_ns": 9340706,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.259079933166504,
+              "wall_ns": 9344880,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.272640228271484,
+              "wall_ns": 36512077,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.264320373535156,
+              "wall_ns": 9344889,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.22249984741211,
+              "wall_ns": 9299318,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.25685977935791,
+              "wall_ns": 9338214,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.273980140686035,
+              "wall_ns": 9367710,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.29800033569336,
+              "wall_ns": 9405135,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.376919746398926,
+              "wall_ns": 9529209,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.339539527893066,
+              "wall_ns": 9483181,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.326419830322266,
+              "wall_ns": 18881915,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.351940155029297,
+              "wall_ns": 9517881,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.272879600524902,
+              "wall_ns": 9373493,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.253520011901855,
+              "wall_ns": 9366445,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.280420303344727,
+              "wall_ns": 9375028,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.24944019317627,
+              "wall_ns": 9343578,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.243220329284668,
+              "wall_ns": 9339863,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.262539863586426,
+              "wall_ns": 9364277,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.257160186767578,
+              "wall_ns": 9354144,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.290719985961914,
+              "wall_ns": 9399379,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.359700202941895,
+              "wall_ns": 9506630,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.278519630432129,
+              "wall_ns": 9391799,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.308839797973633,
+              "wall_ns": 23706573,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.243559837341309,
+              "wall_ns": 9348507,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.224519729614258,
+              "wall_ns": 9322105,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.25413990020752,
+              "wall_ns": 9350383,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.346559524536133,
+              "wall_ns": 9476084,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.311260223388672,
+              "wall_ns": 9454881,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.313260078430176,
+              "wall_ns": 9438679,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.254280090332031,
+              "wall_ns": 9571729,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.229120254516602,
+              "wall_ns": 9310449,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.246359825134277,
+              "wall_ns": 24633546,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.255020141601562,
+              "wall_ns": 9356282,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.246479988098145,
+              "wall_ns": 9378166,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.344900131225586,
+              "wall_ns": 9502194,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.30504035949707,
+              "wall_ns": 9468601,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.32859992980957,
+              "wall_ns": 9503187,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.341259956359863,
+              "wall_ns": 9480880,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.327199935913086,
+              "wall_ns": 9449263,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.277379989624023,
+              "wall_ns": 9358193,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.337160110473633,
+              "wall_ns": 9438098,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.320839881896973,
+              "wall_ns": 9466383,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.316539764404297,
+              "wall_ns": 9439801,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.252059936523438,
+              "wall_ns": 9331364,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.25492000579834,
+              "wall_ns": 9330391,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.214520454406738,
+              "wall_ns": 9287014,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.216679573059082,
+              "wall_ns": 9317893,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.307419776916504,
+              "wall_ns": 9412017,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.268819808959961,
+              "wall_ns": 9367785,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.279060363769531,
+              "wall_ns": 9376429,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.231160163879395,
+              "wall_ns": 31830043,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.275739669799805,
+              "wall_ns": 9358171,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.239819526672363,
+              "wall_ns": 9337911,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.26714038848877,
+              "wall_ns": 9358151,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.275739669799805,
+              "wall_ns": 9346552,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.233220100402832,
+              "wall_ns": 9307926,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.23013973236084,
+              "wall_ns": 9304975,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.242759704589844,
+              "wall_ns": 9319484,
+              "different_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 9.324919700622559,
+              "wall_ns": 24807496,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.33218002319336,
+              "wall_ns": 9453493,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.30739974975586,
+              "wall_ns": 9411146,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.257940292358398,
+              "wall_ns": 9351078,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 9.235739707946777,
+              "wall_ns": 9329259,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.272760391235352,
+              "wall_ns": 9376157,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.262900352478027,
+              "wall_ns": 9372779,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.23561954498291,
+              "wall_ns": 9378940,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "D",
+              "device_ms": 9.259860038757324,
+              "wall_ns": 9388109,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.211000442504883,
+              "wall_ns": 9344496,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.222140312194824,
+              "wall_ns": 9358263,
+              "different_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 9.26941967010498,
+              "wall_ns": 9372527,
+              "different_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 9.267580032348633,
+              "wall_ns": 23769334,
+              "different_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 9.237259864807129,
+              "wall_ns": 9333950,
+              "different_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 9.24761962890625,
+              "wall_ns": 9328329,
+              "different_bf16": 0
+            },
+            {
+              "arm": "D",
+              "device_ms": 9.2608003616333,
+              "wall_ns": 9332491,
+              "different_bf16": 0
+            }
+          ]
+        ]
+      ],
+      "hits": 36,
+      "misses": 0,
+      "median_us": {
+        "A": 9252.779960632324,
+        "B": 9280.410289764404,
+        "C": 9261.919975280762,
+        "D": 9275.129795074463
+      }
+    }
+  ],
+  "solo_checks": [
+    {
+      "health": "OK",
+      "used_mb": 3496,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6974,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6970,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6970,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6970,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6970,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6970,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6971,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6970,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6970,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6970,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6970,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6970,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 8636,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 8636,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 8636,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 8636,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 8636,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 8636,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 8636,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 8636,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 8636,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 8636,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 8636,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 6980,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    }
+  ],
+  "after_checks": {
+    "health": "OK",
+    "used_mb": 3514,
+    "total_mb": 65536,
+    "ai_core_pct": 0,
+    "active": 1
+  },
+  "ended": "2027-01-02T09:52:33Z"
+}

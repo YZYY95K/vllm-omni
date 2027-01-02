@@ -1,0 +1,621 @@
+{
+  "head": "abcf483fc84e87ab4db29ca1a8167c593397d569",
+  "tree": "10d3ccb870ae34851af25c8459075934922bd97d",
+  "status": "complete",
+  "selected": [
+    {
+      "name": "test_base_npu_kernel_selection",
+      "marks": [
+        "A2",
+        "A5",
+        "cards_1",
+        "cards_1",
+        "core_model",
+        "diffusion",
+        "npu",
+        "npu"
+      ]
+    },
+    {
+      "name": "test_base_a3_mhc_post_chunking",
+      "marks": [
+        "A2",
+        "A3",
+        "A5",
+        "cards_1",
+        "cards_1",
+        "cards_1",
+        "core_model",
+        "diffusion",
+        "npu",
+        "npu",
+        "npu"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "rows": 17,
+      "variant": "regular",
+      "shapes": [
+        [
+          17,
+          4,
+          6144
+        ],
+        [
+          17,
+          6144
+        ],
+        [
+          17,
+          4
+        ],
+        [
+          17,
+          4,
+          4
+        ]
+      ],
+      "seed": 20270119,
+      "inputs": [
+        "6e00f5d1053d5fdc28f9ac172289c01567d27830906a3c1eb05fba9aa54f4cc8",
+        "4489b5645b1f886a125472449289e4ec14ebf0cd7f17fb0403543b1086a5eb8d",
+        "b171473ecafad6bc6a037a7d0b1f2bd929772643658baaf32c9beb724fb1f386",
+        "72d8d8d9023db450efe4fb5dce226d9b7d308246aed66d47f25519db94c3890e"
+      ],
+      "expected": "db8a6bd281705f0c5b1fd9584c74b87d8133f3a033f384ba3fd3bab6dd7b4973",
+      "actual": "db8a6bd281705f0c5b1fd9584c74b87d8133f3a033f384ba3fd3bab6dd7b4973",
+      "different_bf16": 0,
+      "trace": [
+        1355,
+        1359,
+        1364,
+        1384,
+        1389,
+        1390
+      ],
+      "chip_checked": false,
+      "fallback": true,
+      "finite": true
+    },
+    {
+      "rows": 8191,
+      "variant": "regular",
+      "shapes": [
+        [
+          8191,
+          4,
+          6144
+        ],
+        [
+          8191,
+          6144
+        ],
+        [
+          8191,
+          4
+        ],
+        [
+          8191,
+          4,
+          4
+        ]
+      ],
+      "seed": 20278293,
+      "inputs": [
+        "080392ffcb980dd9d1c96697e896a3c7c64491401337d836316c4535741580cd",
+        "9d9d96254025d244958f714013e322157a551aa12582123bd3c60741a5a27208",
+        "7c2db601727cb798ce60611a75c12663667495d9d5b4f582068e859ffed1d6c6",
+        "fcbbcd1cdd47d33fbbbfe39db37f7ec0bc7d4057cd5f1ac737a2ecf74f7dd521"
+      ],
+      "expected": "1dcd60b139c71b41e51e079f9fdc1e0095cfbfa1d274987e55fae23e30d765ae",
+      "actual": "1dcd60b139c71b41e51e079f9fdc1e0095cfbfa1d274987e55fae23e30d765ae",
+      "different_bf16": 0,
+      "trace": [
+        1355,
+        1359,
+        1364,
+        1384,
+        1389,
+        1390
+      ],
+      "chip_checked": false,
+      "fallback": true,
+      "finite": true
+    },
+    {
+      "rows": 8192,
+      "variant": "regular",
+      "shapes": [
+        [
+          8192,
+          4,
+          6144
+        ],
+        [
+          8192,
+          6144
+        ],
+        [
+          8192,
+          4
+        ],
+        [
+          8192,
+          4,
+          4
+        ]
+      ],
+      "seed": 20278294,
+      "inputs": [
+        "71346f0b21bfe314ac7f10a892b6fab6feed9bd53003aefb9a9dd414f19cad1a",
+        "67e0c5fe4b012acfc73db49428e896817abce3440ddd7c7e2ae3589aeeffc643",
+        "ce7803443f3df482fa678df0579925a2083b70f0e38bbaa354d15efd833b668a",
+        "8c983f6616d01ca2c3eeeb2126ea7ee060499a0de508f2ae8558c0187f59e775"
+      ],
+      "expected": "133862493a35d34d73797b42f43712b53810fa63a179bd2b04453fd30ae06fc0",
+      "actual": "133862493a35d34d73797b42f43712b53810fa63a179bd2b04453fd30ae06fc0",
+      "different_bf16": 0,
+      "trace": [
+        1355,
+        1359,
+        1364,
+        1365,
+        1366,
+        1367,
+        1368,
+        1369,
+        1370,
+        1371,
+        1372,
+        1373,
+        1374,
+        1384,
+        1389,
+        1390
+      ],
+      "chip_checked": true,
+      "fallback": true,
+      "finite": true
+    },
+    {
+      "rows": 8193,
+      "variant": "regular",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          8193,
+          6144
+        ],
+        [
+          8193,
+          4
+        ],
+        [
+          8193,
+          4,
+          4
+        ]
+      ],
+      "seed": 20278295,
+      "inputs": [
+        "9356eeafb078b3e1b299d9f0614ce77e0eb938e0d83c1eda7f5478d30e888d1e",
+        "d3e44334c9862ea9731ee3eeed3eac451a388e36eed7e4629f359505f91bec9b",
+        "581ac580e1dcdf549c4ca88b77e21fd8ceea901746164c2e5481ba5768aa924d",
+        "bfba82759402a3c7f84ab64bcace145bccfd30ae4607c69548ed4d2cd9d93578"
+      ],
+      "expected": "7f9bb1a720afa4939512eb9d5492ad182539fd3a0722484e7023b3cf25c9bfd6",
+      "actual": "7f9bb1a720afa4939512eb9d5492ad182539fd3a0722484e7023b3cf25c9bfd6",
+      "different_bf16": 0,
+      "trace": [
+        1355,
+        1359,
+        1364,
+        1365,
+        1366,
+        1367,
+        1368,
+        1369,
+        1370,
+        1371,
+        1372,
+        1373,
+        1374,
+        1384,
+        1389,
+        1390
+      ],
+      "chip_checked": true,
+      "fallback": true,
+      "finite": true
+    },
+    {
+      "rows": 17,
+      "variant": "branch1",
+      "shapes": [
+        [
+          17,
+          4,
+          6144
+        ],
+        [
+          1,
+          6144
+        ],
+        [
+          17,
+          4
+        ],
+        [
+          17,
+          4,
+          4
+        ]
+      ],
+      "seed": 20270119,
+      "inputs": [
+        "6e00f5d1053d5fdc28f9ac172289c01567d27830906a3c1eb05fba9aa54f4cc8",
+        "dbf12333431179b5aea4e19b4a65708d35e6b2fb1e58abf0bf8226a96d14f7f7",
+        "b171473ecafad6bc6a037a7d0b1f2bd929772643658baaf32c9beb724fb1f386",
+        "72d8d8d9023db450efe4fb5dce226d9b7d308246aed66d47f25519db94c3890e"
+      ],
+      "expected": "83381d31e93dd3bfd7dcd57b7e66a37b34493a5916a9a2e445dff7a663d2fe07",
+      "actual": "83381d31e93dd3bfd7dcd57b7e66a37b34493a5916a9a2e445dff7a663d2fe07",
+      "different_bf16": 0,
+      "trace": [
+        1355,
+        1359,
+        1364,
+        1384,
+        1389,
+        1390
+      ],
+      "chip_checked": false,
+      "fallback": true,
+      "finite": true
+    },
+    {
+      "rows": 17,
+      "variant": "matrix1",
+      "shapes": [
+        [
+          17,
+          4,
+          6144
+        ],
+        [
+          17,
+          6144
+        ],
+        [
+          17,
+          4
+        ],
+        [
+          17,
+          1,
+          4
+        ]
+      ],
+      "seed": 20270119,
+      "inputs": [
+        "6e00f5d1053d5fdc28f9ac172289c01567d27830906a3c1eb05fba9aa54f4cc8",
+        "4489b5645b1f886a125472449289e4ec14ebf0cd7f17fb0403543b1086a5eb8d",
+        "b171473ecafad6bc6a037a7d0b1f2bd929772643658baaf32c9beb724fb1f386",
+        "5384f4ab90d4ab2ae58c1d6512dcd073c2e0c54eedb10d2a0172680a49cae8c3"
+      ],
+      "expected": "2c80bcb03451391d2b18a0d1cc4371c1bbd06e7ed5bedc034ac164164c773799",
+      "actual": "2c80bcb03451391d2b18a0d1cc4371c1bbd06e7ed5bedc034ac164164c773799",
+      "different_bf16": 0,
+      "trace": [
+        1355,
+        1359,
+        1364,
+        1384,
+        1389,
+        1390
+      ],
+      "chip_checked": false,
+      "fallback": true,
+      "finite": true
+    },
+    {
+      "rows": 17,
+      "variant": "aliased",
+      "shapes": [
+        [
+          17,
+          4,
+          6144
+        ],
+        [
+          17,
+          6144
+        ],
+        [
+          17,
+          4
+        ],
+        [
+          17,
+          4,
+          4
+        ]
+      ],
+      "seed": 20270119,
+      "inputs": [
+        "6e00f5d1053d5fdc28f9ac172289c01567d27830906a3c1eb05fba9aa54f4cc8",
+        "c869e7112647a72cc908e5a32a4b70828aeae5eaf4ef683186092a0731023c4f",
+        "b171473ecafad6bc6a037a7d0b1f2bd929772643658baaf32c9beb724fb1f386",
+        "72d8d8d9023db450efe4fb5dce226d9b7d308246aed66d47f25519db94c3890e"
+      ],
+      "expected": "d47534e7f1501e3017bf5d9da3d92ec591a2fb05d85e5693c09d920c5d87cc61",
+      "actual": "d47534e7f1501e3017bf5d9da3d92ec591a2fb05d85e5693c09d920c5d87cc61",
+      "different_bf16": 0,
+      "trace": [
+        1355,
+        1359,
+        1364,
+        1384,
+        1389,
+        1390
+      ],
+      "chip_checked": false,
+      "fallback": true,
+      "finite": true
+    },
+    {
+      "rows": 8193,
+      "variant": "branch1",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          1,
+          6144
+        ],
+        [
+          8193,
+          4
+        ],
+        [
+          8193,
+          4,
+          4
+        ]
+      ],
+      "seed": 20278295,
+      "inputs": [
+        "9356eeafb078b3e1b299d9f0614ce77e0eb938e0d83c1eda7f5478d30e888d1e",
+        "3e12fe6e723a75d707c22fa797dc9b5acbcc09eb8d9b9fb6088e238a2c70febd",
+        "581ac580e1dcdf549c4ca88b77e21fd8ceea901746164c2e5481ba5768aa924d",
+        "bfba82759402a3c7f84ab64bcace145bccfd30ae4607c69548ed4d2cd9d93578"
+      ],
+      "expected": "6ac59816c4606a7cb778e89cb8b40d2c4dde9f6d67c48d073ea4cdae98fdffbf",
+      "actual": "6ac59816c4606a7cb778e89cb8b40d2c4dde9f6d67c48d073ea4cdae98fdffbf",
+      "different_bf16": 0,
+      "trace": [
+        1355,
+        1359,
+        1364,
+        1365,
+        1366,
+        1367,
+        1368,
+        1369,
+        1370,
+        1371,
+        1384,
+        1389,
+        1390
+      ],
+      "chip_checked": false,
+      "fallback": true,
+      "finite": true
+    },
+    {
+      "rows": 8193,
+      "variant": "matrix1",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          8193,
+          6144
+        ],
+        [
+          8193,
+          4
+        ],
+        [
+          8193,
+          1,
+          4
+        ]
+      ],
+      "seed": 20278295,
+      "inputs": [
+        "9356eeafb078b3e1b299d9f0614ce77e0eb938e0d83c1eda7f5478d30e888d1e",
+        "d3e44334c9862ea9731ee3eeed3eac451a388e36eed7e4629f359505f91bec9b",
+        "581ac580e1dcdf549c4ca88b77e21fd8ceea901746164c2e5481ba5768aa924d",
+        "907c2bab0e4481c221c41f1398a849bb220adcc41fc0279c8cbd0621da6f3527"
+      ],
+      "expected": "18f0d4a61d42f75b4e1327e28fe53d12a492b5664cd0065e9b2d192d1897dff0",
+      "actual": "18f0d4a61d42f75b4e1327e28fe53d12a492b5664cd0065e9b2d192d1897dff0",
+      "different_bf16": 0,
+      "trace": [
+        1355,
+        1359,
+        1364,
+        1365,
+        1366,
+        1367,
+        1368,
+        1369,
+        1370,
+        1371,
+        1372,
+        1373,
+        1384,
+        1389,
+        1390
+      ],
+      "chip_checked": false,
+      "fallback": true,
+      "finite": true
+    },
+    {
+      "rows": 8193,
+      "variant": "aliased",
+      "shapes": [
+        [
+          8193,
+          4,
+          6144
+        ],
+        [
+          8193,
+          6144
+        ],
+        [
+          8193,
+          4
+        ],
+        [
+          8193,
+          4,
+          4
+        ]
+      ],
+      "seed": 20278295,
+      "inputs": [
+        "9356eeafb078b3e1b299d9f0614ce77e0eb938e0d83c1eda7f5478d30e888d1e",
+        "3c49d52811cd8385a50a5beb9675f8d73078329ab6072cffc297a0fdb7dda29d",
+        "581ac580e1dcdf549c4ca88b77e21fd8ceea901746164c2e5481ba5768aa924d",
+        "bfba82759402a3c7f84ab64bcace145bccfd30ae4607c69548ed4d2cd9d93578"
+      ],
+      "expected": "ef3dd6f877ab9268a4ea1d9ca54109861c54f38af4ef77e2efe4a1ddbce275f7",
+      "actual": "ef3dd6f877ab9268a4ea1d9ca54109861c54f38af4ef77e2efe4a1ddbce275f7",
+      "different_bf16": 0,
+      "trace": [
+        1355,
+        1359,
+        1364,
+        1365,
+        1366,
+        1367,
+        1368,
+        1369,
+        1370,
+        1371,
+        1372,
+        1373,
+        1374,
+        1384,
+        1389,
+        1390
+      ],
+      "chip_checked": true,
+      "fallback": true,
+      "finite": true
+    }
+  ],
+  "adapters": [
+    "vllm",
+    "vllm.logger",
+    "vllm.triton_utils",
+    "vllm_omni",
+    "vllm_omni.platforms",
+    "vllm_omni.diffusion",
+    "vllm_omni.diffusion.models",
+    "vllm_omni.diffusion.attention",
+    "vllm_omni.diffusion.attention.backends",
+    "vllm_omni.diffusion.layers",
+    "vllm_omni.diffusion.attention.backends.abstract",
+    "vllm_omni.diffusion.attention.layer",
+    "vllm_omni.diffusion.layers.swiglu7",
+    "vllm_omni.diffusion.layers.rope",
+    "vllm_omni.diffusion.layers.mhc",
+    "vllm_omni.diffusion.distributed",
+    "vllm_omni.diffusion.distributed.mh_moe_head_groups"
+  ],
+  "source": {
+    "vllm_omni/diffusion/models/magi2/modeling.py": "84ee3c149692a05220f546c1136ae724732dc88396231bf18f73eeedc0ff5c41",
+    "tests/helpers/mark.py": "cabe40c2341c672e47af6ac418086dd4119fd0d850a1aa70e875e75d643c0206",
+    "vllm_omni/platforms/npu/__init__.py": "e8bf869c95f7ddada1b98cf678157ae77a431517058e451178968ecd5319ffc3",
+    "vllm_omni/diffusion/models/magi2/layers/npu/mhc_kernels.py": "f0eeb59b696d46e057821159a5b6ce526a4d36285ef97227e6bf752cc1885948",
+    "tests/diffusion/models/magi2/test_magi2_npu.py": "093faa8b83646ee11f8d4d6f81f6be298dd6758710c045672e946c00c56808cc",
+    "pyproject.toml": "4e8e0291084ee0c978409a06576c7bd20ae5c215847a521e8800f1c25f92b5b1"
+  },
+  "started": "2027-01-02T09:37:38Z",
+  "before_probe": {
+    "health": "OK",
+    "used_mb": 4692,
+    "total_mb": 65536,
+    "ai_core_pct": 0,
+    "active": 1
+  },
+  "type": "bounded correctness only, no time or allocator comparison",
+  "allocator_limit_fraction": 0.085,
+  "archive": "964a787d29355ecc437e91e1c24e50eb0b8b97effa429777d2e3363ea84376da",
+  "driver": "d956b68e7f1a80d205ef1542560b668fcfbb6e00d2c438f079ca72ca9084b1c0",
+  "base": "988fd0d986a03cef800f85d28f768824c781265b",
+  "objects": {
+    "A": "28a40f57935b723b943929edfcf0e34cc7d03fae",
+    "B": "43e58d7dfa762059fd6e5a37b2efe1fd14361b87"
+  },
+  "baseline_archive": "74eea49a73161332e046dceac215b050ab9e7d84375a879a9d5199de01bc5807",
+  "factor_sha": {
+    "A": "1d3c823de255dd1bc5a993eefceddc708e08a073551615b469c40f5afe46ed7f",
+    "B": "84ee3c149692a05220f546c1136ae724732dc88396231bf18f73eeedc0ff5c41"
+  },
+  "chip": "Ascend910B2C",
+  "torch": "2.10.0+cpu",
+  "torch_npu": "2.10.0.post7",
+  "pytest": [
+    {
+      "name": "test_base_npu_kernel_selection",
+      "outcome": "passed",
+      "reason": ""
+    },
+    {
+      "name": "test_base_a3_mhc_post_chunking",
+      "outcome": "skipped",
+      "reason": "('tests/diffusion/models/magi2/test_magi2_npu.py', 49, 'Skipped: MAGI-2 mHC post chunking requires Ascend A3, got Ascend910B2C')"
+    }
+  ],
+  "python": "3.12.16 (main, Oct 28 2026, 13:55:13) [GCC 12.3.1 (openEuler 12.3.1-110.oe2403sp4)]",
+  "logical": 0,
+  "triton": "3.6.0",
+  "post": {
+    "A": "fec7a807ba106b82f3e2d108740eafc9bc36e0a5d1ae5f33127c5a726a35cbdb",
+    "B": "1c58b22529353c54b632c395bd37a74e225fac02e7c6bcf12099f7d942a567e4"
+  },
+  "pre": {
+    "A": "0aad6dd727342a7684e886213724d2076caeef7c10f839fc9bf7e6b4131b9c90",
+    "B": "0aad6dd727342a7684e886213724d2076caeef7c10f839fc9bf7e6b4131b9c90"
+  },
+  "pytest_rc": 0,
+  "timing": [],
+  "own_peak_allocated": 3323150848,
+  "own_peak_reserved": 3636461568,
+  "after_checks": {
+    "health": "OK",
+    "used_mb": 4785,
+    "total_mb": 65536,
+    "ai_core_pct": 0,
+    "active": 2
+  },
+  "ended": "2027-01-02T09:38:10Z"
+}

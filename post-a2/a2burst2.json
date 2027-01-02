@@ -1,0 +1,2392 @@
+{
+  "head": "abcf483fc84e87ab4db29ca1a8167c593397d569",
+  "tree": "10d3ccb870ae34851af25c8459075934922bd97d",
+  "status": "complete",
+  "selected": [],
+  "checks": [],
+  "adapters": [
+    "vllm",
+    "vllm.logger",
+    "vllm.triton_utils",
+    "vllm_omni",
+    "vllm_omni.platforms",
+    "vllm_omni.diffusion",
+    "vllm_omni.diffusion.models",
+    "vllm_omni.diffusion.attention",
+    "vllm_omni.diffusion.attention.backends",
+    "vllm_omni.diffusion.layers",
+    "vllm_omni.diffusion.attention.backends.abstract",
+    "vllm_omni.diffusion.attention.layer",
+    "vllm_omni.diffusion.layers.swiglu7",
+    "vllm_omni.diffusion.layers.rope",
+    "vllm_omni.diffusion.layers.mhc",
+    "vllm_omni.diffusion.distributed",
+    "vllm_omni.diffusion.distributed.mh_moe_head_groups"
+  ],
+  "source": {
+    "vllm_omni/diffusion/models/magi2/modeling.py": "84ee3c149692a05220f546c1136ae724732dc88396231bf18f73eeedc0ff5c41",
+    "tests/helpers/mark.py": "cabe40c2341c672e47af6ac418086dd4119fd0d850a1aa70e875e75d643c0206",
+    "vllm_omni/platforms/npu/__init__.py": "e8bf869c95f7ddada1b98cf678157ae77a431517058e451178968ecd5319ffc3",
+    "vllm_omni/diffusion/models/magi2/layers/npu/mhc_kernels.py": "f0eeb59b696d46e057821159a5b6ce526a4d36285ef97227e6bf752cc1885948",
+    "tests/diffusion/models/magi2/test_magi2_npu.py": "093faa8b83646ee11f8d4d6f81f6be298dd6758710c045672e946c00c56808cc",
+    "pyproject.toml": "4e8e0291084ee0c978409a06576c7bd20ae5c215847a521e8800f1c25f92b5b1"
+  },
+  "started": "2027-01-02T10:01:03Z",
+  "before_device": {
+    "health": "OK",
+    "used_mb": 3444,
+    "total_mb": 65536,
+    "ai_core_pct": 0,
+    "active": 0
+  },
+  "allocator_limit_fraction": 0.12,
+  "smi": "npu-smi 25.3.rc1                 Version: 25.3.rc1",
+  "archive": "964a787d29355ecc437e91e1c24e50eb0b8b97effa429777d2e3363ea84376da",
+  "driver": "c91d060e1c392c1e2114b4c00064204357c33081befef2ce9c2ad99fe3d9005e",
+  "base": "988fd0d986a03cef800f85d28f768824c781265b",
+  "objects": {
+    "A": "28a40f57935b723b943929edfcf0e34cc7d03fae",
+    "B": "43e58d7dfa762059fd6e5a37b2efe1fd14361b87"
+  },
+  "baseline_archive": "74eea49a73161332e046dceac215b050ab9e7d84375a879a9d5199de01bc5807",
+  "factor_sha": {
+    "A": "1d3c823de255dd1bc5a993eefceddc708e08a073551615b469c40f5afe46ed7f",
+    "B": "84ee3c149692a05220f546c1136ae724732dc88396231bf18f73eeedc0ff5c41"
+  },
+  "chip": "Ascend910B2C",
+  "torch": "2.10.0+cpu",
+  "torch_npu": "2.10.0.post7",
+  "pytest": "8.4.2",
+  "python": "3.12.16 (main, Oct 28 2026, 13:55:13) [GCC 12.3.1 (openEuler 12.3.1-110.oe2403sp4)]",
+  "logical": 0,
+  "triton": "3.6.0",
+  "post": {
+    "A": "fec7a807ba106b82f3e2d108740eafc9bc36e0a5d1ae5f33127c5a726a35cbdb",
+    "B": "1c58b22529353c54b632c395bd37a74e225fac02e7c6bcf12099f7d942a567e4"
+  },
+  "pre": {
+    "A": "0aad6dd727342a7684e886213724d2076caeef7c10f839fc9bf7e6b4131b9c90",
+    "B": "0aad6dd727342a7684e886213724d2076caeef7c10f839fc9bf7e6b4131b9c90"
+  },
+  "arms": {
+    "A": "base",
+    "C": "identical original function",
+    "B": "unchanged head"
+  },
+  "timing": [
+    {
+      "rows": 8193,
+      "seed": 20278294,
+      "inputs": [
+        "0913de86d4395f6f88f9b8208c5728cba4a8b303d803d44895e5453dbb7c7856",
+        "832690e303842975fd786aa7e190033e66ae27c14fcf39ab5be7e26994eaa927",
+        "c3c2a5034cfe01b4f12692b6c7cd5dfc11d97a13fe07025bae6a73b6a81e8f74",
+        "ab69f9a2fd12f4cb42032a08c640752d0f4ad7b7d81283e3bf585be0bcdecdd5"
+      ],
+      "expected": "3052e16b8163a2e0edea92cd2b287879e9d4b0db6cba415bf06887ae170b23f5",
+      "calls_per_burst": 8,
+      "warm": [
+        [
+          {
+            "arm": "A",
+            "device_ms": 73.94767761230469,
+            "wall_ns": 74421665,
+            "submit_thread_ns": 1347058,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 73.92681884765625,
+            "wall_ns": 74082084,
+            "submit_thread_ns": 1417999,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 74.0625,
+            "wall_ns": 74162761,
+            "submit_thread_ns": 1111316,
+            "different_final_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "C",
+            "device_ms": 73.97477722167969,
+            "wall_ns": 74100976,
+            "submit_thread_ns": 1415981,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 74.00083923339844,
+            "wall_ns": 74140134,
+            "submit_thread_ns": 1431243,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 74.03137969970703,
+            "wall_ns": 74164687,
+            "submit_thread_ns": 1578723,
+            "different_final_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "B",
+            "device_ms": 74.01687622070312,
+            "wall_ns": 74171557,
+            "submit_thread_ns": 1638661,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 73.93811798095703,
+            "wall_ns": 74024342,
+            "submit_thread_ns": 1118630,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 73.89431762695312,
+            "wall_ns": 73975618,
+            "submit_thread_ns": 1026911,
+            "different_final_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "A",
+            "device_ms": 73.92130279541016,
+            "wall_ns": 74016531,
+            "submit_thread_ns": 996080,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 73.95204162597656,
+            "wall_ns": 74037549,
+            "submit_thread_ns": 1126625,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 73.88838195800781,
+            "wall_ns": 73967035,
+            "submit_thread_ns": 857649,
+            "different_final_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "C",
+            "device_ms": 73.99539947509766,
+            "wall_ns": 74173888,
+            "submit_thread_ns": 1259059,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 74.01750183105469,
+            "wall_ns": 74221173,
+            "submit_thread_ns": 1610953,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 73.94400024414062,
+            "wall_ns": 74070241,
+            "submit_thread_ns": 867591,
+            "different_final_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "B",
+            "device_ms": 73.91889953613281,
+            "wall_ns": 74021626,
+            "submit_thread_ns": 812230,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 73.87946319580078,
+            "wall_ns": 73983879,
+            "submit_thread_ns": 775915,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 73.89141845703125,
+            "wall_ns": 73983691,
+            "submit_thread_ns": 705426,
+            "different_final_bf16": 0
+          }
+        ]
+      ],
+      "blocks": [
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 73.95353698730469,
+              "wall_ns": 74081122,
+              "submit_thread_ns": 907451,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.93408203125,
+              "wall_ns": 74026408,
+              "submit_thread_ns": 739562,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.88455963134766,
+              "wall_ns": 73969317,
+              "submit_thread_ns": 752630,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 73.86579895019531,
+              "wall_ns": 73975224,
+              "submit_thread_ns": 687327,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.91561889648438,
+              "wall_ns": 73996872,
+              "submit_thread_ns": 789833,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.88800048828125,
+              "wall_ns": 73973052,
+              "submit_thread_ns": 792802,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 73.92871856689453,
+              "wall_ns": 74327358,
+              "submit_thread_ns": 745987,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.86335754394531,
+              "wall_ns": 74173141,
+              "submit_thread_ns": 857930,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.93620300292969,
+              "wall_ns": 74042270,
+              "submit_thread_ns": 857699,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 73.96510314941406,
+              "wall_ns": 74077625,
+              "submit_thread_ns": 1021372,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.94550323486328,
+              "wall_ns": 74075281,
+              "submit_thread_ns": 985780,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.91818237304688,
+              "wall_ns": 74014939,
+              "submit_thread_ns": 864797,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 73.89156341552734,
+              "wall_ns": 73972108,
+              "submit_thread_ns": 706194,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.90003967285156,
+              "wall_ns": 73969295,
+              "submit_thread_ns": 810890,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.9256591796875,
+              "wall_ns": 73990607,
+              "submit_thread_ns": 848549,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 73.88555908203125,
+              "wall_ns": 73955593,
+              "submit_thread_ns": 700829,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.89874267578125,
+              "wall_ns": 73967691,
+              "submit_thread_ns": 675332,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.88876342773438,
+              "wall_ns": 74001200,
+              "submit_thread_ns": 692050,
+              "different_final_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 73.97942352294922,
+              "wall_ns": 74121961,
+              "submit_thread_ns": 817201,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.99616241455078,
+              "wall_ns": 74108609,
+              "submit_thread_ns": 918326,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.98648071289062,
+              "wall_ns": 74109312,
+              "submit_thread_ns": 881635,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 73.95349884033203,
+              "wall_ns": 74053165,
+              "submit_thread_ns": 816910,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.88929748535156,
+              "wall_ns": 73993208,
+              "submit_thread_ns": 686992,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.8841781616211,
+              "wall_ns": 73973040,
+              "submit_thread_ns": 642033,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 73.88262176513672,
+              "wall_ns": 73970868,
+              "submit_thread_ns": 643953,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.87802124023438,
+              "wall_ns": 73963085,
+              "submit_thread_ns": 653361,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.9374008178711,
+              "wall_ns": 74019529,
+              "submit_thread_ns": 751298,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 73.87132263183594,
+              "wall_ns": 75241145,
+              "submit_thread_ns": 655893,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.98194122314453,
+              "wall_ns": 74079510,
+              "submit_thread_ns": 857803,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 74.05355834960938,
+              "wall_ns": 74162166,
+              "submit_thread_ns": 842710,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 73.97408294677734,
+              "wall_ns": 74063358,
+              "submit_thread_ns": 806527,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.91352081298828,
+              "wall_ns": 74025533,
+              "submit_thread_ns": 693073,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.86995697021484,
+              "wall_ns": 73958861,
+              "submit_thread_ns": 726100,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 73.90582275390625,
+              "wall_ns": 73986356,
+              "submit_thread_ns": 994481,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.87528228759766,
+              "wall_ns": 73953117,
+              "submit_thread_ns": 966634,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.91348266601562,
+              "wall_ns": 73989380,
+              "submit_thread_ns": 1116350,
+              "different_final_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "A",
+              "device_ms": 73.96753692626953,
+              "wall_ns": 74084113,
+              "submit_thread_ns": 874790,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.92729949951172,
+              "wall_ns": 74006665,
+              "submit_thread_ns": 744360,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.87608337402344,
+              "wall_ns": 73948316,
+              "submit_thread_ns": 657116,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 73.88368225097656,
+              "wall_ns": 73956765,
+              "submit_thread_ns": 618622,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.90071868896484,
+              "wall_ns": 73969386,
+              "submit_thread_ns": 610259,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.90750122070312,
+              "wall_ns": 73977380,
+              "submit_thread_ns": 696237,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 73.9233627319336,
+              "wall_ns": 74031542,
+              "submit_thread_ns": 644659,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.93244171142578,
+              "wall_ns": 74018071,
+              "submit_thread_ns": 870349,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.88892364501953,
+              "wall_ns": 73963351,
+              "submit_thread_ns": 663606,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 73.93202209472656,
+              "wall_ns": 74031487,
+              "submit_thread_ns": 756164,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.92131805419922,
+              "wall_ns": 74016196,
+              "submit_thread_ns": 720537,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.89459991455078,
+              "wall_ns": 73989748,
+              "submit_thread_ns": 648474,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 73.83624267578125,
+              "wall_ns": 73937284,
+              "submit_thread_ns": 606680,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.89241790771484,
+              "wall_ns": 73985750,
+              "submit_thread_ns": 666569,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.92146301269531,
+              "wall_ns": 74007300,
+              "submit_thread_ns": 722794,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 73.8853988647461,
+              "wall_ns": 73957939,
+              "submit_thread_ns": 682617,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.87519836425781,
+              "wall_ns": 73943583,
+              "submit_thread_ns": 630096,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.84729766845703,
+              "wall_ns": 73909106,
+              "submit_thread_ns": 637238,
+              "different_final_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "A",
+              "device_ms": 73.96563720703125,
+              "wall_ns": 74088151,
+              "submit_thread_ns": 831156,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.96485900878906,
+              "wall_ns": 74040768,
+              "submit_thread_ns": 778460,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.93560028076172,
+              "wall_ns": 74033046,
+              "submit_thread_ns": 775807,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 73.87757873535156,
+              "wall_ns": 73959544,
+              "submit_thread_ns": 613713,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.88008117675781,
+              "wall_ns": 73954134,
+              "submit_thread_ns": 596910,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.94322204589844,
+              "wall_ns": 74022649,
+              "submit_thread_ns": 781934,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 73.91210174560547,
+              "wall_ns": 73986706,
+              "submit_thread_ns": 748119,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.90892028808594,
+              "wall_ns": 73973278,
+              "submit_thread_ns": 644033,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.88834381103516,
+              "wall_ns": 73955063,
+              "submit_thread_ns": 651484,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 73.86457824707031,
+              "wall_ns": 73931641,
+              "submit_thread_ns": 588858,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.92622375488281,
+              "wall_ns": 74010843,
+              "submit_thread_ns": 807275,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.92153930664062,
+              "wall_ns": 74001363,
+              "submit_thread_ns": 629130,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 73.91291809082031,
+              "wall_ns": 74002973,
+              "submit_thread_ns": 759190,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.91739654541016,
+              "wall_ns": 74008297,
+              "submit_thread_ns": 682846,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.88909912109375,
+              "wall_ns": 73976439,
+              "submit_thread_ns": 628462,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 73.84443664550781,
+              "wall_ns": 73922281,
+              "submit_thread_ns": 598922,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.87312316894531,
+              "wall_ns": 73942236,
+              "submit_thread_ns": 647161,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.9672622680664,
+              "wall_ns": 74040966,
+              "submit_thread_ns": 768013,
+              "different_final_bf16": 0
+            }
+          ]
+        ]
+      ],
+      "median_us_per_call": {
+        "A": 9236.291408538818,
+        "B": 9241.00112915039,
+        "C": 9236.10258102417
+      }
+    },
+    {
+      "rows": 8191,
+      "seed": 20278292,
+      "inputs": [
+        "f5975aa6f9f2a8ade944301d8159641dd3d361f573e6518993f3b27061feb11b",
+        "4ce863c12eec38be1a3f12a6cea92ee039518ab6ec829961f3cb1b02f0496a53",
+        "717a88ab37edf5e81712ed1fb95e96e2f6727e0c2d8902974495b35023250d9a",
+        "f102183e685aa70ed49070540d40798521e4e87995ec451f9053e5e9aada0af8"
+      ],
+      "expected": "bb277db62f5bb531db33ee4c30333dd588f54075f1286d32a3b20593332cdcde",
+      "calls_per_burst": 8,
+      "warm": [
+        [
+          {
+            "arm": "B",
+            "device_ms": 74.09519958496094,
+            "wall_ns": 75487703,
+            "submit_thread_ns": 1479741,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 74.06867980957031,
+            "wall_ns": 74302831,
+            "submit_thread_ns": 1418702,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 74.01753997802734,
+            "wall_ns": 74238630,
+            "submit_thread_ns": 740579,
+            "different_final_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "A",
+            "device_ms": 74.04071807861328,
+            "wall_ns": 74186192,
+            "submit_thread_ns": 810030,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 73.9885025024414,
+            "wall_ns": 74129029,
+            "submit_thread_ns": 715880,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 74.00335693359375,
+            "wall_ns": 74135529,
+            "submit_thread_ns": 756813,
+            "different_final_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "A",
+            "device_ms": 73.96351623535156,
+            "wall_ns": 74085143,
+            "submit_thread_ns": 665569,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 73.9489974975586,
+            "wall_ns": 74077309,
+            "submit_thread_ns": 622038,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 73.9837417602539,
+            "wall_ns": 74106103,
+            "submit_thread_ns": 647234,
+            "different_final_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "B",
+            "device_ms": 73.96688079833984,
+            "wall_ns": 74078074,
+            "submit_thread_ns": 647995,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 73.98665618896484,
+            "wall_ns": 74082333,
+            "submit_thread_ns": 662425,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 73.9789810180664,
+            "wall_ns": 74055286,
+            "submit_thread_ns": 668532,
+            "different_final_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "C",
+            "device_ms": 73.92057800292969,
+            "wall_ns": 74004007,
+            "submit_thread_ns": 624666,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 73.99111938476562,
+            "wall_ns": 74077535,
+            "submit_thread_ns": 635181,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 73.9683609008789,
+            "wall_ns": 74050613,
+            "submit_thread_ns": 605288,
+            "different_final_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "C",
+            "device_ms": 73.96617889404297,
+            "wall_ns": 74051294,
+            "submit_thread_ns": 596301,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 73.93302154541016,
+            "wall_ns": 74011390,
+            "submit_thread_ns": 608981,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 73.98783874511719,
+            "wall_ns": 74072924,
+            "submit_thread_ns": 636507,
+            "different_final_bf16": 0
+          }
+        ]
+      ],
+      "blocks": [
+        [
+          [
+            {
+              "arm": "B",
+              "device_ms": 74.07138061523438,
+              "wall_ns": 74244694,
+              "submit_thread_ns": 1228028,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.990478515625,
+              "wall_ns": 74076560,
+              "submit_thread_ns": 713560,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.96134185791016,
+              "wall_ns": 74039459,
+              "submit_thread_ns": 640611,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 73.9561996459961,
+              "wall_ns": 74057089,
+              "submit_thread_ns": 622620,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.95149993896484,
+              "wall_ns": 74351607,
+              "submit_thread_ns": 632865,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.9531021118164,
+              "wall_ns": 74214233,
+              "submit_thread_ns": 652617,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 74.016357421875,
+              "wall_ns": 74123727,
+              "submit_thread_ns": 811582,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.96852111816406,
+              "wall_ns": 74071607,
+              "submit_thread_ns": 762947,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.99469757080078,
+              "wall_ns": 74079546,
+              "submit_thread_ns": 691219,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 73.99178314208984,
+              "wall_ns": 74091454,
+              "submit_thread_ns": 707911,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 74.01798248291016,
+              "wall_ns": 74128334,
+              "submit_thread_ns": 1130529,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.9702377319336,
+              "wall_ns": 74060512,
+              "submit_thread_ns": 990927,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 73.9469985961914,
+              "wall_ns": 74270407,
+              "submit_thread_ns": 1248367,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 74.07112121582031,
+              "wall_ns": 74296599,
+              "submit_thread_ns": 1647931,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 74.1204605102539,
+              "wall_ns": 74277212,
+              "submit_thread_ns": 1174403,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 74.05680084228516,
+              "wall_ns": 74303254,
+              "submit_thread_ns": 1255387,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 74.03679656982422,
+              "wall_ns": 74163757,
+              "submit_thread_ns": 792241,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.95294189453125,
+              "wall_ns": 74518852,
+              "submit_thread_ns": 726905,
+              "different_final_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "A",
+              "device_ms": 73.9997787475586,
+              "wall_ns": 74163768,
+              "submit_thread_ns": 897269,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 74.04885864257812,
+              "wall_ns": 74198763,
+              "submit_thread_ns": 850382,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 74.03864288330078,
+              "wall_ns": 74198832,
+              "submit_thread_ns": 1357278,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 74.03515625,
+              "wall_ns": 74144833,
+              "submit_thread_ns": 1176081,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.96707916259766,
+              "wall_ns": 74043660,
+              "submit_thread_ns": 922623,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 74.03112030029297,
+              "wall_ns": 74163610,
+              "submit_thread_ns": 1115483,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 74.07012176513672,
+              "wall_ns": 74262178,
+              "submit_thread_ns": 1278146,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 74.0837631225586,
+              "wall_ns": 74813251,
+              "submit_thread_ns": 1213955,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 74.00968170166016,
+              "wall_ns": 74135398,
+              "submit_thread_ns": 762687,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 73.9576416015625,
+              "wall_ns": 74090510,
+              "submit_thread_ns": 652600,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.94808197021484,
+              "wall_ns": 74071181,
+              "submit_thread_ns": 626219,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.9576416015625,
+              "wall_ns": 74067843,
+              "submit_thread_ns": 618083,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 74.04177856445312,
+              "wall_ns": 74375930,
+              "submit_thread_ns": 882069,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 74.05670166015625,
+              "wall_ns": 74215314,
+              "submit_thread_ns": 1257761,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 74.08145904541016,
+              "wall_ns": 74275764,
+              "submit_thread_ns": 1461013,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 74.06423950195312,
+              "wall_ns": 74203558,
+              "submit_thread_ns": 854996,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.98387908935547,
+              "wall_ns": 74081915,
+              "submit_thread_ns": 715445,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 74.01322174072266,
+              "wall_ns": 74119460,
+              "submit_thread_ns": 688451,
+              "different_final_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 74.07980346679688,
+              "wall_ns": 74257853,
+              "submit_thread_ns": 872801,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 74.03685760498047,
+              "wall_ns": 74134751,
+              "submit_thread_ns": 791872,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 74.0787582397461,
+              "wall_ns": 74202292,
+              "submit_thread_ns": 1146264,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 74.00061798095703,
+              "wall_ns": 74107342,
+              "submit_thread_ns": 816277,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 74.00823974609375,
+              "wall_ns": 74096828,
+              "submit_thread_ns": 666217,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.95564270019531,
+              "wall_ns": 74037476,
+              "submit_thread_ns": 961120,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 73.98432159423828,
+              "wall_ns": 74094017,
+              "submit_thread_ns": 775706,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.96351623535156,
+              "wall_ns": 74076360,
+              "submit_thread_ns": 651928,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 74.04067993164062,
+              "wall_ns": 74155856,
+              "submit_thread_ns": 863533,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 73.96778106689453,
+              "wall_ns": 74061855,
+              "submit_thread_ns": 657512,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 74.01339721679688,
+              "wall_ns": 74152865,
+              "submit_thread_ns": 743983,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.99178314208984,
+              "wall_ns": 74104702,
+              "submit_thread_ns": 1090635,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 74.01392364501953,
+              "wall_ns": 74154225,
+              "submit_thread_ns": 1085090,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.99939727783203,
+              "wall_ns": 74869224,
+              "submit_thread_ns": 1118165,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.94951629638672,
+              "wall_ns": 74031602,
+              "submit_thread_ns": 1030375,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 73.97373962402344,
+              "wall_ns": 74059975,
+              "submit_thread_ns": 1018377,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.98661804199219,
+              "wall_ns": 74079758,
+              "submit_thread_ns": 932983,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 73.96790313720703,
+              "wall_ns": 74082555,
+              "submit_thread_ns": 944254,
+              "different_final_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 74.0531005859375,
+              "wall_ns": 74235666,
+              "submit_thread_ns": 913306,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 74.02278137207031,
+              "wall_ns": 74174127,
+              "submit_thread_ns": 902753,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 74.02104187011719,
+              "wall_ns": 74131045,
+              "submit_thread_ns": 1144499,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 74.08392333984375,
+              "wall_ns": 74242951,
+              "submit_thread_ns": 1243167,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 74.08992004394531,
+              "wall_ns": 74294691,
+              "submit_thread_ns": 1377087,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 74.09221649169922,
+              "wall_ns": 74210174,
+              "submit_thread_ns": 871037,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 73.98396301269531,
+              "wall_ns": 74081270,
+              "submit_thread_ns": 776241,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 74.02310180664062,
+              "wall_ns": 74135421,
+              "submit_thread_ns": 910832,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 74.04174041748047,
+              "wall_ns": 74172221,
+              "submit_thread_ns": 777389,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 74.0093994140625,
+              "wall_ns": 74146369,
+              "submit_thread_ns": 800199,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 80.01712036132812,
+              "wall_ns": 86063687,
+              "submit_thread_ns": 10303516,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 74.06066131591797,
+              "wall_ns": 74181865,
+              "submit_thread_ns": 885890,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 74.07933807373047,
+              "wall_ns": 74214634,
+              "submit_thread_ns": 1298489,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 74.05168151855469,
+              "wall_ns": 74156946,
+              "submit_thread_ns": 1121505,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.9961166381836,
+              "wall_ns": 74091006,
+              "submit_thread_ns": 730632,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 74.01423645019531,
+              "wall_ns": 74111987,
+              "submit_thread_ns": 714921,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 73.9679183959961,
+              "wall_ns": 74053645,
+              "submit_thread_ns": 654924,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 73.93978118896484,
+              "wall_ns": 74040357,
+              "submit_thread_ns": 621475,
+              "different_final_bf16": 0
+            }
+          ]
+        ]
+      ],
+      "median_us_per_call": {
+        "A": 9249.743461608887,
+        "B": 9253.368854522705,
+        "C": 9251.96123123169
+      }
+    },
+    {
+      "rows": 12132,
+      "seed": 20282233,
+      "inputs": [
+        "906e44fefbac39a523fd632ca3c257ec120df794d55eed6aaa314014a87d0120",
+        "00e3a977c3431179ebd2cc4b1d55f9683eac6a0c9c8c7551b518b7cfd6e7d173",
+        "96fbcfeef12484013f2e44e4fc52338e15aac5536e80ed5128cd340761b8a789",
+        "a42324be876082e3838ec20b3c2954ffc46b1c54acf32ea53dcf8e08c10da1e3"
+      ],
+      "expected": "0ae2fef570e5a6972ad8d110a5f77ec5314dbd866d13969d912f0cfd23991fd6",
+      "calls_per_burst": 8,
+      "warm": [
+        [
+          {
+            "arm": "B",
+            "device_ms": 109.77591705322266,
+            "wall_ns": 109960443,
+            "submit_thread_ns": 960367,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 109.79969787597656,
+            "wall_ns": 109890327,
+            "submit_thread_ns": 763708,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 109.76445770263672,
+            "wall_ns": 109908424,
+            "submit_thread_ns": 1029681,
+            "different_final_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "A",
+            "device_ms": 109.777099609375,
+            "wall_ns": 109883229,
+            "submit_thread_ns": 851650,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 109.74703979492188,
+            "wall_ns": 109824771,
+            "submit_thread_ns": 668468,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 109.77274322509766,
+            "wall_ns": 109840486,
+            "submit_thread_ns": 713508,
+            "different_final_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "B",
+            "device_ms": 109.71299743652344,
+            "wall_ns": 109779028,
+            "submit_thread_ns": 654481,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 109.69709777832031,
+            "wall_ns": 109767836,
+            "submit_thread_ns": 620727,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 109.74465942382812,
+            "wall_ns": 109850668,
+            "submit_thread_ns": 668302,
+            "different_final_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "A",
+            "device_ms": 109.78617858886719,
+            "wall_ns": 109887689,
+            "submit_thread_ns": 730977,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 109.70948028564453,
+            "wall_ns": 109806297,
+            "submit_thread_ns": 745574,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "C",
+            "device_ms": 109.68974304199219,
+            "wall_ns": 109772806,
+            "submit_thread_ns": 601114,
+            "different_final_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "C",
+            "device_ms": 109.73407745361328,
+            "wall_ns": 109813702,
+            "submit_thread_ns": 629327,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 109.74099731445312,
+            "wall_ns": 109809134,
+            "submit_thread_ns": 671254,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 109.69376373291016,
+            "wall_ns": 109759280,
+            "submit_thread_ns": 586413,
+            "different_final_bf16": 0
+          }
+        ],
+        [
+          {
+            "arm": "C",
+            "device_ms": 109.69760131835938,
+            "wall_ns": 109772383,
+            "submit_thread_ns": 626668,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "A",
+            "device_ms": 109.70030212402344,
+            "wall_ns": 109777952,
+            "submit_thread_ns": 574076,
+            "different_final_bf16": 0
+          },
+          {
+            "arm": "B",
+            "device_ms": 109.80977630615234,
+            "wall_ns": 109935268,
+            "submit_thread_ns": 697386,
+            "different_final_bf16": 0
+          }
+        ]
+      ],
+      "blocks": [
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 109.8160171508789,
+              "wall_ns": 109964624,
+              "submit_thread_ns": 844029,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.76434326171875,
+              "wall_ns": 109859728,
+              "submit_thread_ns": 657934,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.74980163574219,
+              "wall_ns": 109835137,
+              "submit_thread_ns": 721293,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 109.70918273925781,
+              "wall_ns": 109785469,
+              "submit_thread_ns": 670725,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.73880004882812,
+              "wall_ns": 109825877,
+              "submit_thread_ns": 722932,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.74816131591797,
+              "wall_ns": 109824313,
+              "submit_thread_ns": 604376,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 109.71367645263672,
+              "wall_ns": 109803841,
+              "submit_thread_ns": 624537,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.85456085205078,
+              "wall_ns": 109953230,
+              "submit_thread_ns": 826038,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.73011779785156,
+              "wall_ns": 109846887,
+              "submit_thread_ns": 657139,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 109.78617858886719,
+              "wall_ns": 109985286,
+              "submit_thread_ns": 771610,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.78721618652344,
+              "wall_ns": 109904848,
+              "submit_thread_ns": 762852,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.81754302978516,
+              "wall_ns": 109913681,
+              "submit_thread_ns": 783119,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 109.77110290527344,
+              "wall_ns": 109862749,
+              "submit_thread_ns": 690034,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.70020294189453,
+              "wall_ns": 109787190,
+              "submit_thread_ns": 649658,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.7063980102539,
+              "wall_ns": 109796577,
+              "submit_thread_ns": 642440,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 109.75775909423828,
+              "wall_ns": 109845031,
+              "submit_thread_ns": 695468,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.68708038330078,
+              "wall_ns": 109771497,
+              "submit_thread_ns": 599588,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.70887756347656,
+              "wall_ns": 109790284,
+              "submit_thread_ns": 618369,
+              "different_final_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 109.79631805419922,
+              "wall_ns": 109959010,
+              "submit_thread_ns": 784457,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.74893951416016,
+              "wall_ns": 109854571,
+              "submit_thread_ns": 730703,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.77210235595703,
+              "wall_ns": 109849936,
+              "submit_thread_ns": 702256,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 109.71511840820312,
+              "wall_ns": 109803919,
+              "submit_thread_ns": 641767,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.7217788696289,
+              "wall_ns": 109811245,
+              "submit_thread_ns": 597593,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.90058135986328,
+              "wall_ns": 110025217,
+              "submit_thread_ns": 977793,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 109.77960205078125,
+              "wall_ns": 109891802,
+              "submit_thread_ns": 776722,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.78833770751953,
+              "wall_ns": 109880409,
+              "submit_thread_ns": 766294,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.72109985351562,
+              "wall_ns": 109795965,
+              "submit_thread_ns": 638978,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 109.67391967773438,
+              "wall_ns": 109939796,
+              "submit_thread_ns": 700646,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.7574234008789,
+              "wall_ns": 109879635,
+              "submit_thread_ns": 682139,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.80339813232422,
+              "wall_ns": 109920146,
+              "submit_thread_ns": 787512,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 109.8335189819336,
+              "wall_ns": 109981627,
+              "submit_thread_ns": 967143,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.85781860351562,
+              "wall_ns": 110027568,
+              "submit_thread_ns": 873960,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.79222106933594,
+              "wall_ns": 109946998,
+              "submit_thread_ns": 938108,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 109.78105926513672,
+              "wall_ns": 110199382,
+              "submit_thread_ns": 783724,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.78733825683594,
+              "wall_ns": 109892598,
+              "submit_thread_ns": 852886,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.78024291992188,
+              "wall_ns": 109878300,
+              "submit_thread_ns": 692862,
+              "different_final_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "C",
+              "device_ms": 109.71868133544922,
+              "wall_ns": 110092910,
+              "submit_thread_ns": 1117751,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.78795623779297,
+              "wall_ns": 109913982,
+              "submit_thread_ns": 986248,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.8199234008789,
+              "wall_ns": 109964629,
+              "submit_thread_ns": 848941,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 109.80829620361328,
+              "wall_ns": 109933480,
+              "submit_thread_ns": 769627,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.77294158935547,
+              "wall_ns": 109881069,
+              "submit_thread_ns": 813722,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.71526336669922,
+              "wall_ns": 109782558,
+              "submit_thread_ns": 689558,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 109.74839782714844,
+              "wall_ns": 109815982,
+              "submit_thread_ns": 664643,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.71630096435547,
+              "wall_ns": 109804528,
+              "submit_thread_ns": 645727,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.695556640625,
+              "wall_ns": 109819809,
+              "submit_thread_ns": 670486,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 109.7712173461914,
+              "wall_ns": 109898075,
+              "submit_thread_ns": 884085,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.8477783203125,
+              "wall_ns": 109969487,
+              "submit_thread_ns": 946850,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.77989959716797,
+              "wall_ns": 109913933,
+              "submit_thread_ns": 698006,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 109.80819702148438,
+              "wall_ns": 109919686,
+              "submit_thread_ns": 816076,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.83260345458984,
+              "wall_ns": 109940501,
+              "submit_thread_ns": 808160,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.74108123779297,
+              "wall_ns": 109826807,
+              "submit_thread_ns": 624921,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 109.7490005493164,
+              "wall_ns": 110036457,
+              "submit_thread_ns": 874752,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.82987976074219,
+              "wall_ns": 110006284,
+              "submit_thread_ns": 817107,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.7197036743164,
+              "wall_ns": 109811247,
+              "submit_thread_ns": 622154,
+              "different_final_bf16": 0
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "arm": "A",
+              "device_ms": 109.76300048828125,
+              "wall_ns": 109933892,
+              "submit_thread_ns": 797030,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.85237884521484,
+              "wall_ns": 110007120,
+              "submit_thread_ns": 870386,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.76476287841797,
+              "wall_ns": 109885373,
+              "submit_thread_ns": 791011,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 109.73590087890625,
+              "wall_ns": 109855396,
+              "submit_thread_ns": 692361,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.75377655029297,
+              "wall_ns": 109862367,
+              "submit_thread_ns": 687833,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.80770111083984,
+              "wall_ns": 109928997,
+              "submit_thread_ns": 808523,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "A",
+              "device_ms": 109.75424194335938,
+              "wall_ns": 109930216,
+              "submit_thread_ns": 771437,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.78083801269531,
+              "wall_ns": 109931274,
+              "submit_thread_ns": 823262,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.83026123046875,
+              "wall_ns": 109970194,
+              "submit_thread_ns": 829821,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "C",
+              "device_ms": 109.73766326904297,
+              "wall_ns": 109880815,
+              "submit_thread_ns": 659556,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "B",
+              "device_ms": 109.7663803100586,
+              "wall_ns": 109907426,
+              "submit_thread_ns": 762272,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.7204818725586,
+              "wall_ns": 109833272,
+              "submit_thread_ns": 696911,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 109.73951721191406,
+              "wall_ns": 110048007,
+              "submit_thread_ns": 827620,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.74610137939453,
+              "wall_ns": 109846975,
+              "submit_thread_ns": 651549,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.77062225341797,
+              "wall_ns": 109976797,
+              "submit_thread_ns": 849996,
+              "different_final_bf16": 0
+            }
+          ],
+          [
+            {
+              "arm": "B",
+              "device_ms": 109.799560546875,
+              "wall_ns": 109940615,
+              "submit_thread_ns": 884927,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "C",
+              "device_ms": 109.76383972167969,
+              "wall_ns": 109858729,
+              "submit_thread_ns": 721595,
+              "different_final_bf16": 0
+            },
+            {
+              "arm": "A",
+              "device_ms": 109.7784194946289,
+              "wall_ns": 109858714,
+              "submit_thread_ns": 667012,
+              "different_final_bf16": 0
+            }
+          ]
+        ]
+      ],
+      "median_us_per_call": {
+        "A": 13719.827651977539,
+        "B": 13723.479747772217,
+        "C": 13720.078945159912
+      }
+    }
+  ],
+  "solo_checks": [
+    {
+      "health": "OK",
+      "used_mb": 3498,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 7743,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 7749,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 7750,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 7749,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 7749,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 7750,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 7750,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 7738,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 7738,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 7738,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 7737,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 7737,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 7738,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 7738,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 9774,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 9773,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 9774,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 9773,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 9774,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    },
+    {
+      "health": "OK",
+      "used_mb": 9773,
+      "total_mb": 65536,
+      "ai_core_pct": 0,
+      "active": 1
+    }
+  ],
+  "after_checks": {
+    "health": "OK",
+    "used_mb": 3513,
+    "total_mb": 65536,
+    "ai_core_pct": 0,
+    "active": 1
+  },
+  "ended": "2027-01-02T10:02:11Z"
+}
