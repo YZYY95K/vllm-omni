@@ -1,0 +1,285 @@
+﻿family,index,endpoint,kind,label,category,model,images,videos,audio,base,head,base_calls,head_calls,base_registered,head_registered,head_left,first,groups,parents,frames,fps,audio_hz,input_digest
+requests,0,/v1/videos/sync,files,files,conserved,Magi2VideoPipeline,1,0,0,success,success,1,1,0,0,0,0,0,[],13,12.5,44100,0abbc930e3fdf0baac774caabb745200432a107b8a8ea31aa42c8ef94e6efced
+requests,1,/v1/videos/sync,image_reference,image_reference,conserved,Magi2VideoPipeline,1,0,0,success,success,1,1,0,0,0,0,0,[],13,12.5,44100,3b001c3e40fc02d168de68b7f9f200a54c87f01c94e754d5bcfd2c2902dae55c
+requests,2,/v1/videos/sync,files,files,conserved,Magi2VideoPipeline,12,0,0,success,success,1,1,0,0,0,,12,[],13,12.5,44100,e363fcdaee5e4231b10920d99d4f4bf7bb6415a93eb11b87b5204ddce3224495
+requests,3,/v1/videos/sync,image_reference,image_reference,conserved,Magi2VideoPipeline,12,0,0,success,success,1,1,0,0,0,,12,[],13,12.5,44100,3e73d88fe370deac20ef03be2eb881c3c476a9892b5334f275568058c871f77c
+requests,4,/v1/videos/sync,files,files,corrected,Magi2VideoPipeline,13,0,0,submit-400,success,0,1,0,0,0,,13,[],13,12.5,44100,b7a0857e6431fc6ce6f1f39a3add22b727c0c38d6131241590724da1eebcc54b
+requests,5,/v1/videos/sync,image_reference,image_reference,conserved,Magi2VideoPipeline,13,0,0,success,success,1,1,0,0,0,,13,[],13,12.5,44100,f8d9584067f9f8a2bd352212615dc13e6ce4e78d0b6fbe8aaea02408b14737fc
+requests,6,/v1/videos/sync,files,files,corrected,Magi2VideoPipeline,13,0,0,submit-400,success,0,1,0,0,0,0,12,[],13,12.5,44100,e83d94e16bb37b0ab9eb2eefcec3c11d90c9e772ab8ea8ab4a642936e2c79787
+requests,7,/v1/videos/sync,image_reference,image_reference,conserved,Magi2VideoPipeline,13,0,0,success,success,1,1,0,0,0,0,12,[],13,12.5,44100,410637e2a2e9a576e14ca3fe1a180c5540d688cd426a6c2e3748745e09c3f5ef
+requests,8,/v1/videos/sync,files,files,corrected,Magi2VideoPipeline,13,0,0,submit-400,success,0,1,0,0,0,6,12,[],13,12.5,44100,ed72e490773500741c57a89719c99a66c95a7a1dbe2033a2941a3ba0e52c5759
+requests,9,/v1/videos/sync,image_reference,image_reference,conserved,Magi2VideoPipeline,13,0,0,success,success,1,1,0,0,0,6,12,[],13,12.5,44100,924b9b89ba90ec48a5facb8b7064d9c9d4ffa13311956dd48ffb545156097f77
+requests,10,/v1/videos/sync,files,files,corrected,Magi2VideoPipeline,50,0,0,submit-400,success,0,1,0,0,0,,50,[],13,12.5,44100,d6a1f5a56df454aa6842d3596e1f6f815c041473e76d8a21f19c31f71918b4bc
+requests,11,/v1/videos/sync,image_reference,image_reference,conserved,Magi2VideoPipeline,50,0,0,success,success,1,1,0,0,0,,50,[],13,12.5,44100,8f81dceb62914431233d299e1924371f404393954de8382980457fe994c2e89f
+requests,12,/v1/videos/sync,files,files,invalid,Magi2VideoPipeline,51,0,0,submit-400,submit-400,0,1,0,0,0,,0,[],,,,4a13a64cd68baa54dcf49284a547a8e14f7f024567eb1d221e4ea570f5c8b052
+requests,13,/v1/videos/sync,image_reference,image_reference,invalid,Magi2VideoPipeline,51,0,0,submit-400,submit-400,1,1,0,0,0,,0,[],,,,f2a43d8572b7e2e6aefc75d484d60981af24266a1e5ef55d2b93f493b915900d
+requests,14,/v1/videos/sync,files,files,corrected,Magi2VideoPipeline,51,0,0,submit-400,success,0,1,0,0,0,0,50,[],13,12.5,44100,209762c554b8d9212f068952c7fa1eac9bea6d2377ab2a2e5d4b5d62c765d68f
+requests,15,/v1/videos/sync,image_reference,image_reference,conserved,Magi2VideoPipeline,51,0,0,success,success,1,1,0,0,0,0,50,[],13,12.5,44100,c0868b0966ba9629108ffbdd3bff6f471f631c94b5b6b5b41b8516f704db304e
+requests,16,/v1/videos/sync,files,files,invalid,Magi2VideoPipeline,52,0,0,submit-400,submit-400,0,0,0,0,0,,0,[],,,,337181b504830120f66d30bce68fedbca315e3720776818e1c4a50f1cf84640e
+requests,17,/v1/videos/sync,image_reference,image_reference,invalid,Magi2VideoPipeline,52,0,0,submit-400,submit-400,1,0,0,0,0,,0,[],,,,c72059f3174730b1fb10b6ac8c774503636d1b89264ee04a5985d5e60b82b7ad
+requests,18,/v1/videos/sync,files,files,conserved,Magi2VideoPipeline,1,0,0,success,success,1,1,0,0,0,,1,[],13,12.5,44100,dba82273349cd06c1c9095f4ad9d556268e8e1412c72f9f16a93d32dee0339a7
+requests,19,/v1/videos/sync,image_reference,image_reference,conserved,Magi2VideoPipeline,1,0,0,success,success,1,1,0,0,0,,1,[],13,12.5,44100,9bdc635102b8fc55db5b7021b4b622b256d9fe64ce9e809bfb1a63cb3dc65d11
+requests,20,/v1/videos/sync,files,files,corrected,Magi2VideoPipeline,51,0,0,submit-400,success,0,1,0,0,0,0,50,[],13,12.5,44100,2b28f0fa0228deabf57a5be12beda1e009778933d38826e6a41350d455b0b953
+requests,21,/v1/videos/sync,image_reference,image_reference,conserved,Magi2VideoPipeline,51,0,0,success,success,1,1,0,0,0,0,50,[],13,12.5,44100,8fd78fdd6b2dda3b1320604c432a03b956136ff438cb63eee75bc8cd076defac
+requests,22,/v1/videos/sync,files,files,invalid,Magi2VideoPipeline,51,0,0,submit-400,submit-400,0,1,0,0,0,,0,[],,,,70b55f0d4fc5aab0695fb4dbec9aa3fc9d37a2c8eb81e051bdbcb2a842a48f29
+requests,23,/v1/videos/sync,image_reference,image_reference,invalid,Magi2VideoPipeline,51,0,0,submit-400,submit-400,1,1,0,0,0,,0,[],,,,6c895e24a6a42eab1ca2e27f0ae4951240a72e8ce81ebfd1c3fe0222cc77cd7d
+requests,24,/v1/videos/sync,files,files,corrected,Magi2VideoPipeline,51,0,0,submit-400,success,0,1,0,0,0,50,50,[],13,12.5,44100,09d6ed72aea3e8d02022ced7847837f5349599674ce230c078b58498376c73dc
+requests,25,/v1/videos/sync,image_reference,image_reference,conserved,Magi2VideoPipeline,51,0,0,success,success,1,1,0,0,0,50,50,[],13,12.5,44100,8b9634b8caafebb9f6638e939c904b6b3a07ed7a340a42ee26f93a77d4cc7341
+requests,26,/v1/videos/sync,files,files,invalid,Magi2VideoPipeline,51,0,0,submit-400,submit-400,0,1,0,0,0,,0,[],,,,90e7c215949d1b7c5670546d5be4c8c52d02fb1d645fc757c04c31caef3e3e93
+requests,27,/v1/videos/sync,image_reference,image_reference,invalid,Magi2VideoPipeline,51,0,0,submit-400,submit-400,1,1,0,0,0,,0,[],,,,56e75db266991ea092f343b8d3c568a4166090cfe9b3a6bba54ece776a98004d
+requests,28,/v1/videos/sync,files,files,invalid,Magi2VideoPipeline,51,0,0,submit-400,submit-400,0,1,0,0,0,,0,[],,,,03e6e731cded1bafc5f7bf3926d4def140dc43ef264538f9d2389f42bc7cc96c
+requests,29,/v1/videos/sync,image_reference,image_reference,invalid,Magi2VideoPipeline,51,0,0,submit-400,submit-400,1,1,0,0,0,,0,[],,,,f48081e118c7c5919eee5693e0a535a5ab1ad33ad931cf803cc2e1fe0b7d97da
+requests,30,/v1/videos/sync,files,files,h3,MiniMaxH3Pipeline,12,0,0,success,success,1,1,0,0,0,,0,[],4,24.0,44100,c66fc5d8fb00089b2f705ea0b44c7f8fd53ac08fccf07e34e6e3b634d43c8dc9
+requests,31,/v1/videos/sync,files,files,h3,MiniMaxH3Pipeline,13,0,0,submit-400,submit-400,0,0,0,0,0,,0,[],,,,13c442d6bbce5ccd0ff56a1555089c8907004aa177c07b3a890cb66a6a5761e6
+requests,32,/v1/videos/sync,mixed,split-81,corrected,Magi2VideoPipeline,51,10,20,submit-400,success,0,1,0,30,0,50,70,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",13,12.5,44100,7f910f8ff5420cda5c2c99ce3e3486e33259e01f98c8fe78305aea5f71367788
+requests,33,/v1/videos/sync,typed,split-81,conserved,Magi2VideoPipeline,51,10,20,success,success,1,1,30,30,0,50,70,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",13,12.5,44100,104c078807deff6f5381d0b69d403e65be6ed256db7ebea460ee3637464ea97a
+requests,34,/v1/videos/sync,append,split-81,corrected,Magi2VideoPipeline,51,10,20,submit-400,success,0,1,0,30,0,50,70,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",13,12.5,44100,fc9910af6bcfede43a67e07d4c97da610fbfa6be6a78ee79ec733c7f82712ed0
+requests,35,/v1/videos/sync,mixed,split-81-detached,invalid,Magi2VideoPipeline,51,10,20,submit-400,submit-400,0,1,0,30,0,50,0,[],,,,6f1fc658550713c29daa191cd7d8a1807ebf3781740dcc15325ceabcfc047a4b
+requests,36,/v1/videos/sync,typed,split-81-detached,invalid,Magi2VideoPipeline,51,10,20,submit-400,submit-400,1,1,30,30,0,50,0,[],,,,ece46689a15bc4e9f1886e1104772ea9e8c183bfd36c39ff5a1e8fb6bd56454b
+requests,37,/v1/videos/sync,append,split-81-detached,invalid,Magi2VideoPipeline,51,10,20,submit-400,submit-400,0,1,0,30,0,50,0,[],,,,2ea3c08dfeeb95bc2e2078ea2b9ee356da42bc5efcfcfc2ef7fbee8b07f5bb87
+requests,38,/v1/videos/sync,mixed,twelve,conserved,Magi2VideoPipeline,10,2,0,success,success,1,1,2,2,0,,12,[0],13,12.5,44100,aca930fb8e148d6396b2a93e148d8de571addc4bd1ae1bd72f7bc8fb4faf8836
+requests,39,/v1/videos/sync,typed,twelve,conserved,Magi2VideoPipeline,10,2,0,success,success,1,1,2,2,0,,12,[0],13,12.5,44100,72d6afad18a1f70e383a0fd71c62c296f0686f64ea7fd97b86758858039f7730
+requests,40,/v1/videos/sync,mixed,track-plus-one,corrected,Magi2VideoPipeline,10,2,1,submit-400,success,0,1,0,3,0,,13,"[0, -1]",13,12.5,44100,733c1a09b876758493050173628f53398e8c9417a497b285a1e1352cd0b5b863
+requests,41,/v1/videos/sync,typed,track-plus-one,conserved,Magi2VideoPipeline,10,2,1,success,success,1,1,3,3,0,,13,"[0, -1]",13,12.5,44100,bf960c3ff036d9a50013ef3ae80feba78634c551ba721ec261a7a351036da9e3
+requests,42,/v1/videos/sync,mixed,track-and-two,corrected,Magi2VideoPipeline,10,2,2,submit-400,success,0,1,0,4,0,,14,"[0, -1, -1]",13,12.5,44100,e0bbaea4494d28781884ca32d8fdd5e7403a48e11291f2f5891f167d4c97ba85
+requests,43,/v1/videos/sync,typed,track-and-two,conserved,Magi2VideoPipeline,10,2,2,success,success,1,1,4,4,0,,14,"[0, -1, -1]",13,12.5,44100,6ce49ae4e1c52b8bae7608e9c3aa0f12e4c81ef32dc4020797056ddc2281a8ab
+requests,44,/v1/videos/sync,mixed,replace-two,corrected,Magi2VideoPipeline,10,2,2,submit-400,success,0,1,0,4,0,,12,"[0, 1]",13,12.5,44100,97e2dc54d9cbb0ab32d9ba44f0f85ad9090fb5951243d8f5df8fcad695e5a414
+requests,45,/v1/videos/sync,typed,replace-two,conserved,Magi2VideoPipeline,10,2,2,success,success,1,1,4,4,0,,12,"[0, 1]",13,12.5,44100,5972f38d9dae091e378a4d7fbcee5b1141a2ab2f56bc58690c2edaa252f0b604
+requests,46,/v1/videos/sync,mixed,replace-plus-one,corrected,Magi2VideoPipeline,10,2,3,submit-400,success,0,1,0,5,0,,13,"[0, 1, -1]",13,12.5,44100,aec91576e427ef9adb18d940dd30a1ad6d7cedc21bc9823ddc44efb80d2b0dc8
+requests,47,/v1/videos/sync,typed,replace-plus-one,conserved,Magi2VideoPipeline,10,2,3,success,success,1,1,5,5,0,,13,"[0, 1, -1]",13,12.5,44100,7e65df861bdcb96152390b0d718b5c6b0fa9b82c0caca8d18782ac08536430e5
+requests,48,/v1/videos/sync,mixed,ten-standalone,conserved,Magi2VideoPipeline,0,0,10,success,success,1,1,10,10,0,,10,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,c0f7f24009e0329ac37ba046452955c2e4fe4f8f424ffd293b1e83115a1cd008
+requests,49,/v1/videos/sync,typed,ten-standalone,conserved,Magi2VideoPipeline,0,0,10,success,success,1,1,10,10,0,,10,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,b2dd74e1650e2ffcd4568ccf9521da2b5a9872b4e268b756c02682e99f8ab701
+requests,50,/v1/videos/sync,append,ten-standalone,conserved,Magi2VideoPipeline,0,0,10,success,success,1,1,10,10,0,,10,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,dd898151d0ae181ad64fe7473569290bf50b26aefe9c4d2275a353411f64e28b
+requests,51,/v1/videos/sync,mixed,eleven-standalone,invalid,Magi2VideoPipeline,0,0,11,submit-400,submit-400,1,0,11,0,0,,0,[],,,,767603ee24cc5e70561f40d33ac674cc9d5a0e9809cb5d46c9ed8b40cd1a70b9
+requests,52,/v1/videos/sync,typed,eleven-standalone,invalid,Magi2VideoPipeline,0,0,11,submit-400,submit-400,1,0,11,0,0,,0,[],,,,4a375516e193213c14681335c06bfcf16f0643f9e0d556b5dc1975cfd7987c52
+requests,53,/v1/videos/sync,append,eleven-standalone,invalid,Magi2VideoPipeline,0,0,11,submit-400,submit-400,1,0,11,0,0,,0,[],,,,ad372d44c72448aaa4173cbb76affaa7a644c83aef751ee2a54b019b4cc403b4
+requests,54,/v1/videos/sync,mixed,ten-standalone-plus-one,corrected,Magi2VideoPipeline,1,1,11,submit-400,success,0,1,0,12,0,,12,"[0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,fb4efc407b8e5a935b12e40a055a39dfb765139f831890ce7a9d08dfc9e5803b
+requests,55,/v1/videos/sync,typed,ten-standalone-plus-one,conserved,Magi2VideoPipeline,1,1,11,success,success,1,1,12,12,0,,12,"[0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,8ea44c24bb080a86749d44825abc0ca277fd6913b936efd32f0ecf0117828072
+requests,56,/v1/videos/sync,mixed,ten-videos,corrected,Magi2VideoPipeline,3,10,0,submit-400,success,0,1,0,10,0,,13,[0],13,12.5,44100,dbb7d308ae238eb68e2e00a7b8c88ced23335ad7d00e978c7fe59b7883148198
+requests,57,/v1/videos/sync,typed,ten-videos,conserved,Magi2VideoPipeline,3,10,0,success,success,1,1,10,10,0,,13,[0],13,12.5,44100,f66db438a76382e7083c5266d1c2bc6513fe96b241db4a36e06fcd7945691c10
+requests,58,/v1/videos/sync,mixed,eleven-videos,invalid,Magi2VideoPipeline,2,11,0,submit-400,submit-400,0,0,0,0,0,,0,[],,,,dccb535a62cc53cd531facebee18cd2969658234e6612ea2d91f995992a13a89
+requests,59,/v1/videos/sync,typed,eleven-videos,invalid,Magi2VideoPipeline,2,11,0,submit-400,submit-400,1,0,11,0,0,,0,[],,,,29fa9afe3cce22bf33ac9b3e884b1f37bda01e8c83695e25b5db4ea19b221019
+requests,60,/v1/videos/sync,mixed,max-default,corrected,Magi2VideoPipeline,51,10,10,submit-400,success,0,1,0,20,0,37,70,"[0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,62be0095f0ba21897109c020997485ecbafa2c1ac9968aec949c7b840393f536
+requests,61,/v1/videos/sync,typed,max-default,conserved,Magi2VideoPipeline,51,10,10,success,success,1,1,20,20,0,37,70,"[0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,c299cb0fddedbbb2f55bf4b56fd57f03882a88f5ab1bb9a2b4de66b9525d3485
+requests,62,/v1/videos/sync,mixed,max-switched,corrected,Magi2VideoPipeline,51,10,20,submit-400,success,0,1,0,30,0,37,70,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,cd115393f219f328de87e9e08471fcf818790437a7a86106eaa3dbe29a63f042
+requests,63,/v1/videos/sync,typed,max-switched,conserved,Magi2VideoPipeline,51,10,20,success,success,1,1,30,30,0,37,70,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,3f4ff0d422c51634aebdd91e61bebdf4764d6fe72e7840c577cb104c1bfaa765
+requests,64,/v1/videos/sync,append,max-switched,corrected,Magi2VideoPipeline,51,10,20,submit-400,success,0,1,0,30,0,37,70,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,90ff12533df8db36fe6e36b8b78c1b82173485c52a2b6580de8a690547825869
+requests,65,/v1/videos/sync,mixed,one-too-many,invalid,Magi2VideoPipeline,51,10,21,submit-400,submit-400,0,0,0,0,0,,0,[],,,,42ded91863c0c1c6e3d8f902f30d5714ecb89a5278a07212bf75015f0a907c97
+requests,66,/v1/videos/sync,typed,one-too-many,invalid,Magi2VideoPipeline,51,10,21,submit-400,submit-400,1,0,31,0,0,,0,[],,,,8c521d82661773e5dcbd133d45dee7508ca370cbf818bf7eadbe9d37d019edb5
+requests,67,/v1/videos/sync,mixed,extra-standalone,invalid,Magi2VideoPipeline,0,2,13,submit-400,submit-400,0,0,0,0,0,,0,[],,,,5ed497f1035eabc4e1724a5ed2e84f0d61d618abf51ef5c9309b5821e32ef486
+requests,68,/v1/videos/sync,typed,extra-standalone,invalid,Magi2VideoPipeline,0,2,13,submit-400,submit-400,1,0,15,0,0,,0,[],,,,2ab1c4daa3dda8a11ac3db677a7dae02b45f4f6d5f7a054d0e9ed1f9c0f2873d
+requests,69,/v1/videos/sync,mixed,cross-track,corrected,Magi2VideoPipeline,2,2,11,submit-400,success,0,1,0,13,0,0,13,"[0, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,8442d514dd09ccb9c586a4d63c356a2133d8d45cee6892f76d46d0ddf0731f63
+requests,70,/v1/videos/sync,typed,cross-track,conserved,Magi2VideoPipeline,2,2,11,success,success,1,1,13,13,0,0,13,"[0, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,3458869e22000b62577842a80a7bc86b136e214ebc2652089fb970305824c4cd
+requests,71,/v1/videos/sync,append,cross-track,corrected,Magi2VideoPipeline,2,2,11,submit-400,success,0,1,0,13,0,0,13,"[0, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,67a1e11256c0c7a6bcd0f068caaae0f169492bd0780c30201f8cb4cd4b1c3460
+requests,72,/v1/videos/sync,mixed,cross-json,corrected,Magi2VideoPipeline,2,2,11,submit-400,success,0,1,0,13,0,0,13,"[0, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,4dae64dda555ec156fcb5cc8618b7912f978e581d408b57f986267b7dd8b9a8d
+requests,73,/v1/videos/sync,typed,cross-json,conserved,Magi2VideoPipeline,2,2,11,success,success,1,1,13,13,0,0,13,"[0, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,f0d35348dd1ef72ccdb029abe0ab8847faeb370ab006d3b2fbff0391ce9d33f6
+requests,74,/v1/videos/sync,append,cross-json,corrected,Magi2VideoPipeline,2,2,11,submit-400,success,0,1,0,13,0,0,13,"[0, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,b5f1e8be8d11104583ea9543611f912bcb7c79752ce87535ba2a958b3dbff13a
+requests,75,/v1/videos/sync,mixed,unpaired-eleven,invalid,Magi2VideoPipeline,2,2,11,submit-400,submit-400,0,1,0,13,0,0,0,[],,,,aa5fb834486039c8ccd10cd3430f2c471fa038bc5f3d8d28078229c37cd5fb67
+requests,76,/v1/videos/sync,typed,unpaired-eleven,invalid,Magi2VideoPipeline,2,2,11,submit-400,submit-400,1,1,13,13,0,0,0,[],,,,dcc97f52037c91a8447fdb25840d8cce4f78eb5517f22b5db34404bdfcfb7615
+requests,77,/v1/videos/sync,append,unpaired-eleven,invalid,Magi2VideoPipeline,2,2,11,submit-400,submit-400,0,1,0,13,0,0,0,[],,,,9822ccd5edabc1047d75fa8269ec71777b8361b66a5688eca480c7b7d1ee0623
+requests,78,/v1/videos/sync,mixed,video-standalone,invalid,Magi2VideoPipeline,1,1,11,submit-400,submit-400,0,1,0,12,0,,0,[],,,,971d915d549be23d9abf9ba8a87ec0c190cdf1fbeb2f6465746d3ea9ed00168d
+requests,79,/v1/videos/sync,typed,video-standalone,invalid,Magi2VideoPipeline,1,1,11,submit-400,submit-400,1,1,12,12,0,,0,[],,,,c8ac08c4b7ca1a5812c084440c5a520c2c08f452c01b0955887765ce705feac4
+requests,80,/v1/videos/sync,mixed,dup-audio,invalid,Magi2VideoPipeline,1,1,11,submit-400,submit-400,0,1,0,12,0,,0,[],,,,9e0fb793865b05a27672dc2aceea37a8df15f769ee13c5ce385fe824609db6bb
+requests,81,/v1/videos/sync,typed,dup-audio,invalid,Magi2VideoPipeline,1,1,11,submit-400,submit-400,1,1,12,12,0,,0,[],,,,82d5670f93906c45b30dbb151d0f4b081676143a8ca08970f6fcdf8d047d650d
+requests,82,/v1/videos/sync,mixed,dup-first,invalid,Magi2VideoPipeline,13,1,1,submit-400,submit-400,0,1,0,2,0,0,0,[],,,,d482fbd726034d09cc5b75956a79f98163c4cec02f513529f39532e270ac374b
+requests,83,/v1/videos/sync,typed,dup-first,invalid,Magi2VideoPipeline,13,1,1,submit-400,submit-400,1,1,2,2,0,0,0,[],,,,637eb25879c12bea0e5103ae617f193f78e3966871aa2bf4b66c359bf71d96f1
+requests,84,/v1/videos/sync,mixed,missing-audio,invalid,Magi2VideoPipeline,10,2,2,submit-400,submit-400,0,1,0,4,0,,0,[],,,,19b8f8f0824f0d62dd3a837634933c5b9048d73b56cdbdb2bd5128c56d86100c
+requests,85,/v1/videos/sync,typed,missing-audio,invalid,Magi2VideoPipeline,10,2,2,submit-400,submit-400,1,1,4,4,0,,0,[],,,,87caf6a0288b89b0b07782a7fd07cec7f520c69b50f231b364da14bdc165a6f2
+requests,86,/v1/videos/sync,mixed,image-limit,invalid,Magi2VideoPipeline,51,1,1,submit-400,submit-400,0,1,0,2,0,,0,[],,,,ce550bd7ecc2ea4aabcbe85f3d9b8d6bbda0968948ff640de33bbca4e5954395
+requests,87,/v1/videos/sync,typed,image-limit,invalid,Magi2VideoPipeline,51,1,1,submit-400,submit-400,1,1,2,2,0,,0,[],,,,9e3476495723356ccec218c4609c85f4e28738fcba3e76a078a16d385d869609
+requests,88,/v1/videos/sync,mixed,video-limit-plus-track,invalid,Magi2VideoPipeline,1,1,12,submit-400,submit-400,0,0,0,0,0,,0,[],,,,510dba5fcde42b0c86f702336fd09140adec12df89d7563752ee41d662c40c99
+requests,89,/v1/videos/sync,typed,video-limit-plus-track,invalid,Magi2VideoPipeline,1,1,12,submit-400,submit-400,1,0,13,0,0,,0,[],,,,f5a63a285bdaa356d85a3c4b147278853a171ef612c0432b98f8264c544bf143
+requests,90,/v1/videos/sync,append,video-limit-plus-track,invalid,Magi2VideoPipeline,1,1,12,submit-400,submit-400,0,0,0,0,0,,0,[],,,,84c9937c87d0490350d5e755737df0d7670f1100e39eecc12ac6891f61bdf763
+requests,91,/v1/videos/sync,mixed,single-ten,conserved,Magi2VideoPipeline,1,0,10,success,success,1,1,10,10,0,,11,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,d53024df8917816deb7b945d2cfec6dfefe6c9d34e910dacc737c35e71ff86ec
+requests,92,/v1/videos/sync,typed,single-ten,conserved,Magi2VideoPipeline,1,0,10,success,success,1,1,10,10,0,,11,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,f94006193b0eeac7298b87b54f13ad9e56e68bce641e2f99089b9d36c1c3a839
+requests,93,/v1/videos/sync,singular,single-ten,conserved,Magi2VideoPipeline,1,0,10,success,success,1,1,10,10,0,,11,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,e24810fef40489b836e1689ad49536dc6cb1d6b36088ab736227c4038c74f804
+requests,94,/v1/videos/sync,mixed,single-eleven,invalid,Magi2VideoPipeline,1,0,11,submit-400,submit-400,1,0,11,0,0,,0,[],,,,61116cd1cd7f69a5ebbe5f1ed745f700fea6c8c4c937c6720d15cb654d1d8d0b
+requests,95,/v1/videos/sync,typed,single-eleven,invalid,Magi2VideoPipeline,1,0,11,submit-400,submit-400,1,0,11,0,0,,0,[],,,,374f9c5e18b62dc99b5ab0a6fc249ab5bad83d048c48d2c4eb70cbe78992f180
+requests,96,/v1/videos/sync,singular,single-eleven,invalid,Magi2VideoPipeline,1,0,11,submit-400,submit-400,1,0,11,0,0,,0,[],,,,b69c3fca77cbbc7c0486192e8b4cd4296960ea7cfe69765849b1b7b2c7ef880d
+requests,97,/v1/videos/sync,mixed,one-image-ten-videos,conserved,Magi2VideoPipeline,1,10,0,success,success,1,1,10,10,0,0,10,[0],13,12.5,44100,26b6c8a3fca824335e641762392ea3507d89788a863a05605a8dfee08256cbe4
+requests,98,/v1/videos/sync,typed,one-image-ten-videos,conserved,Magi2VideoPipeline,1,10,0,success,success,1,1,10,10,0,0,10,[0],13,12.5,44100,cd2a43a5634d95a6211783c76d4404d630a55d5bfa2bb46ce8a8f8cefa31aeb1
+requests,99,/v1/videos/sync,h3,h3-9-3-0,h3,MiniMaxH3Pipeline,9,3,0,success,success,1,1,3,3,0,,0,[],4,24.0,44100,014f8e8d40cae7eac737a314f4f60b2584e38cc7a09ff285002237ac1adf65d1
+requests,100,/v1/videos/sync,h3,h3-9-3-1,h3,MiniMaxH3Pipeline,9,3,1,submit-400,submit-400,0,0,0,0,0,,0,[],,,,03fda87bcce6edaf0cad15065fd8ce7e1b5e6b4916e348017ff7e54047f26ca6
+requests,101,/v1/videos/sync,h3,h3-9-3-0,h3,MiniMaxH3ModularPipeline,9,3,0,success,success,1,1,3,3,0,,0,[],4,24.0,44100,553fa27a9b6a50769c59195013bb4e4d6abf28c6680e8b3f7806d79ca887d645
+requests,102,/v1/videos/sync,h3,h3-9-3-1,h3,MiniMaxH3ModularPipeline,9,3,1,submit-400,submit-400,0,0,0,0,0,,0,[],,,,4060743a20484876f60afbf79606db5a890a38ad0b3a8ae3eed0e831cdfdb453
+requests,103,/v1/videos/sync,late-error,late-error,cleanup,Magi2VideoPipeline,11,1,0,submit-400,submit-400,0,0,1,1,0,,0,[],,,,a291686f029d861085495c61ff45cd2ac6b5be9bb0719c0cb0a16128cbc92d34
+requests,104,/v1/videos/sync,late-error,late-error,cleanup,Magi2VideoPipeline,12,1,0,submit-400,submit-400,0,0,0,1,0,,0,[],,,,4d6769c1388f3bb5eb89ae3a6ce5fe39a083105808046d5003c740f605aa1b5f
+requests,105,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],26,25.0,44100,cfb22e8e26036d80889f0aad5f81219ab1ac374d0d279c43e9a29d3b578ce871
+requests,106,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,submit-422,submit-422,0,0,0,0,0,,0,[],,,,dfdcf426a6fa6b0d71e5b53117a45d71f78876494dbfe00742a9c87c66b3c06e
+requests,107,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,submit-422,submit-422,0,0,0,0,0,,0,[],,,,251f3bef7f6d88886c76d3cb17463742dd747811684ed6b6506850312c20a18f
+requests,108,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],2,25.0,44100,f4dc99c9ba6649254af144f1ca4920ca6d4019faa48d5d0a84a17c24da1aecbc
+requests,109,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],6,25.0,44100,b154507e2e502e14810dceb37c06f357f4cf7eca20fb26fb713a1671111f970f
+requests,110,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],2,25.0,44100,0abf0ce29da2c023f2a7f1869539d70d29655be11f582f31c5c9ac8178d26fc8
+requests,111,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],6,25.0,44100,3f17a12d62de3233f8a3ade79a6b9fbe7d0bb9897b92814d2bcdbcb95630a40f
+requests,112,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],2,25.0,44100,8119bcb3bd61720bdd711817f434cac133f7a98724aa28ffdfe25a1dbe460c38
+requests,113,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],2,25.0,44100,9cde7c138bfea98127866a7e090f59d6cad75dc259f2c0e45215bcf5b9c8c932
+requests,114,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],6,25.0,44100,818eac438c7cb97bb938e5d1219459ebe14338319643733434f74cbe3ec81937
+requests,115,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,submit-400,submit-400,0,0,0,0,0,,0,[],,,,e085a8aa18f37449055809a35d2f4ffcd8b486c3bc24333ad9fbd52750ef9674
+requests,116,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,submit-400,submit-400,0,0,0,0,0,,0,[],,,,65acd2c63774218c924746a8fb524b97fc603179d1f0cb1699f949589f53e203
+requests,117,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],13,12.5,44100,e387179f4a001fa7f2e5012a2471fa0c66140c4b0349324d30c7930421a686c7
+requests,118,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,submit-422,submit-422,0,0,0,0,0,,0,[],,,,5ddff04fd72e939fb1a31190f589682c0faa1594d8c543bceaa41322e167e3a3
+requests,119,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,submit-422,submit-422,0,0,0,0,0,,0,[],,,,b14e42d0dce437d3333bd4c997dda5968a94f9907057442bb6899c46ea535ec1
+requests,120,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],1,12.5,44100,809ac9727943b17945ffb7109de49871b110a56ba3dbf486e8c9b224a9424881
+requests,121,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],5,12.5,44100,7e11571b328efd74343ae51eee54d584d1448312c10a59a7936ad8e14afbf7de
+requests,122,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],1,12.5,44100,8fb45a54a76f082b2974f936c00338e22f35c25069c65cc11fca012a17753397
+requests,123,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],5,12.5,44100,76f422ee28adab82127da99515156ce1165c0d8f5bc836405668f02dcec739f3
+requests,124,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],1,12.5,44100,c295712b65e19772128b6fcc8b4f5b1f1dea9bd7f7f4dc3aad0ca4cbf25ecc52
+requests,125,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],5,12.5,44100,e04cc9ab51520a2e19ff5f4257a4f907448a9d627405c0bea6b27c48fbfb29a3
+requests,126,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],5,12.5,44100,bde70f9c8fad8b00e806774682f94339e6a5f2d4909c03be76d6fb9530577306
+requests,127,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,submit-400,submit-400,0,0,0,0,0,,0,[],,,,2be15fcf2b15d710f556b5c7471103e2682542af764245db079a9eac29ac9beb
+requests,128,/v1/videos/sync,time,time,timing,Magi2VideoPipeline,0,0,0,submit-400,submit-400,0,0,0,0,0,,0,[],,,,e5b71d8ae532b0b37e6b02f1a29467b6b7a2b8535d74b3ab8cb3520806fdfe7a
+requests,129,/v1/videos,files,files,conserved,Magi2VideoPipeline,1,0,0,success,success,1,1,0,0,0,0,0,[],13,12.5,44100,7c8e033c137c58c399d5e20e48d25c43997c1e29e1ec0abe73a19f09d73305c0
+requests,130,/v1/videos,image_reference,image_reference,conserved,Magi2VideoPipeline,1,0,0,success,success,1,1,0,0,0,0,0,[],13,12.5,44100,3de2e9ab847f75f0efdea9da59cbd0e14096fdf456f3a46f4d7111397530fb61
+requests,131,/v1/videos,files,files,conserved,Magi2VideoPipeline,12,0,0,success,success,1,1,0,0,0,,12,[],13,12.5,44100,0c17d4001b9b5be15992274e5c8eb1a85b0111c80d829396cfa079ad7400bc10
+requests,132,/v1/videos,image_reference,image_reference,conserved,Magi2VideoPipeline,12,0,0,success,success,1,1,0,0,0,,12,[],13,12.5,44100,1ca0feabaa274dc0fb8133cf4c8e84edc9f15be55695ab7515de4f64466f2b7f
+requests,133,/v1/videos,files,files,corrected,Magi2VideoPipeline,13,0,0,submit-400,success,0,1,0,0,0,,13,[],13,12.5,44100,8849ee848a8c280b9970f9c08690478a1cc12ca227194037e4ac4147bc831538
+requests,134,/v1/videos,image_reference,image_reference,conserved,Magi2VideoPipeline,13,0,0,success,success,1,1,0,0,0,,13,[],13,12.5,44100,15ef1bc5b24f8a10feb49a03430002fa7014513c9018b886343ce50ceb4c000d
+requests,135,/v1/videos,files,files,corrected,Magi2VideoPipeline,13,0,0,submit-400,success,0,1,0,0,0,0,12,[],13,12.5,44100,a55979a326a0adfa3ae804347d6c2c95f145e9748d95d9d5e8a464ea52793714
+requests,136,/v1/videos,image_reference,image_reference,conserved,Magi2VideoPipeline,13,0,0,success,success,1,1,0,0,0,0,12,[],13,12.5,44100,3e54704102dd79b5b9a340c21ce50689c92ce0b2eab49dad11a26dcd7c18d322
+requests,137,/v1/videos,files,files,corrected,Magi2VideoPipeline,13,0,0,submit-400,success,0,1,0,0,0,6,12,[],13,12.5,44100,1c75ee6aac167f74bc161baabaf43e40f429e121fe01f53d18b4dfe25a1f0476
+requests,138,/v1/videos,image_reference,image_reference,conserved,Magi2VideoPipeline,13,0,0,success,success,1,1,0,0,0,6,12,[],13,12.5,44100,d25084164c13d37fe5dfbeb5b727e91647e57c3528f946c08a558d6df0d74f0e
+requests,139,/v1/videos,files,files,corrected,Magi2VideoPipeline,50,0,0,submit-400,success,0,1,0,0,0,,50,[],13,12.5,44100,718c422a06f53627db76c5006cc9d1503f38d2f42d835a607643d1eb48621afe
+requests,140,/v1/videos,image_reference,image_reference,conserved,Magi2VideoPipeline,50,0,0,success,success,1,1,0,0,0,,50,[],13,12.5,44100,552fab17d35224216a2cfc3585df66b4dca61590fa2dd57e9fa0ed9daaf462e5
+requests,141,/v1/videos,files,files,invalid,Magi2VideoPipeline,51,0,0,submit-400,poll-400,0,1,0,0,0,,0,[],,,,f78cb80e625ca8b27d9e3e890f97a250c67f8db1b3ddba952bebff0b86dcfe5c
+requests,142,/v1/videos,image_reference,image_reference,invalid,Magi2VideoPipeline,51,0,0,poll-400,poll-400,1,1,0,0,0,,0,[],,,,5c020238ed43a7656c0562ce86e0f8caa49f792d7af08568b178835c43f48783
+requests,143,/v1/videos,files,files,corrected,Magi2VideoPipeline,51,0,0,submit-400,success,0,1,0,0,0,0,50,[],13,12.5,44100,f2d0bd01eb21bc687f842ae134e60335867b3107e0baa10a85d79ab14e967186
+requests,144,/v1/videos,image_reference,image_reference,conserved,Magi2VideoPipeline,51,0,0,success,success,1,1,0,0,0,0,50,[],13,12.5,44100,cf09297b78eccafffa54cb7eaf3d09e9b96b358f01ad805d53103cf5a9b29891
+requests,145,/v1/videos,files,files,invalid,Magi2VideoPipeline,52,0,0,submit-400,submit-400,0,0,0,0,0,,0,[],,,,c34864f4955cbb54ac5f5e3a2a979aea995b2c301a98cf14a7141baed946cd18
+requests,146,/v1/videos,image_reference,image_reference,invalid,Magi2VideoPipeline,52,0,0,poll-400,submit-400,1,0,0,0,0,,0,[],,,,cf9c4b7306f19c12c79e934fd3513cbd6e8edae983e141ab1024aaafe6837b0c
+requests,147,/v1/videos,files,files,conserved,Magi2VideoPipeline,1,0,0,success,success,1,1,0,0,0,,1,[],13,12.5,44100,55dd3788ace8b7b57d382ff220ac671e62bf71234ee5fef63442f2ea2de14a18
+requests,148,/v1/videos,image_reference,image_reference,conserved,Magi2VideoPipeline,1,0,0,success,success,1,1,0,0,0,,1,[],13,12.5,44100,5ab0b66db02e8e59765f90b981d07a5bbacf3a3b04fcbd9cfec772b817314a03
+requests,149,/v1/videos,files,files,corrected,Magi2VideoPipeline,51,0,0,submit-400,success,0,1,0,0,0,0,50,[],13,12.5,44100,86fd4776ad2388d6803587c51db8c471e8429c6364566b6dc204b806fad6f0a5
+requests,150,/v1/videos,image_reference,image_reference,conserved,Magi2VideoPipeline,51,0,0,success,success,1,1,0,0,0,0,50,[],13,12.5,44100,aa84d4b27d6cdb31f9e6a57583099dc03e66857a058d238464e8754a9f4f7baf
+requests,151,/v1/videos,files,files,invalid,Magi2VideoPipeline,51,0,0,submit-400,poll-400,0,1,0,0,0,,0,[],,,,a97a7a3a8676e6f5e3928e9457327503b08395b584cc74e3ef68f75b98486d2f
+requests,152,/v1/videos,image_reference,image_reference,invalid,Magi2VideoPipeline,51,0,0,poll-400,poll-400,1,1,0,0,0,,0,[],,,,aee611d7f7d8065cbec1fc6dd449e30d1cfcf0413e3501358fc9d35a2782cd06
+requests,153,/v1/videos,files,files,corrected,Magi2VideoPipeline,51,0,0,submit-400,success,0,1,0,0,0,50,50,[],13,12.5,44100,d753d3c41e7ecba959d59d75dd6575c802f5f42dd2d47579f5187d519b2bab95
+requests,154,/v1/videos,image_reference,image_reference,conserved,Magi2VideoPipeline,51,0,0,success,success,1,1,0,0,0,50,50,[],13,12.5,44100,c4e5d949b54e23d20413067680551ddb54b98141140bafbe11ef8b169b5f734a
+requests,155,/v1/videos,files,files,invalid,Magi2VideoPipeline,51,0,0,submit-400,poll-400,0,1,0,0,0,,0,[],,,,5a30444a352934f63ec8d869ef95a8b5c8ec71d2685277beeecb82867a1c09b3
+requests,156,/v1/videos,image_reference,image_reference,invalid,Magi2VideoPipeline,51,0,0,poll-400,poll-400,1,1,0,0,0,,0,[],,,,587c3b8c6fc19875eb2c99968f763e5d78e95392e872aa987d0674c02e7eca3c
+requests,157,/v1/videos,files,files,invalid,Magi2VideoPipeline,51,0,0,submit-400,poll-400,0,1,0,0,0,,0,[],,,,a719229c21fc334129954988b90b80f73775f189419c110e14bfd9766c3cab6d
+requests,158,/v1/videos,image_reference,image_reference,invalid,Magi2VideoPipeline,51,0,0,poll-400,poll-400,1,1,0,0,0,,0,[],,,,2ee7773ad5b9caa5ba9d86a69996bdeee02d36144ccd7dc78d8acc4c614a048c
+requests,159,/v1/videos,files,files,h3,MiniMaxH3Pipeline,12,0,0,success,success,1,1,0,0,0,,0,[],4,24.0,44100,f9850f9a0c19848f5885c7eacded134f914d174d9555b7c6f249c6cbadf9e497
+requests,160,/v1/videos,files,files,h3,MiniMaxH3Pipeline,13,0,0,submit-400,submit-400,0,0,0,0,0,,0,[],,,,f5018cfddc725c2edc0b66720c88238ddef29aa21a5d19a631430a78925756d7
+requests,161,/v1/videos,mixed,split-81,corrected,Magi2VideoPipeline,51,10,20,submit-400,success,0,1,0,30,0,50,70,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",13,12.5,44100,50f119c0e850509d60579c4fac543e91ace6df33f3baecd3a0dd49f62562ed0a
+requests,162,/v1/videos,typed,split-81,conserved,Magi2VideoPipeline,51,10,20,success,success,1,1,30,30,0,50,70,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",13,12.5,44100,5072035762a1eda3f2a04342562bded918ff30c89fe73d5aa15b30fdf8a945fc
+requests,163,/v1/videos,append,split-81,corrected,Magi2VideoPipeline,51,10,20,submit-400,success,0,1,0,30,0,50,70,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",13,12.5,44100,91a00d013f706f9d8a21ce3e14b41ee5d488d5d6213bc0d7dacea632b03c5346
+requests,164,/v1/videos,mixed,split-81-detached,invalid,Magi2VideoPipeline,51,10,20,submit-400,poll-400,0,1,0,30,0,50,0,[],,,,df4d0294c5f5628029fe1dc6d63501e2624eee8ce5bcf71dff97ad75edba7877
+requests,165,/v1/videos,typed,split-81-detached,invalid,Magi2VideoPipeline,51,10,20,poll-400,poll-400,1,1,30,30,0,50,0,[],,,,ee20d7d678b39acb8c96686f9b3d52a8a6a2ee117e15e87c81a2f970ea1e1ae1
+requests,166,/v1/videos,append,split-81-detached,invalid,Magi2VideoPipeline,51,10,20,submit-400,poll-400,0,1,0,30,0,50,0,[],,,,b9fcc31776286cf9a1e68a1dd8784f571c11005aa924b7115aabef1510a468f9
+requests,167,/v1/videos,mixed,twelve,conserved,Magi2VideoPipeline,10,2,0,success,success,1,1,2,2,0,,12,[0],13,12.5,44100,eba22d6610c505df8607fdd2c252718edf73ada2fcd26c4f5476dfc22b3e54b8
+requests,168,/v1/videos,typed,twelve,conserved,Magi2VideoPipeline,10,2,0,success,success,1,1,2,2,0,,12,[0],13,12.5,44100,e1407eb002a0fde82cb82d8b687aac8644333603f4b87bba25fa7ffa75ffd430
+requests,169,/v1/videos,mixed,track-plus-one,corrected,Magi2VideoPipeline,10,2,1,submit-400,success,0,1,0,3,0,,13,"[0, -1]",13,12.5,44100,a7e644597d09e8ddc7a543e75164ebf25d5c21c1d28760d42177e447d24f6b62
+requests,170,/v1/videos,typed,track-plus-one,conserved,Magi2VideoPipeline,10,2,1,success,success,1,1,3,3,0,,13,"[0, -1]",13,12.5,44100,4f3fb1097c436e0186a0282294e82f7d139fd839cc14c2c1b0e1adb6527f5f67
+requests,171,/v1/videos,mixed,track-and-two,corrected,Magi2VideoPipeline,10,2,2,submit-400,success,0,1,0,4,0,,14,"[0, -1, -1]",13,12.5,44100,9e507cfb809a432b6bf3b3f6af0794c93faee2f594671f38f36c8ad28820992d
+requests,172,/v1/videos,typed,track-and-two,conserved,Magi2VideoPipeline,10,2,2,success,success,1,1,4,4,0,,14,"[0, -1, -1]",13,12.5,44100,a3bd7cf0a5f40fd35028f06a915b56f50411ffc985fba9b622e480d3ff7d0461
+requests,173,/v1/videos,mixed,replace-two,corrected,Magi2VideoPipeline,10,2,2,submit-400,success,0,1,0,4,0,,12,"[0, 1]",13,12.5,44100,3096b9189cb880a1268841f3341a94df91558e30eefa38922f62f1bd86615881
+requests,174,/v1/videos,typed,replace-two,conserved,Magi2VideoPipeline,10,2,2,success,success,1,1,4,4,0,,12,"[0, 1]",13,12.5,44100,dad2dc779c51e75f98eaec27605989eee95a41d686fb48f7379b9d69074b2367
+requests,175,/v1/videos,mixed,replace-plus-one,corrected,Magi2VideoPipeline,10,2,3,submit-400,success,0,1,0,5,0,,13,"[0, 1, -1]",13,12.5,44100,328c10990f49a4e1f3546dd60c47ff07637fa664ac350354b63bb459215c146b
+requests,176,/v1/videos,typed,replace-plus-one,conserved,Magi2VideoPipeline,10,2,3,success,success,1,1,5,5,0,,13,"[0, 1, -1]",13,12.5,44100,cb13ea5d5b6b118939f32104c614847f2340a1653e3ec3d8217703b36417b2a9
+requests,177,/v1/videos,mixed,ten-standalone,conserved,Magi2VideoPipeline,0,0,10,success,success,1,1,10,10,0,,10,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,2c25a2bfd0013ff4cf8300fe322cd35b9be90065ae4b80cef39c6a3d1643b9e2
+requests,178,/v1/videos,typed,ten-standalone,conserved,Magi2VideoPipeline,0,0,10,success,success,1,1,10,10,0,,10,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,2de2d669122e2a4fdcd56c9e885367047117dfb90ad944b100e9d32a4febf44a
+requests,179,/v1/videos,append,ten-standalone,conserved,Magi2VideoPipeline,0,0,10,success,success,1,1,10,10,0,,10,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,ee61b07dcd3c5af0d5c02652b6a681e02d530ce44339406c183edcaaee1df763
+requests,180,/v1/videos,mixed,eleven-standalone,invalid,Magi2VideoPipeline,0,0,11,poll-400,submit-400,1,0,11,0,0,,0,[],,,,8ce1b6142439a655c9f1808310e095d4c82bc6c2b8efebfedbe12eb436082c2b
+requests,181,/v1/videos,typed,eleven-standalone,invalid,Magi2VideoPipeline,0,0,11,poll-400,submit-400,1,0,11,0,0,,0,[],,,,2451e7f3864ff2d5f4ae687d9bc3c23bbec1a7d4b943d78018c6c9281c90365b
+requests,182,/v1/videos,append,eleven-standalone,invalid,Magi2VideoPipeline,0,0,11,poll-400,submit-400,1,0,11,0,0,,0,[],,,,9260e858168b21821616e4b475105a1e866141c44c77796746bb37820d349e8b
+requests,183,/v1/videos,mixed,ten-standalone-plus-one,corrected,Magi2VideoPipeline,1,1,11,submit-400,success,0,1,0,12,0,,12,"[0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,efdb28b0e02c5c574f735189872a435d1ba73bdf523863e7138262bea66e70da
+requests,184,/v1/videos,typed,ten-standalone-plus-one,conserved,Magi2VideoPipeline,1,1,11,success,success,1,1,12,12,0,,12,"[0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,55c09418a733042427902f4ee8b995df432feea7a2773e19321e9b2baacd816e
+requests,185,/v1/videos,mixed,ten-videos,corrected,Magi2VideoPipeline,3,10,0,submit-400,success,0,1,0,10,0,,13,[0],13,12.5,44100,a6b05c47dbcdfdc52725dd49549a5d7f87dddb1840f2bcae68773d2617143196
+requests,186,/v1/videos,typed,ten-videos,conserved,Magi2VideoPipeline,3,10,0,success,success,1,1,10,10,0,,13,[0],13,12.5,44100,65753edb9ff8f3a276c704a66b2a26329dd251f31ef639f794cf75f95f5e8361
+requests,187,/v1/videos,mixed,eleven-videos,invalid,Magi2VideoPipeline,2,11,0,submit-400,submit-400,0,0,0,0,0,,0,[],,,,58f89d041e87f80b0ceb661d59021e22c46719e91a236d4b91ecf08a396b952b
+requests,188,/v1/videos,typed,eleven-videos,invalid,Magi2VideoPipeline,2,11,0,poll-400,submit-400,1,0,11,0,0,,0,[],,,,aaacddaeb777a47e3175a08ea52d4643bcec80717ebd80e3273b441107026a67
+requests,189,/v1/videos,mixed,max-default,corrected,Magi2VideoPipeline,51,10,10,submit-400,success,0,1,0,20,0,37,70,"[0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,778260b58798392da62742d25c54c128dedb6ae576b17f257f74e8b49759980d
+requests,190,/v1/videos,typed,max-default,conserved,Magi2VideoPipeline,51,10,10,success,success,1,1,20,20,0,37,70,"[0, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,4173ae946ebac34bfe93ada6b77fcc9e72831d193bf360622d748fd7c1f5d0a4
+requests,191,/v1/videos,mixed,max-switched,corrected,Magi2VideoPipeline,51,10,20,submit-400,success,0,1,0,30,0,37,70,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,6473567b169b1440e19122312a28511f61b379fee0c806eae46e39aece81a357
+requests,192,/v1/videos,typed,max-switched,conserved,Magi2VideoPipeline,51,10,20,success,success,1,1,30,30,0,37,70,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,32841e9f2d608ec2f0e6b09c718a91283fb4c38b93413325847309462edbc239
+requests,193,/v1/videos,append,max-switched,corrected,Magi2VideoPipeline,51,10,20,submit-400,success,0,1,0,30,0,37,70,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,cfecd0f1285ef08c1875c88d6867014a2b4dc5de1c9287658991c691826931cd
+requests,194,/v1/videos,mixed,one-too-many,invalid,Magi2VideoPipeline,51,10,21,submit-400,submit-400,0,0,0,0,0,,0,[],,,,1da8ba335ab95da837a5940e031b08b4cc513667d50ae6a6ea6ba65cdd69ca79
+requests,195,/v1/videos,typed,one-too-many,invalid,Magi2VideoPipeline,51,10,21,poll-400,submit-400,1,0,31,0,0,,0,[],,,,6de2d36ed56d01d4b357922f526164dfd24fa65dcac7d79ee48f37787abfc300
+requests,196,/v1/videos,mixed,extra-standalone,invalid,Magi2VideoPipeline,0,2,13,submit-400,submit-400,0,0,0,0,0,,0,[],,,,f559b11bf4b03116224951c37f3edfb8a565363423689170952a416c05c95950
+requests,197,/v1/videos,typed,extra-standalone,invalid,Magi2VideoPipeline,0,2,13,poll-400,submit-400,1,0,15,0,0,,0,[],,,,97be6a4b1d78f453138ce92c7a7bf160c3f1809d20a3c125025fe293f52d7408
+requests,198,/v1/videos,mixed,cross-track,corrected,Magi2VideoPipeline,2,2,11,submit-400,success,0,1,0,13,0,0,13,"[0, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,413b270b50720457dc6633f69f5b74787ed7cac74e7338f2d1c3b82f99130d30
+requests,199,/v1/videos,typed,cross-track,conserved,Magi2VideoPipeline,2,2,11,success,success,1,1,13,13,0,0,13,"[0, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,5f9ee38cfb763aa8140bd7a80400cd10af70938d29e2bb8608ed90ae7ae42d34
+requests,200,/v1/videos,append,cross-track,corrected,Magi2VideoPipeline,2,2,11,submit-400,success,0,1,0,13,0,0,13,"[0, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,0e195ab9193aa3fb0d14200e721b7695c75d66319c7dccd8745fa78d49d671b0
+requests,201,/v1/videos,mixed,cross-json,corrected,Magi2VideoPipeline,2,2,11,submit-400,success,0,1,0,13,0,0,13,"[0, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,1f86f5f6928747c1ccafb4068cdc339b055819db6bc7484e457bbe8360bdfbca
+requests,202,/v1/videos,typed,cross-json,conserved,Magi2VideoPipeline,2,2,11,success,success,1,1,13,13,0,0,13,"[0, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,cf082b9d5b003ecab6bd1f2858070d958a8d80376f6a95bce14e10ff90362cbf
+requests,203,/v1/videos,append,cross-json,corrected,Magi2VideoPipeline,2,2,11,submit-400,success,0,1,0,13,0,0,13,"[0, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,a04b32cf0ac57e4f643ca5945bc0316ade9f70c96efe2c87fbf6ffae8960e34e
+requests,204,/v1/videos,mixed,unpaired-eleven,invalid,Magi2VideoPipeline,2,2,11,submit-400,poll-400,0,1,0,13,0,0,0,[],,,,3397a3b0fca1a325342019992bdf94f37dd84f4ab69ae2a047d691c4e5ae4559
+requests,205,/v1/videos,typed,unpaired-eleven,invalid,Magi2VideoPipeline,2,2,11,poll-400,poll-400,1,1,13,13,0,0,0,[],,,,13cd50bf28e262488bf8ee86f3c41aff3df21ffc40dccf1af05ccae72f9ebf02
+requests,206,/v1/videos,append,unpaired-eleven,invalid,Magi2VideoPipeline,2,2,11,submit-400,poll-400,0,1,0,13,0,0,0,[],,,,df9a5041170fcfcca7cd57c5b0d1f9bc1c1b0e23805d20f82ed3b9972027e65f
+requests,207,/v1/videos,mixed,video-standalone,invalid,Magi2VideoPipeline,1,1,11,submit-400,poll-400,0,1,0,12,0,,0,[],,,,cb08aebda93406cfb14e1ebb361381c5e8504bde03761052c2f1f238d2289615
+requests,208,/v1/videos,typed,video-standalone,invalid,Magi2VideoPipeline,1,1,11,poll-400,poll-400,1,1,12,12,0,,0,[],,,,d5c2132e303224dbfddfd438dbaf64492378d03a42d9cd558ebd6da36f62578f
+requests,209,/v1/videos,mixed,dup-audio,invalid,Magi2VideoPipeline,1,1,11,submit-400,poll-400,0,1,0,12,0,,0,[],,,,44428d9842637359498e2f55e354f59796a26c52ffe3fbb3b3bdc5b9e0fca94a
+requests,210,/v1/videos,typed,dup-audio,invalid,Magi2VideoPipeline,1,1,11,poll-400,poll-400,1,1,12,12,0,,0,[],,,,2d663af4a789160c845a6ab48afe914ed7d7cf6e77601ad1300fd2e834eb3f43
+requests,211,/v1/videos,mixed,dup-first,invalid,Magi2VideoPipeline,13,1,1,submit-400,poll-400,0,1,0,2,0,0,0,[],,,,1eb2942b4e19c3aef34bd2d15bc30eec1f358af2d4656012dac71c87aac54e44
+requests,212,/v1/videos,typed,dup-first,invalid,Magi2VideoPipeline,13,1,1,poll-400,poll-400,1,1,2,2,0,0,0,[],,,,b6030ca985bddc92ad57172f874d407d512a78abf1b5b87ee01be6229264569f
+requests,213,/v1/videos,mixed,missing-audio,invalid,Magi2VideoPipeline,10,2,2,submit-400,poll-400,0,1,0,4,0,,0,[],,,,fb4a80ecd9610eccfc3b87862ecc52c34e81e0d7b56b63b68dcdb698cbb3e3a9
+requests,214,/v1/videos,typed,missing-audio,invalid,Magi2VideoPipeline,10,2,2,poll-400,poll-400,1,1,4,4,0,,0,[],,,,d303dd211228140526d0650ad597d65305bc86961e52430445cd1b3ff4dc80db
+requests,215,/v1/videos,mixed,image-limit,invalid,Magi2VideoPipeline,51,1,1,submit-400,poll-400,0,1,0,2,0,,0,[],,,,120a02eadce1935310eeee61ba0f93359f483cd5234c256813313cc3245e4329
+requests,216,/v1/videos,typed,image-limit,invalid,Magi2VideoPipeline,51,1,1,poll-400,poll-400,1,1,2,2,0,,0,[],,,,14c4b97fda0f24eb821530887034d24469d750aa6a474152024f34bc97df23bb
+requests,217,/v1/videos,mixed,video-limit-plus-track,invalid,Magi2VideoPipeline,1,1,12,submit-400,submit-400,0,0,0,0,0,,0,[],,,,eb16b313f11532cb8c918c084a6aa6744f3d361b05903b5e2da0cef1e7565a47
+requests,218,/v1/videos,typed,video-limit-plus-track,invalid,Magi2VideoPipeline,1,1,12,poll-400,submit-400,1,0,13,0,0,,0,[],,,,15780c82e5876b5180ab50a01e4db3061392cbd34ded8151479156aea33a6447
+requests,219,/v1/videos,append,video-limit-plus-track,invalid,Magi2VideoPipeline,1,1,12,submit-400,submit-400,0,0,0,0,0,,0,[],,,,04078cc2a5c7028779b2b50dc7c08608973c064ebf5877f939d5bd742687e4d1
+requests,220,/v1/videos,mixed,single-ten,conserved,Magi2VideoPipeline,1,0,10,success,success,1,1,10,10,0,,11,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,5b189eb48fd60c8d61536cbbdbd48e69e2dd25ae1f3db2007fcfe8e097b5de8a
+requests,221,/v1/videos,typed,single-ten,conserved,Magi2VideoPipeline,1,0,10,success,success,1,1,10,10,0,,11,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,b5613605da127664a320574bc32b5ce45bac3629b8bc04bcd87029bbca4927ec
+requests,222,/v1/videos,singular,single-ten,conserved,Magi2VideoPipeline,1,0,10,success,success,1,1,10,10,0,,11,"[-1, -1, -1, -1, -1, -1, -1, -1, -1, -1]",13,12.5,44100,c43d994aedef4c6f2e978158cb92da66559570669ab307f872275dd1c8815219
+requests,223,/v1/videos,mixed,single-eleven,invalid,Magi2VideoPipeline,1,0,11,poll-400,submit-400,1,0,11,0,0,,0,[],,,,723ab63f5a06d95c67a498eed5a35b32d034744639cc706a8d5b66c5406a05ff
+requests,224,/v1/videos,typed,single-eleven,invalid,Magi2VideoPipeline,1,0,11,poll-400,submit-400,1,0,11,0,0,,0,[],,,,721fc7997eb3e88691ae40d434631d1efd058b82405056f920e549a227fa0168
+requests,225,/v1/videos,singular,single-eleven,invalid,Magi2VideoPipeline,1,0,11,poll-400,submit-400,1,0,11,0,0,,0,[],,,,d936c714ef82029098a4329dc08a5dde0e21a48a10ff713fef5d7d11b84b3ad1
+requests,226,/v1/videos,mixed,one-image-ten-videos,conserved,Magi2VideoPipeline,1,10,0,success,success,1,1,10,10,0,0,10,[0],13,12.5,44100,adbf6ebafe332883f74225944924c38f6fe8f46528e537a8b4592ca04ef12649
+requests,227,/v1/videos,typed,one-image-ten-videos,conserved,Magi2VideoPipeline,1,10,0,success,success,1,1,10,10,0,0,10,[0],13,12.5,44100,8eeb20aa181ec2497a6a634753b4938e01b9e92b83ff8906eac3f32f786cb021
+requests,228,/v1/videos,h3,h3-9-3-0,h3,MiniMaxH3Pipeline,9,3,0,success,success,1,1,3,3,0,,0,[],4,24.0,44100,786be45234d540e6bf57a94a23e4d4a1f5243587bb66b735259f359bc6c986d1
+requests,229,/v1/videos,h3,h3-9-3-1,h3,MiniMaxH3Pipeline,9,3,1,submit-400,submit-400,0,0,0,0,0,,0,[],,,,9b7fcaf7a5ade05cd45b1240f454153137be0369f0b4494db87eec0522cddfe9
+requests,230,/v1/videos,h3,h3-9-3-0,h3,MiniMaxH3ModularPipeline,9,3,0,success,success,1,1,3,3,0,,0,[],4,24.0,44100,1e2fb18540e33d3662884f6164fa41f00a8914fbde0895527ac1b07e3d7e6b59
+requests,231,/v1/videos,h3,h3-9-3-1,h3,MiniMaxH3ModularPipeline,9,3,1,submit-400,submit-400,0,0,0,0,0,,0,[],,,,f1961cc831117b9db626c44e94ecb2db5d52cf7ecf89e9b68491ec4b3cba35fe
+requests,232,/v1/videos,late-error,late-error,cleanup,Magi2VideoPipeline,11,1,0,submit-400,submit-400,0,0,1,1,0,,0,[],,,,383892f0a44ff6deb2a929950cb53cf5c7d23b7a0ac66e33b36e66d72e11c908
+requests,233,/v1/videos,late-error,late-error,cleanup,Magi2VideoPipeline,12,1,0,submit-400,submit-400,0,0,0,1,0,,0,[],,,,40dfa5f971041403420fd9378bfa7aa8846986de9535496810a2a2d9367c01bd
+requests,234,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],26,25.0,44100,fd15e3046dcb52ed6bc17adcbae18df7e086f66f1d07777ee3eaebfcb2ecd7c1
+requests,235,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,submit-422,submit-422,0,0,0,0,0,,0,[],,,,3b546d5af0a62890085fe20eb36124d189b2392a442b8b7be96481135fbb932e
+requests,236,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,submit-422,submit-422,0,0,0,0,0,,0,[],,,,8489803693643d21745da320babd8e2ae8468a6775cea71929c2d42314e7e134
+requests,237,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],2,25.0,44100,0032296af83ce2902c7ee95c55f7f81131323b71d5f9513a6102af2743b3ea31
+requests,238,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],6,25.0,44100,e0191012e0fd8f77efa1bb96752ae36c84a2b25c0e18ffc4bb8cab8ab58780a2
+requests,239,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],2,25.0,44100,cf5c9d9f13529782c3c89f1153de903710038cccb41270ee859b9fefd536a9cc
+requests,240,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],6,25.0,44100,19e4884bd12b8b76f0023494c5f0c9dd71a7e30f0592a542131eab2e0d516293
+requests,241,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],2,25.0,44100,deb4c3b30d5a3445826868001b633a56ee600b2269e6bb0d99f384c4ecdfb196
+requests,242,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],2,25.0,44100,2ceff48bf5b0330a9fb6599131bafc886f9c18bb60380338ac5f8d2eb29f5082
+requests,243,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],6,25.0,44100,3f0cf2ba03921dbd63263a5c68fcd94c7b8357a0808f93117a5f33a89045858b
+requests,244,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,submit-400,submit-400,0,0,0,0,0,,0,[],,,,48c1d68db61342fbdf1fb9fc488e078bb44b80534d9432df6e7e12c2f6eb7286
+requests,245,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,submit-400,submit-400,0,0,0,0,0,,0,[],,,,abc76583df12c53bd677b8b3f34164774be1a36c780d4eec8505936a8241f59e
+requests,246,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],13,12.5,44100,52947f9fbdafb2263c41d651fe2587891198b5e566c51e945e3801cb540b153f
+requests,247,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,submit-422,submit-422,0,0,0,0,0,,0,[],,,,4dd82745386dbd05eb6bf6775094fbe4e173ea13b3ae7f1cb98b5d5807679c98
+requests,248,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,submit-422,submit-422,0,0,0,0,0,,0,[],,,,ba35a1a43f60d27373d1fab59a727b7c0572998fe0029d2783dec4a0bba6493e
+requests,249,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],1,12.5,44100,da9d9388db6fd1a539d80ade4ec667d254c2a764f3abde3b6f7b41a4fb879c24
+requests,250,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],5,12.5,44100,838aeb420d15b1cd80ab515506a48bab26628c0ec97270afd1f969ba9007f9bf
+requests,251,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],1,12.5,44100,65d4728a8610e1a586aee53e8df40cbf323519f224c8d1cc89666f87f6a30011
+requests,252,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],5,12.5,44100,4a560537f2fd7e1c51d608f1a7a1d79e4a18b258be12986e6598d4ed4f6d97d8
+requests,253,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],1,12.5,44100,b301dc172cd9509d88d30b2d187815857cad48dd7533bcaf4f5af714c404e4a3
+requests,254,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],5,12.5,44100,3f4abd24d74c10df01c56fb94cf243582e8188a65898d6d366c0f48a9ddbd0bc
+requests,255,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,success,success,1,1,0,0,0,,0,[],5,12.5,44100,a10405f6ab5bf9222a86c33aedabd9e5737328119fc8d586ba5019924322e96d
+requests,256,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,submit-400,submit-400,0,0,0,0,0,,0,[],,,,15c6d0c9073b4c27927a8b00f186a82e8a68392f03a20b32fb361880dfd02205
+requests,257,/v1/videos,time,time,timing,Magi2VideoPipeline,0,0,0,submit-400,submit-400,0,0,0,0,0,,0,[],,,,97bda46521a5156e968532c6ebc2c3e162eaa4b8ce502ff56e0a497230f0f34c
+requests,258,/v1/videos/sync,late-stage,late-stage,corrected,Magi2Pipeline,13,0,0,submit-400,success,0,1,0,0,0,,13,[],13,12.5,44100,622668823f6b181a8d8945ae31b3473bc8a05c2114ff24afbce5f6b25d26eefd
+requests,259,/v1/videos,late-stage,late-stage,corrected,Magi2Pipeline,13,0,0,submit-400,success,0,1,0,0,0,,13,[],13,12.5,44100,a6b976a4896c241bfacb2c17669be2e1f9dc6ced147d8de8e016163b74f43a3c
+file_controls,0,/v1/videos/sync,mixed,one-video,file,Magi2VideoPipeline,0,1,0,success,success,1,1,1,1,0,,1,[0],13,12.5,44100,0c62bfd01f8deb4cfdee878317f1abcd1036445c2311b2d67f93b828d709e363
+file_controls,1,/v1/videos/sync,typed,one-video,file,Magi2VideoPipeline,0,1,0,success,success,1,1,1,1,0,,1,[0],13,12.5,44100,e8150568cf1361f42600e6f521c47ef4bc28a97f93e89ad0efec042138db6da2
+file_controls,2,/v1/videos/sync,mixed,short-clip,file,Magi2VideoPipeline,10,2,1,submit-400,submit-400,0,1,0,3,0,,0,[],,,,357ab06ee0b5b6e13b35fcf87dd9e115d9244640b55a9f28093324102c1121dc
+file_controls,3,/v1/videos/sync,typed,short-clip,file,Magi2VideoPipeline,10,2,1,submit-400,submit-400,1,1,3,3,0,,0,[],,,,96d396b321e7b4ec993fd88072af62269e7cad6eeec987dc361c609c20601a4c
+file_controls,4,/v1/videos/sync,mixed,sixty-total,file,Magi2VideoPipeline,10,2,3,submit-400,success,0,1,0,5,0,,15,"[0, -1, -1, -1]",13,12.5,44100,1c6b3db530850389f8af74c78a9cbd32e4772662de76089c3b28ca270d4af5af
+file_controls,5,/v1/videos/sync,typed,sixty-total,file,Magi2VideoPipeline,10,2,3,success,success,1,1,5,5,0,,15,"[0, -1, -1, -1]",13,12.5,44100,60c86dd1104e48c7514521dc2f360755726b9516b7d71ea6283f53c7b0db663f
+file_controls,6,/v1/videos/sync,mixed,sixty-one-total,file,Magi2VideoPipeline,10,2,3,submit-400,submit-400,0,1,0,5,0,,0,[],,,,45c41d01af77aa0dff87027c58049b64fa2de74c30686d33f87f2c062a28fdf3
+file_controls,7,/v1/videos/sync,typed,sixty-one-total,file,Magi2VideoPipeline,10,2,3,submit-400,submit-400,1,1,5,5,0,,0,[],,,,014ec17dc9d6387f7b58a22e74ecb6e1032b6b878feead0d35190c728f227d13
+file_controls,8,/v1/videos/sync,typed,inline-limit-60,file,Magi2VideoPipeline,10,2,3,submit-400,submit-400,0,0,0,0,0,,0,[],,,,f8e57a28ae9b591a974c41f3f04c272f15c48299a9351b99e4d6c2a768ef1b73
+file_controls,9,/v1/videos/sync,typed,inline-limit-61,file,Magi2VideoPipeline,10,2,3,submit-400,submit-400,0,0,0,0,0,,0,[],,,,1af8b3d035534c4ea5a350e28278622f49117961184cdc5ae9bf2746ad68412a
+file_controls,10,/v1/videos/sync,bad-video-suffix,bad-video-suffix,file,Magi2VideoPipeline,11,2,0,submit-400,submit-400,0,0,0,1,0,,0,[],,,,4f586c29286ec6a0f7671b1919bbd0f6df5ea83553ac173969a67e136dcb0cba
+file_controls,11,/v1/videos/sync,bad-audio-suffix,bad-audio-suffix,file,Magi2VideoPipeline,11,1,1,submit-400,submit-400,0,0,0,1,0,,0,[],,,,f205315a88c915ae3fe12f987eb84180769f2302321fb8f1ffa7ebe1fd0a75d6
+file_controls,12,/v1/videos,mixed,one-video,file,Magi2VideoPipeline,0,1,0,success,success,1,1,1,1,0,,1,[0],13,12.5,44100,e6b4ef0153afd5fee736bc6f32ff1dc300692f3cedda516b52ffbebec0258021
+file_controls,13,/v1/videos,typed,one-video,file,Magi2VideoPipeline,0,1,0,success,success,1,1,1,1,0,,1,[0],13,12.5,44100,125285d83751402505b496bbe3c34499198f5e0184c53bb6f38385e7b650bae4
+file_controls,14,/v1/videos,mixed,short-clip,file,Magi2VideoPipeline,10,2,1,submit-400,poll-400,0,1,0,3,0,,0,[],,,,510ccb39dc7a9e827ecdfd200ce34b02480c98d87666293820540dd6d90e05eb
+file_controls,15,/v1/videos,typed,short-clip,file,Magi2VideoPipeline,10,2,1,poll-400,poll-400,1,1,3,3,0,,0,[],,,,d2c1089a183cb12fa0eda19c37412c11ea9846269065390a769d6ef97063d1d5
+file_controls,16,/v1/videos,mixed,sixty-total,file,Magi2VideoPipeline,10,2,3,submit-400,success,0,1,0,5,0,,15,"[0, -1, -1, -1]",13,12.5,44100,add9502c094a984de66f1ead304175cfdb26e0e1fc20531df6eba62c56ca02e7
+file_controls,17,/v1/videos,typed,sixty-total,file,Magi2VideoPipeline,10,2,3,success,success,1,1,5,5,0,,15,"[0, -1, -1, -1]",13,12.5,44100,ce1dde925e1590e5d0a74f1cec30948f1b47b47f24de46db4e76ccedb6302b0b
+file_controls,18,/v1/videos,mixed,sixty-one-total,file,Magi2VideoPipeline,10,2,3,submit-400,poll-400,0,1,0,5,0,,0,[],,,,7cacbcd36b6a00d26190c751f00afc9a5eec7017d720bb05f8d82b014348b9df
+file_controls,19,/v1/videos,typed,sixty-one-total,file,Magi2VideoPipeline,10,2,3,poll-400,poll-400,1,1,5,5,0,,0,[],,,,7561ebf2a3cb6d6eb35f1e5c35c0971658efd13e9fa7c515bccf03eaa210cbdc
+file_controls,20,/v1/videos,typed,inline-limit-60,file,Magi2VideoPipeline,10,2,3,submit-400,submit-400,0,0,0,0,0,,0,[],,,,f0634b28465f51d2ecc44e6936e865228b6c5f6caad454f7c88f1112afb1d9d3
+file_controls,21,/v1/videos,typed,inline-limit-61,file,Magi2VideoPipeline,10,2,3,submit-400,submit-400,0,0,0,0,0,,0,[],,,,0be3d88b2b72c5627c2463ee4a3138b26bf5da698198a7104152b4ed7c30e658
+file_controls,22,/v1/videos,bad-video-suffix,bad-video-suffix,file,Magi2VideoPipeline,11,2,0,submit-400,submit-400,0,0,0,1,0,,0,[],,,,b84646bd7bfab71f440d516fefabb9e76ddab63e9900bb668b7c0cb790d05bab
+file_controls,23,/v1/videos,bad-audio-suffix,bad-audio-suffix,file,Magi2VideoPipeline,11,1,1,submit-400,submit-400,0,0,0,1,0,,0,[],,,,543dff97c96a11274feb6e04034e14386e5b28ca7d1e791a86f74ffa2da501d1
